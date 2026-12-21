@@ -4,8 +4,8 @@ Sakarya Üniversitesi, Bilgisayar Mühendisliği, 2026–2027 Güz, İşletim Si
 
 **Grup:** B251210354_B261210355_no3
 **Üyeler:**
-- Ad Soyad (öğrenci no)
-- Ad Soyad (öğrenci no)
+- Kerem OKAN (B251210354)
+- Nazlıcan AYDEMİR (B261210355)
 - Ad Soyad (öğrenci no)
 
 Proje C ve POSIX thread (pthread) ile yazıldı. Üretici ve tüketici iş parçacıkları paylaşılan sınırlı tamponlar üzerinden eşzamanlı çalışır. Ayrı bir izleyici iş parçacığı kilitlenmeleri tespit eder, kullanıcıya gösterir ve kurtarma yapar.
