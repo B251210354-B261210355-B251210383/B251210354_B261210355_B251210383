@@ -1,0 +1,30 @@
+// Deney 3: Kilitlenme - 4 üretici (10 ms), 5 tüketici (10 ms), A[5], B[5]
+// Yapay kilitlenme: holdwait:1 ile aktarıcı tüketiciler giriş tamponunun
+// kilidini TUTARKEN çıkış tamponunun kilidini ister.
+//   C1: önce A kilidi, sonra B kilidi
+//   C2: önce B kilidi, sonra A kilidi   -> zıt sıra = döngüsel bekleme
+A[5]
+B[5]
+t:60
+holdwait:1
+recover:1
+
+P1>A
+P2>A
+P3>B
+P4>B
+A>C1>B
+B>C2>A
+A>C3
+B>C4
+A>C5
+
+P1:10
+P2:10
+P3:10
+P4:10
+C1:10
+C2:10
+C3:10
+C4:10
+C5:10

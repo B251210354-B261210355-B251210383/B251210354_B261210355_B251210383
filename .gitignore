@@ -1,0 +1,14 @@
+# Derleme çıktıları
+build/
+bin/
+*.o
+*.d
+
+# Büyük log dosyaları
+logs/
+*.log
+
+# Editör / sistem dosyaları
+.vscode/
+.idea/
+.DS_Store

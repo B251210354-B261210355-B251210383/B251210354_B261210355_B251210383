@@ -1,0 +1,31 @@
+// EK DENEY 5b: Deney 5'in, A'yı sistemden çıkaran 2 tüketici (C9, C10) olmadan hali.
+// Öğeler A<->B arasında dönüp sistemden hiç çıkmadığı için tamponlar dolar ve
+// kilit kullanılmadan (sadece dolu/boş beklemeleriyle) kaynak kilitlenmesi oluşur.
+A[5]
+B[5]
+t:60
+
+// Tüm üreticiler A üretir
+P1>A
+P2>A
+// 2 tüketici A'yı tüketir ve B üretir
+A>C1>B
+A>C2>B
+// 6 tüketici B'yi tüketir ve A üretir
+B>C3>A
+B>C4>A
+B>C5>A
+B>C6>A
+B>C7>A
+B>C8>A
+
+P1:100
+P2:100
+C1:10
+C2:10
+C3:10
+C4:10
+C5:10
+C6:10
+C7:10
+C8:10
