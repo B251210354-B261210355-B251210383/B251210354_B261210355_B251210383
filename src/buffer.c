@@ -178,16 +178,17 @@ int buf_wait_data(ThreadCtx *t, int b)
 /*  Ekleme / çıkarma (kilit tutulurken çağrılır)                       */
 /* ------------------------------------------------------------------ */
 
-int buf_put(ThreadCtx *t, int b, Item item, int is_rollback)
+int buf_put(ThreadCtx *t, int b, Item item, int mode)
 {
     (void)t;
     Buffer *B = &g_buffers[b];
 
-    if (is_rollback) {
-        /* Kurtarma: çıkarma işlemi geri alınıyor, istatistiği de geri al */
+    if (mode != BUF_PUT_NEW) {
+        /* Çıkarma işlemi geri alınıyor: istatistiği de geri al, öğenin zamanı korunur */
         B->removed--;
-        B->rollbacks++;
         B->wait_ns_total -= item.last_wait_ns;
+        if (mode == BUF_PUT_ROLLBACK)
+            B->rollbacks++;
     } else {
         item.t_insert_ns = now_ns();
         B->inserted++;

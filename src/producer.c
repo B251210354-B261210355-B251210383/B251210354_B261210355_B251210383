@@ -13,6 +13,7 @@ void *producer_main(void *arg)
     const ThreadConf *c = t->conf;
     const int out = c->out_buf;
     Buffer *B = &g_buffers[out];
+    long long t_start = now_ns();
 
     log_msg(LOG_INFO, c->id, "üretici başladı: %s tamponuna her %d ms'de bir üretir",
             B->name, c->period_ms);
@@ -47,7 +48,7 @@ void *producer_main(void *arg)
         }
 
         /* 4) Öğeyi ekle */
-        int cnt = buf_put(t, out, item, 0);
+        int cnt = buf_put(t, out, item, BUF_PUT_NEW);
         t->st.produced++;
         atomic_fetch_add(&g_total_produced, 1);
         log_msg(LOG_EVENT, c->id, "%d üretti -> %s (doluluk %d/%d)",
@@ -60,6 +61,7 @@ void *producer_main(void *arg)
         dl_sleep(t->idx, c->period_ms);
     }
 
+    t->st.life_ns = now_ns() - t_start;
     dl_set_state(t->idx, ST_DONE, -1);
     log_msg(LOG_INFO, c->id, "üretici sonlandı (üretilen: %ld)", t->st.produced);
     return NULL;

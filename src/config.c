@@ -255,7 +255,8 @@ static int resolve_and_validate(Config *cfg)
         fprintf(stderr, "HATA: hiç iş parçacığı tanımlanmamış\n");
         errors++;
     } else if (cfg->nthr < 3) {
-        fprintf(stderr, "UYARI: ödev en az 3 iş parçacığı istemektedir (şu an %d)\n", cfg->nthr);
+        fprintf(stderr, "HATA: en az 3 iş parçacığı tanımlanmalı (şu an %d)\n", cfg->nthr);
+        errors++;
     }
     if (cfg->duration_s <= 0) {
         fprintf(stderr, "UYARI: çalışma süresi (t) verilmemiş, 20 sn kullanılıyor\n");

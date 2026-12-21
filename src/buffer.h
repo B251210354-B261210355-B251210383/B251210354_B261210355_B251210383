@@ -35,6 +35,13 @@ enum {
     BUF_VICTIM = -2  /* kilitlenme izleyicisi bu iş parçacığını kurban seçti */
 };
 
+/* buf_put'un "mode" parametresi */
+enum {
+    BUF_PUT_NEW = 0,      /* yeni öğe ekleniyor */
+    BUF_PUT_ROLLBACK = 1, /* kilitlenme kurtarması: alma işlemi geri alınıyor */
+    BUF_PUT_UNDO = 2      /* program sonlanırken alma işlemi geri alınıyor */
+};
+
 /* Zaman aşımlı beklemelerde durum kontrolü aralığı (ms) */
 #define LOCK_POLL_MS 20
 #define COND_POLL_MS 20
@@ -94,9 +101,10 @@ int buf_wait_data(ThreadCtx *t, int b);
 
 /*
  * Tampona öğe ekler (kilit tutulmalı ve yer olmalı). Eklendikten sonraki
- * doluluğu döndürür. is_rollback=1 ise öğe kurtarma sırasında geri bırakılıyordur.
+ * doluluğu döndürür. mode: BUF_PUT_NEW / BUF_PUT_ROLLBACK / BUF_PUT_UNDO.
+ * ROLLBACK ve UNDO'da daha önceki çıkarma işlemi istatistiklerden de geri alınır.
  */
-int buf_put(ThreadCtx *t, int b, Item item, int is_rollback);
+int buf_put(ThreadCtx *t, int b, Item item, int mode);
 
 /* Tampondan öğe çıkarır (kilit tutulmalı ve öğe olmalı). */
 Item buf_get(ThreadCtx *t, int b, int *count_after);

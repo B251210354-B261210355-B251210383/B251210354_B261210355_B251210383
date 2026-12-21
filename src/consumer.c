@@ -100,8 +100,11 @@ static void run_forward_safe(ThreadCtx *t)
 
         /* --- Çıkış tamponuna ekle --- */
         rc = buf_lock(t, out);
-        if (rc == BUF_STOP)
+        if (rc == BUF_STOP) {
+            /* Sonlanma: öğe elde kaldı (kayıp değil, raporda ayrıca sayılır) */
+            t->st.in_hand_at_stop++;
             break;
+        }
         if (rc == BUF_VICTIM) {
             /* kilit tutmadığı için normalde seçilmez; seçildiyse öğeyi at */
             t->st.dropped++;
@@ -111,8 +114,11 @@ static void run_forward_safe(ThreadCtx *t)
         rc = buf_wait_space(t, out);
         if (rc != BUF_OK) {
             buf_unlock(t, out);
-            if (rc == BUF_STOP)
+            if (rc == BUF_STOP) {
+                /* Sonlanma: çıkış tamponu doluydu, öğe elde kaldı */
+                t->st.in_hand_at_stop++;
                 break;
+            }
             /* Kurban: döngüsel bağımlılığı kırmak için elindeki öğeyi at */
             t->st.dropped++;
             log_msg(LOG_WARN, c->id, "KURTARMA: %d değerli öğe atıldı (%s yer açılmıyordu)",
@@ -120,7 +126,7 @@ static void run_forward_safe(ThreadCtx *t)
             dl_victim_done(t->idx);
             continue;
         }
-        cnt = buf_put(t, out, outitem, 0);
+        cnt = buf_put(t, out, outitem, BUF_PUT_NEW);
         t->st.produced++;
         log_msg(LOG_EVENT, c->id, "%d işledi, %d üretti -> %s (doluluk %d/%d)",
                 item.value, outitem.value, OUT->name, cnt, OUT->capacity);
@@ -176,6 +182,14 @@ static void run_forward_holdwait(ThreadCtx *t)
         }
 
         if (rc == BUF_STOP) {
+            /*
+             * Program sonlanıyor: elimizdeki öğe kaybolmasın. Giriş kilidi
+             * hiç bırakılmadığı için öğeyi geri koyacak yer kesinlikle var.
+             * (Kurtarma sayılmaz, sadece alma işlemi geri alınır.)
+             */
+            buf_put(t, in, item, BUF_PUT_UNDO);
+            log_msg(LOG_EVENT, c->id, "sonlanma: %d değerli öğe %s tamponuna geri bırakıldı",
+                    item.value, IN->name);
             buf_unlock(t, in);
             break;
         }
@@ -186,7 +200,7 @@ static void run_forward_holdwait(ThreadCtx *t)
              * öğeyi geri koyacak yer kesinlikle var. Öğeyi geri bırak,
              * kilidi serbest bırak ve rastgele bir süre geri çekil.
              */
-            buf_put(t, in, item, 1);
+            buf_put(t, in, item, BUF_PUT_ROLLBACK);
             t->st.rollbacks++;
             log_msg(LOG_WARN, c->id, "KURTARMA: %d değerli öğe %s tamponuna geri bırakıldı, %s kilidi serbest",
                     item.value, IN->name, IN->name);
@@ -197,7 +211,7 @@ static void run_forward_holdwait(ThreadCtx *t)
         }
 
         /* Başarılı aktarım */
-        cnt = buf_put(t, out, outitem, 0);
+        cnt = buf_put(t, out, outitem, BUF_PUT_NEW);
         t->st.consumed++;
         t->st.produced++;
         atomic_fetch_add(&g_total_consumed, 1);
@@ -215,6 +229,7 @@ void *consumer_main(void *arg)
     ThreadCtx *t = (ThreadCtx *)arg;
     const ThreadConf *c = t->conf;
     const char *in = g_buffers[c->in_buf].name;
+    long long t_start = now_ns();
 
     if (c->out_buf < 0) {
         log_msg(LOG_INFO, c->id, "tüketici başladı: %s tamponundan tüketir, işlem süresi %d ms",
@@ -230,6 +245,7 @@ void *consumer_main(void *arg)
         run_forward_safe(t);
     }
 
+    t->st.life_ns = now_ns() - t_start;
     dl_set_state(t->idx, ST_DONE, -1);
     log_msg(LOG_INFO, c->id, "tüketici sonlandı (tüketilen: %ld)", t->st.consumed);
     return NULL;
