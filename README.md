@@ -2,11 +2,11 @@
 
 Sakarya Üniversitesi, Bilgisayar Mühendisliği, 2026–2027 Güz, İşletim Sistemleri Dönem Projesi
 
-**Grup:** B251210354_B261210355_no3
+**Grup:** B251210354_B261210355_B251210383
 **Üyeler:**
 - Kerem OKAN (B251210354)
 - Nazlıcan AYDEMİR (B261210355)
-- Ad Soyad (öğrenci no)
+- Yusuf Talha KARAYİĞİT (B251210383)
 
 Proje C ve POSIX thread (pthread) ile yazıldı. Üretici ve tüketici iş parçacıkları paylaşılan sınırlı tamponlar üzerinden eşzamanlı çalışır. Ayrı bir izleyici iş parçacığı kilitlenmeleri tespit eder, kullanıcıya gösterir ve kurtarma yapar.
 
