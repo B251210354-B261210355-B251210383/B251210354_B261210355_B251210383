@@ -1,0 +1,1038 @@
+=== Yapılandırma: configs/deney3.txt ===
+Çalışma süresi: 60 sn | İzleyici aralığı: 100 ms | Kurtarma: açık | Tut-ve-bekle: AÇIK (yapay kilitlenme)
+Tamponlar: A[5] B[5]
+İş parçacıkları (9):
+  P1   üretici        -> A    her 10 ms
+  P2   üretici        -> A    her 10 ms
+  P3   üretici        -> B    her 10 ms
+  P4   üretici        -> B    her 10 ms
+  C1   aktarıcı     A -> B    her 10 ms
+  C2   aktarıcı     B -> A    her 10 ms
+  C3   tüketici     A ->      her 10 ms
+  C4   tüketici     B ->      her 10 ms
+  C5   tüketici     A ->      her 10 ms
+
+[    0.001 s] [BILGI] ANA      9 iş parçacığı başlatılıyor, süre 60 sn
+[    0.001 s] [BILGI] P1       üretici başladı: A tamponuna her 10 ms'de bir üretir
+[    0.001 s] [BILGI] P2       üretici başladı: A tamponuna her 10 ms'de bir üretir
+[    0.001 s] [BILGI] P3       üretici başladı: B tamponuna her 10 ms'de bir üretir
+[    0.001 s] [BILGI] P4       üretici başladı: B tamponuna her 10 ms'de bir üretir
+[    0.001 s] [BILGI] C1       aktarıcı başladı (TUT-VE-BEKLE): A -> B, işlem süresi 10 ms
+[    0.001 s] [BILGI] C2       aktarıcı başladı (TUT-VE-BEKLE): B -> A, işlem süresi 10 ms
+[    0.001 s] [BILGI] C3       tüketici başladı: A tamponundan tüketir, işlem süresi 10 ms
+[    0.001 s] [BILGI] C4       tüketici başladı: B tamponundan tüketir, işlem süresi 10 ms
+[    0.001 s] [BILGI] C5       tüketici başladı: A tamponundan tüketir, işlem süresi 10 ms
+[    0.001 s] [BILGI] IZLEYICI kilitlenme izleyicisi başladı (aralık 100 ms, kurtarma açık)
+[    0.202 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#1) - 9 iş parçacığı kalıcı olarak bloke ***
+[    0.202 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.202 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.202 s] [UYARI] IZLEYICI   bloke: P3   bekliyor: B kilidi             tuttuğu kilitler: -
+[    0.202 s] [UYARI] IZLEYICI   bloke: P4   bekliyor: B kilidi             tuttuğu kilitler: -
+[    0.202 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B kilidi             tuttuğu kilitler: A
+[    0.202 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: A kilidi             tuttuğu kilitler: B
+[    0.202 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.202 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: B kilidi             tuttuğu kilitler: -
+[    0.202 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.206 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B kilidi)--> C2 --(A kilidi)--> C1
+[    0.206 s] [UYARI] IZLEYICI   kaynak çekişmesi: A kilidi sahibi=C1, bekleyen=5, doluluk=1/5
+[    0.206 s] [UYARI] IZLEYICI   kaynak çekişmesi: B kilidi sahibi=C2, bekleyen=4, doluluk=1/5
+[    0.206 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    0.215 s] [UYARI] C2       KURTARMA: 649 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    0.407 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#2) - 9 iş parçacığı kalıcı olarak bloke ***
+[    0.407 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.407 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.407 s] [UYARI] IZLEYICI   bloke: P3   bekliyor: B kilidi             tuttuğu kilitler: -
+[    0.407 s] [UYARI] IZLEYICI   bloke: P4   bekliyor: B kilidi             tuttuğu kilitler: -
+[    0.407 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B kilidi             tuttuğu kilitler: A
+[    0.407 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: A kilidi             tuttuğu kilitler: B
+[    0.407 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.407 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: B kilidi             tuttuğu kilitler: -
+[    0.407 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.407 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B kilidi)--> C2 --(A kilidi)--> C1
+[    0.407 s] [UYARI] IZLEYICI   kaynak çekişmesi: A kilidi sahibi=C1, bekleyen=5, doluluk=0/5
+[    0.407 s] [UYARI] IZLEYICI   kaynak çekişmesi: B kilidi sahibi=C2, bekleyen=4, doluluk=3/5
+[    0.407 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    0.409 s] [UYARI] C1       KURTARMA: 949 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[    0.608 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#3) - 9 iş parçacığı kalıcı olarak bloke ***
+[    0.608 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.608 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.608 s] [UYARI] IZLEYICI   bloke: P3   bekliyor: B kilidi             tuttuğu kilitler: -
+[    0.608 s] [UYARI] IZLEYICI   bloke: P4   bekliyor: B kilidi             tuttuğu kilitler: -
+[    0.608 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B kilidi             tuttuğu kilitler: A
+[    0.608 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: A kilidi             tuttuğu kilitler: B
+[    0.608 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.608 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: B kilidi             tuttuğu kilitler: -
+[    0.608 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.608 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B kilidi)--> C2 --(A kilidi)--> C1
+[    0.608 s] [UYARI] IZLEYICI   kaynak çekişmesi: A kilidi sahibi=C1, bekleyen=5, doluluk=1/5
+[    0.608 s] [UYARI] IZLEYICI   kaynak çekişmesi: B kilidi sahibi=C2, bekleyen=4, doluluk=2/5
+[    0.608 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    0.623 s] [UYARI] C2       KURTARMA: 962 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    0.808 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#4) - 9 iş parçacığı kalıcı olarak bloke ***
+[    0.808 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.808 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.808 s] [UYARI] IZLEYICI   bloke: P3   bekliyor: B kilidi (uyandı)   tuttuğu kilitler: -
+[    0.808 s] [UYARI] IZLEYICI   bloke: P4   bekliyor: B kilidi             tuttuğu kilitler: -
+[    0.808 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B kilidi (uyandı)   tuttuğu kilitler: A
+[    0.808 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: A kilidi             tuttuğu kilitler: B
+[    0.808 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.808 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: B kilidi             tuttuğu kilitler: -
+[    0.808 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A kilidi             tuttuğu kilitler: -
+[    0.808 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B kilidi (uyandı))--> C2 --(A kilidi)--> C1
+[    0.808 s] [UYARI] IZLEYICI   kaynak çekişmesi: A kilidi sahibi=C1, bekleyen=5, doluluk=0/5
+[    0.808 s] [UYARI] IZLEYICI   kaynak çekişmesi: B kilidi sahibi=C2, bekleyen=2, doluluk=4/5
+[    0.808 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    0.813 s] [UYARI] C2       KURTARMA: 962 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    1.009 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#5) - 9 iş parçacığı kalıcı olarak bloke ***
+[    1.009 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A kilidi             tuttuğu kilitler: -
+[    1.009 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A kilidi             tuttuğu kilitler: -
+[    1.009 s] [UYARI] IZLEYICI   bloke: P3   bekliyor: B kilidi (uyandı)   tuttuğu kilitler: -
+[    1.009 s] [UYARI] IZLEYICI   bloke: P4   bekliyor: B kilidi (uyandı)   tuttuğu kilitler: -
+[    1.009 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B kilidi             tuttuğu kilitler: A
+[    1.009 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: A kilidi             tuttuğu kilitler: B
+[    1.009 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A kilidi             tuttuğu kilitler: -
+[    1.009 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: B kilidi             tuttuğu kilitler: -
+[    1.009 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A tamponunda veri    tuttuğu kilitler: -
+[    1.009 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B kilidi)--> C2 --(A kilidi)--> C1
+[    1.009 s] [UYARI] IZLEYICI   kaynak çekişmesi: A kilidi sahibi=C1, bekleyen=4, doluluk=0/5
+[    1.009 s] [UYARI] IZLEYICI   kaynak çekişmesi: B kilidi sahibi=C2, bekleyen=2, doluluk=4/5
+[    1.009 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    1.010 s] [UYARI] C1       KURTARMA: 75 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[    1.210 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#6) - 9 iş parçacığı kalıcı olarak bloke ***
+[    1.211 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    1.230 s] [UYARI] C1       KURTARMA: 533 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[    1.411 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#7) - 9 iş parçacığı kalıcı olarak bloke ***
+[    1.413 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    1.433 s] [UYARI] C2       KURTARMA: 962 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    1.613 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#8) - 9 iş parçacığı kalıcı olarak bloke ***
+[    1.613 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    1.625 s] [UYARI] C1       KURTARMA: 179 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[    1.815 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#9) - 9 iş parçacığı kalıcı olarak bloke ***
+[    1.819 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    1.829 s] [UYARI] C2       KURTARMA: 936 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    2.020 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#10) - 9 iş parçacığı kalıcı olarak bloke ***
+[    2.024 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    2.034 s] [UYARI] C2       KURTARMA: 26 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    2.225 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#11) - 9 iş parçacığı kalıcı olarak bloke ***
+[    2.225 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    2.243 s] [UYARI] C2       KURTARMA: 447 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    2.426 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#12) - 9 iş parçacığı kalıcı olarak bloke ***
+[    2.426 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    2.446 s] [UYARI] C2       KURTARMA: 26 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    2.627 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#13) - 9 iş parçacığı kalıcı olarak bloke ***
+[    2.630 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    2.638 s] [UYARI] C2       KURTARMA: 447 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    2.831 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#14) - 9 iş parçacığı kalıcı olarak bloke ***
+[    2.831 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    2.844 s] [UYARI] C2       KURTARMA: 26 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    3.032 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#15) - 9 iş parçacığı kalıcı olarak bloke ***
+[    3.032 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    3.042 s] [UYARI] C2       KURTARMA: 1603 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    3.233 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#16) - 9 iş parçacığı kalıcı olarak bloke ***
+[    3.233 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    3.239 s] [UYARI] C2       KURTARMA: 334 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    3.435 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#17) - 9 iş parçacığı kalıcı olarak bloke ***
+[    3.438 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    3.452 s] [UYARI] C2       KURTARMA: 1603 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    3.639 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#18) - 9 iş parçacığı kalıcı olarak bloke ***
+[    3.639 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    3.647 s] [UYARI] C2       KURTARMA: 334 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    3.840 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#19) - 9 iş parçacığı kalıcı olarak bloke ***
+[    3.840 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    3.845 s] [UYARI] C2       KURTARMA: 972 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    4.041 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#20) - 9 iş parçacığı kalıcı olarak bloke ***
+[    4.043 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    4.053 s] [UYARI] C2       KURTARMA: 1653 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    4.244 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#21) - 9 iş parçacığı kalıcı olarak bloke ***
+[    4.244 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    4.249 s] [UYARI] C1       KURTARMA: 99 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[    4.445 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#22) - 9 iş parçacığı kalıcı olarak bloke ***
+[    4.445 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    4.448 s] [UYARI] C2       KURTARMA: 972 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    4.646 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#23) - 9 iş parçacığı kalıcı olarak bloke ***
+[    4.646 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    4.653 s] [UYARI] C2       KURTARMA: 1653 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    4.846 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#24) - 9 iş parçacığı kalıcı olarak bloke ***
+[    4.846 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    4.863 s] [UYARI] C2       KURTARMA: 824 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    5.020 s] [BILGI] ANA      durum t=5s üretilen=48 tüketilen=62 | A:0/5 B:4/5 | kilitlenme=24
+[    5.047 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#25) - 9 iş parçacığı kalıcı olarak bloke ***
+[    5.051 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    5.069 s] [UYARI] C2       KURTARMA: 1199 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    5.251 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#26) - 9 iş parçacığı kalıcı olarak bloke ***
+[    5.255 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    5.257 s] [UYARI] C2       KURTARMA: 283 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    5.456 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#27) - 9 iş parçacığı kalıcı olarak bloke ***
+[    5.456 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    5.460 s] [UYARI] C2       KURTARMA: 1199 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    5.657 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#28) - 9 iş parçacığı kalıcı olarak bloke ***
+[    5.657 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    5.662 s] [UYARI] C2       KURTARMA: 623 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    5.858 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#29) - 9 iş parçacığı kalıcı olarak bloke ***
+[    5.861 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    5.864 s] [UYARI] C2       KURTARMA: 256 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    6.063 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#30) - 9 iş parçacığı kalıcı olarak bloke ***
+[    6.067 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    6.071 s] [UYARI] C1       KURTARMA: 810 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[    6.267 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#31) - 9 iş parçacığı kalıcı olarak bloke ***
+[    6.267 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    6.285 s] [UYARI] C2       KURTARMA: 259 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    6.469 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#32) - 9 iş parçacığı kalıcı olarak bloke ***
+[    6.469 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    6.486 s] [UYARI] C2       KURTARMA: 99 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    6.670 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#33) - 9 iş parçacığı kalıcı olarak bloke ***
+[    6.670 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    6.680 s] [UYARI] C2       KURTARMA: 259 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    6.870 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#34) - 9 iş parçacığı kalıcı olarak bloke ***
+[    6.870 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    6.882 s] [UYARI] C2       KURTARMA: 1601 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    7.074 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#35) - 9 iş parçacığı kalıcı olarak bloke ***
+[    7.074 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    7.090 s] [UYARI] C2       KURTARMA: 259 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    7.279 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#36) - 9 iş parçacığı kalıcı olarak bloke ***
+[    7.279 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    7.288 s] [UYARI] C2       KURTARMA: 1601 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    7.480 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#37) - 9 iş parçacığı kalıcı olarak bloke ***
+[    7.484 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    7.490 s] [UYARI] C2       KURTARMA: 759 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    7.685 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#38) - 9 iş parçacığı kalıcı olarak bloke ***
+[    7.685 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    7.690 s] [UYARI] C2       KURTARMA: 165 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    7.886 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#39) - 9 iş parçacığı kalıcı olarak bloke ***
+[    7.886 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    7.905 s] [UYARI] C2       KURTARMA: 759 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    8.087 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#40) - 9 iş parçacığı kalıcı olarak bloke ***
+[    8.090 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    8.091 s] [UYARI] C2       KURTARMA: 165 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    8.291 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#41) - 9 iş parçacığı kalıcı olarak bloke ***
+[    8.295 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    8.298 s] [UYARI] C2       KURTARMA: 759 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    8.496 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#42) - 9 iş parçacığı kalıcı olarak bloke ***
+[    8.499 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    8.510 s] [UYARI] C2       KURTARMA: 253 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    8.701 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#43) - 9 iş parçacığı kalıcı olarak bloke ***
+[    8.701 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    8.713 s] [UYARI] C2       KURTARMA: 759 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    8.902 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#44) - 9 iş parçacığı kalıcı olarak bloke ***
+[    8.902 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    8.918 s] [UYARI] C2       KURTARMA: 1621 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[    9.103 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#45) - 9 iş parçacığı kalıcı olarak bloke ***
+[    9.106 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    9.113 s] [UYARI] C1       KURTARMA: 691 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[    9.307 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#46) - 9 iş parçacığı kalıcı olarak bloke ***
+[    9.308 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    9.316 s] [UYARI] C1       KURTARMA: 190 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[    9.508 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#47) - 9 iş parçacığı kalıcı olarak bloke ***
+[    9.509 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    9.518 s] [UYARI] C1       KURTARMA: 1519 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[    9.710 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#48) - 9 iş parçacığı kalıcı olarak bloke ***
+[    9.710 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    9.730 s] [UYARI] C1       KURTARMA: 820 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[    9.911 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#49) - 9 iş parçacığı kalıcı olarak bloke ***
+[    9.911 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[    9.915 s] [UYARI] C1       KURTARMA: 3243 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   10.038 s] [BILGI] ANA      durum t=10s üretilen=89 tüketilen=119 | A:3/5 B:0/5 | kilitlenme=49
+[   10.111 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#50) - 9 iş parçacığı kalıcı olarak bloke ***
+[   10.111 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   10.129 s] [UYARI] C1       KURTARMA: 967 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   10.312 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#51) - 9 iş parçacığı kalıcı olarak bloke ***
+[   10.312 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   10.328 s] [UYARI] C2       KURTARMA: 567 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   10.513 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#52) - 9 iş parçacığı kalıcı olarak bloke ***
+[   10.513 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   10.517 s] [UYARI] C2       KURTARMA: 203 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   10.714 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#53) - 9 iş parçacığı kalıcı olarak bloke ***
+[   10.717 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   10.719 s] [UYARI] C2       KURTARMA: 32 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   10.918 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#54) - 9 iş parçacığı kalıcı olarak bloke ***
+[   10.918 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   10.925 s] [UYARI] C1       KURTARMA: 462 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   11.119 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#55) - 9 iş parçacığı kalıcı olarak bloke ***
+[   11.119 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   11.134 s] [UYARI] C1       KURTARMA: 143 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   11.319 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#56) - 9 iş parçacığı kalıcı olarak bloke ***
+[   11.320 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   11.331 s] [UYARI] C1       KURTARMA: 585 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   11.521 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#57) - 9 iş parçacığı kalıcı olarak bloke ***
+[   11.521 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   11.526 s] [UYARI] C2       KURTARMA: 744 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   11.721 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#58) - 9 iş parçacığı kalıcı olarak bloke ***
+[   11.724 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   11.741 s] [UYARI] C1       KURTARMA: 262 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   11.925 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#59) - 9 iş parçacığı kalıcı olarak bloke ***
+[   11.925 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   11.946 s] [UYARI] C1       KURTARMA: 65 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   12.126 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#60) - 9 iş parçacığı kalıcı olarak bloke ***
+[   12.129 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   12.134 s] [UYARI] C1       KURTARMA: 65 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   12.330 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#61) - 9 iş parçacığı kalıcı olarak bloke ***
+[   12.334 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   12.337 s] [UYARI] C1       KURTARMA: 909 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   12.535 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#62) - 9 iş parçacığı kalıcı olarak bloke ***
+[   12.535 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   12.537 s] [UYARI] C1       KURTARMA: 204 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   12.736 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#63) - 9 iş parçacığı kalıcı olarak bloke ***
+[   12.736 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   12.736 s] [UYARI] C2       KURTARMA: 62 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   12.936 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#64) - 9 iş parçacığı kalıcı olarak bloke ***
+[   12.936 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   12.949 s] [UYARI] C1       KURTARMA: 336 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   13.137 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#65) - 9 iş parçacığı kalıcı olarak bloke ***
+[   13.138 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   13.142 s] [UYARI] C2       KURTARMA: 225 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   13.339 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#66) - 9 iş parçacığı kalıcı olarak bloke ***
+[   13.340 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   13.345 s] [UYARI] C1       KURTARMA: 331 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   13.541 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#67) - 9 iş parçacığı kalıcı olarak bloke ***
+[   13.544 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   13.557 s] [UYARI] C2       KURTARMA: 864 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   13.745 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#68) - 9 iş parçacığı kalıcı olarak bloke ***
+[   13.748 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   13.752 s] [UYARI] C2       KURTARMA: 233 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   13.949 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#69) - 9 iş parçacığı kalıcı olarak bloke ***
+[   13.949 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   13.962 s] [UYARI] C2       KURTARMA: 663 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   14.150 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#70) - 9 iş parçacığı kalıcı olarak bloke ***
+[   14.150 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   14.150 s] [UYARI] C1       KURTARMA: 315 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   14.351 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#71) - 9 iş parçacığı kalıcı olarak bloke ***
+[   14.354 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   14.374 s] [UYARI] C1       KURTARMA: 604 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   14.555 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#72) - 9 iş parçacığı kalıcı olarak bloke ***
+[   14.555 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   14.563 s] [UYARI] C1       KURTARMA: 566 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   14.757 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#73) - 9 iş parçacığı kalıcı olarak bloke ***
+[   14.759 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   14.760 s] [UYARI] C2       KURTARMA: 6279 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   14.960 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#74) - 9 iş parçacığı kalıcı olarak bloke ***
+[   14.962 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   14.965 s] [UYARI] C1       KURTARMA: 566 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   15.058 s] [BILGI] ANA      durum t=15s üretilen=146 tüketilen=201 | A:4/5 B:2/5 | kilitlenme=74
+[   15.164 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#75) - 9 iş parçacığı kalıcı olarak bloke ***
+[   15.164 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   15.178 s] [UYARI] C1       KURTARMA: 1101 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   15.365 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#76) - 9 iş parçacığı kalıcı olarak bloke ***
+[   15.369 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   15.377 s] [UYARI] C1       KURTARMA: 3719 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   15.570 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#77) - 9 iş parçacığı kalıcı olarak bloke ***
+[   15.570 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   15.584 s] [UYARI] C2       KURTARMA: 509 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   15.771 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#78) - 9 iş parçacığı kalıcı olarak bloke ***
+[   15.774 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   15.780 s] [UYARI] C2       KURTARMA: 7439 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   15.974 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#79) - 9 iş parçacığı kalıcı olarak bloke ***
+[   15.975 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   15.992 s] [UYARI] C1       KURTARMA: 450 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   16.176 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#80) - 9 iş parçacığı kalıcı olarak bloke ***
+[   16.176 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   16.182 s] [UYARI] C1       KURTARMA: 1627 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   16.377 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#81) - 9 iş parçacığı kalıcı olarak bloke ***
+[   16.377 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   16.381 s] [UYARI] C2       KURTARMA: 177 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   16.578 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#82) - 9 iş parçacığı kalıcı olarak bloke ***
+[   16.578 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   16.580 s] [UYARI] C1       KURTARMA: 505 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   16.779 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#83) - 9 iş parçacığı kalıcı olarak bloke ***
+[   16.779 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   16.782 s] [UYARI] C1       KURTARMA: 833 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   16.980 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#84) - 9 iş parçacığı kalıcı olarak bloke ***
+[   16.984 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   16.989 s] [UYARI] C1       KURTARMA: 890 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   17.185 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#85) - 9 iş parçacığı kalıcı olarak bloke ***
+[   17.185 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   17.203 s] [UYARI] C1       KURTARMA: 890 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   17.386 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#86) - 9 iş parçacığı kalıcı olarak bloke ***
+[   17.386 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   17.398 s] [UYARI] C1       KURTARMA: 890 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   17.587 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#87) - 9 iş parçacığı kalıcı olarak bloke ***
+[   17.587 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   17.598 s] [UYARI] C2       KURTARMA: 850 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   17.788 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#88) - 9 iş parçacığı kalıcı olarak bloke ***
+[   17.788 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   17.804 s] [UYARI] C1       KURTARMA: 438 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   17.989 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#89) - 9 iş parçacığı kalıcı olarak bloke ***
+[   17.990 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   18.000 s] [UYARI] C1       KURTARMA: 438 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   18.191 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#90) - 9 iş parçacığı kalıcı olarak bloke ***
+[   18.192 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   18.210 s] [UYARI] C1       KURTARMA: 1483 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   18.393 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#91) - 9 iş parçacığı kalıcı olarak bloke ***
+[   18.393 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   18.412 s] [UYARI] C2       KURTARMA: 269 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   18.593 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#92) - 9 iş parçacığı kalıcı olarak bloke ***
+[   18.595 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   18.613 s] [UYARI] C2       KURTARMA: 2967 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   18.796 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#93) - 9 iş parçacığı kalıcı olarak bloke ***
+[   18.796 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   18.807 s] [UYARI] C1       KURTARMA: 35 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   18.997 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#94) - 9 iş parçacığı kalıcı olarak bloke ***
+[   18.997 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   19.004 s] [UYARI] C1       KURTARMA: 276 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   19.198 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#95) - 9 iş parçacığı kalıcı olarak bloke ***
+[   19.202 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   19.208 s] [UYARI] C1       KURTARMA: 35 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   19.403 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#96) - 9 iş parçacığı kalıcı olarak bloke ***
+[   19.403 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   19.418 s] [UYARI] C2       KURTARMA: 3195 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   19.605 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#97) - 9 iş parçacığı kalıcı olarak bloke ***
+[   19.609 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   19.614 s] [UYARI] C1       KURTARMA: 674 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   19.810 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#98) - 9 iş parçacığı kalıcı olarak bloke ***
+[   19.810 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   19.818 s] [UYARI] C1       KURTARMA: 192 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   20.011 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#99) - 9 iş parçacığı kalıcı olarak bloke ***
+[   20.011 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   20.022 s] [UYARI] C1       KURTARMA: 300 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   20.077 s] [BILGI] ANA      durum t=20s üretilen=203 tüketilen=284 | A:4/5 B:2/5 | kilitlenme=99
+[   20.212 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#100) - 9 iş parçacığı kalıcı olarak bloke ***
+[   20.212 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   20.224 s] [UYARI] C1       KURTARMA: 198 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   20.413 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#101) - 9 iş parçacığı kalıcı olarak bloke ***
+[   20.413 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   20.433 s] [UYARI] C1       KURTARMA: 198 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   20.613 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#102) - 9 iş parçacığı kalıcı olarak bloke ***
+[   20.613 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   20.627 s] [UYARI] C1       KURTARMA: 198 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   20.814 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#103) - 9 iş parçacığı kalıcı olarak bloke ***
+[   20.814 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   20.814 s] [UYARI] C1       KURTARMA: 252 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   21.016 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#104) - 9 iş parçacığı kalıcı olarak bloke ***
+[   21.016 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   21.035 s] [UYARI] C2       KURTARMA: 369 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   21.216 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#105) - 9 iş parçacığı kalıcı olarak bloke ***
+[   21.216 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   21.231 s] [UYARI] C1       KURTARMA: 828 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   21.417 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#106) - 9 iş parçacığı kalıcı olarak bloke ***
+[   21.421 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   21.425 s] [UYARI] C2       KURTARMA: 903 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   21.621 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#107) - 9 iş parçacığı kalıcı olarak bloke ***
+[   21.622 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   21.628 s] [UYARI] C2       KURTARMA: 903 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   21.823 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#108) - 9 iş parçacığı kalıcı olarak bloke ***
+[   21.823 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   21.825 s] [UYARI] C2       KURTARMA: 788 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   22.023 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#109) - 9 iş parçacığı kalıcı olarak bloke ***
+[   22.024 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   22.029 s] [UYARI] C2       KURTARMA: 1657 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   22.224 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#110) - 9 iş parçacığı kalıcı olarak bloke ***
+[   22.227 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   22.229 s] [UYARI] C2       KURTARMA: 684 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   22.428 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#111) - 9 iş parçacığı kalıcı olarak bloke ***
+[   22.428 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   22.445 s] [UYARI] C2       KURTARMA: 1207 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   22.629 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#112) - 9 iş parçacığı kalıcı olarak bloke ***
+[   22.629 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   22.648 s] [UYARI] C2       KURTARMA: 221 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   22.830 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#113) - 9 iş parçacığı kalıcı olarak bloke ***
+[   22.834 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   22.851 s] [UYARI] C2       KURTARMA: 2211 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   23.035 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#114) - 9 iş parçacığı kalıcı olarak bloke ***
+[   23.035 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   23.047 s] [UYARI] C1       KURTARMA: 684 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   23.236 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#115) - 9 iş parçacığı kalıcı olarak bloke ***
+[   23.236 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   23.247 s] [UYARI] C2       KURTARMA: 221 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   23.437 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#116) - 9 iş parçacığı kalıcı olarak bloke ***
+[   23.437 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   23.457 s] [UYARI] C2       KURTARMA: 1793 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   23.638 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#117) - 9 iş parçacığı kalıcı olarak bloke ***
+[   23.638 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   23.642 s] [UYARI] C1       KURTARMA: 813 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   23.838 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#118) - 9 iş parçacığı kalıcı olarak bloke ***
+[   23.838 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   23.851 s] [UYARI] C2       KURTARMA: 1793 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   24.040 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#119) - 9 iş parçacığı kalıcı olarak bloke ***
+[   24.040 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   24.051 s] [UYARI] C1       KURTARMA: 393 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   24.241 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#120) - 9 iş parçacığı kalıcı olarak bloke ***
+[   24.244 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   24.247 s] [UYARI] C2       KURTARMA: 1793 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   24.445 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#121) - 9 iş parçacığı kalıcı olarak bloke ***
+[   24.445 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   24.462 s] [UYARI] C1       KURTARMA: 679 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   24.646 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#122) - 9 iş parçacığı kalıcı olarak bloke ***
+[   24.646 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   24.662 s] [UYARI] C2       KURTARMA: 1837 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   24.847 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#123) - 9 iş parçacığı kalıcı olarak bloke ***
+[   24.847 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   24.856 s] [UYARI] C2       KURTARMA: 555 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   25.047 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#124) - 9 iş parçacığı kalıcı olarak bloke ***
+[   25.050 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   25.052 s] [UYARI] C1       KURTARMA: 1859 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   25.100 s] [BILGI] ANA      durum t=25s üretilen=248 tüketilen=356 | A:2/5 B:2/5 | kilitlenme=124
+[   25.251 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#125) - 9 iş parçacığı kalıcı olarak bloke ***
+[   25.251 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   25.261 s] [UYARI] C1       KURTARMA: 928 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   25.452 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#126) - 9 iş parçacığı kalıcı olarak bloke ***
+[   25.454 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   25.456 s] [UYARI] C2       KURTARMA: 555 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   25.656 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#127) - 9 iş parçacığı kalıcı olarak bloke ***
+[   25.656 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   25.661 s] [UYARI] C2       KURTARMA: 555 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   25.856 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#128) - 9 iş parçacığı kalıcı olarak bloke ***
+[   25.856 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   25.862 s] [UYARI] C2       KURTARMA: 683 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   26.057 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#129) - 9 iş parçacığı kalıcı olarak bloke ***
+[   26.057 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   26.067 s] [UYARI] C2       KURTARMA: 555 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   26.259 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#130) - 9 iş parçacığı kalıcı olarak bloke ***
+[   26.262 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   26.278 s] [UYARI] C2       KURTARMA: 683 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   26.463 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#131) - 9 iş parçacığı kalıcı olarak bloke ***
+[   26.463 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   26.464 s] [UYARI] C2       KURTARMA: 548 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   26.664 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#132) - 9 iş parçacığı kalıcı olarak bloke ***
+[   26.665 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   26.679 s] [UYARI] C1       KURTARMA: 333 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   26.866 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#133) - 9 iş parçacığı kalıcı olarak bloke ***
+[   26.869 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   26.884 s] [UYARI] C1       KURTARMA: 282 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   27.070 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#134) - 9 iş parçacığı kalıcı olarak bloke ***
+[   27.074 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   27.090 s] [UYARI] C2       KURTARMA: 1295 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   27.274 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#135) - 9 iş parçacığı kalıcı olarak bloke ***
+[   27.278 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   27.295 s] [UYARI] C1       KURTARMA: 1097 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   27.479 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#136) - 9 iş parçacığı kalıcı olarak bloke ***
+[   27.482 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   27.485 s] [UYARI] C1       KURTARMA: 642 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   27.683 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#137) - 9 iş parçacığı kalıcı olarak bloke ***
+[   27.687 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   27.702 s] [UYARI] C2       KURTARMA: 747 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   27.888 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#138) - 9 iş parçacığı kalıcı olarak bloke ***
+[   27.888 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   27.896 s] [UYARI] C1       KURTARMA: 642 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   28.089 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#139) - 9 iş parçacığı kalıcı olarak bloke ***
+[   28.089 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   28.102 s] [UYARI] C1       KURTARMA: 920 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   28.291 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#140) - 9 iş parçacığı kalıcı olarak bloke ***
+[   28.291 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   28.310 s] [UYARI] C1       KURTARMA: 920 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   28.491 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#141) - 9 iş parçacığı kalıcı olarak bloke ***
+[   28.492 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   28.506 s] [UYARI] C2       KURTARMA: 851 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   28.692 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#142) - 9 iş parçacığı kalıcı olarak bloke ***
+[   28.692 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   28.697 s] [UYARI] C2       KURTARMA: 937 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   28.893 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#143) - 9 iş parçacığı kalıcı olarak bloke ***
+[   28.893 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   28.905 s] [UYARI] C2       KURTARMA: 371 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   29.094 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#144) - 9 iş parçacığı kalıcı olarak bloke ***
+[   29.094 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   29.103 s] [UYARI] C2       KURTARMA: 937 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   29.295 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#145) - 9 iş parçacığı kalıcı olarak bloke ***
+[   29.295 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   29.307 s] [UYARI] C2       KURTARMA: 3191 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   29.496 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#146) - 9 iş parçacığı kalıcı olarak bloke ***
+[   29.500 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   29.508 s] [UYARI] C2       KURTARMA: 923 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   29.701 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#147) - 9 iş parçacığı kalıcı olarak bloke ***
+[   29.704 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   29.723 s] [UYARI] C2       KURTARMA: 3191 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   29.905 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#148) - 9 iş parçacığı kalıcı olarak bloke ***
+[   29.905 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   29.910 s] [UYARI] C2       KURTARMA: 860 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   30.021 s] [BILGI] ANA      durum t=30s üretilen=293 tüketilen=423 | A:0/5 B:4/5 | kilitlenme=148
+[   30.106 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#149) - 9 iş parçacığı kalıcı olarak bloke ***
+[   30.106 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   30.114 s] [UYARI] C2       KURTARMA: 3191 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   30.307 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#150) - 9 iş parçacığı kalıcı olarak bloke ***
+[   30.307 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   30.315 s] [UYARI] C2       KURTARMA: 365 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   30.508 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#151) - 9 iş parçacığı kalıcı olarak bloke ***
+[   30.511 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   30.525 s] [UYARI] C2       KURTARMA: 3191 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   30.712 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#152) - 9 iş parçacığı kalıcı olarak bloke ***
+[   30.712 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   30.720 s] [UYARI] C1       KURTARMA: 430 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   30.913 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#153) - 9 iş parçacığı kalıcı olarak bloke ***
+[   30.913 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   30.914 s] [UYARI] C2       KURTARMA: 941 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   31.113 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#154) - 9 iş parçacığı kalıcı olarak bloke ***
+[   31.113 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   31.119 s] [UYARI] C2       KURTARMA: 1461 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   31.314 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#155) - 9 iş parçacığı kalıcı olarak bloke ***
+[   31.317 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   31.338 s] [UYARI] C2       KURTARMA: 892 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   31.518 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#156) - 9 iş parçacığı kalıcı olarak bloke ***
+[   31.518 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   31.521 s] [UYARI] C2       KURTARMA: 972 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   31.719 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#157) - 9 iş parçacığı kalıcı olarak bloke ***
+[   31.719 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   31.737 s] [UYARI] C2       KURTARMA: 892 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   31.919 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#158) - 9 iş parçacığı kalıcı olarak bloke ***
+[   31.919 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   31.931 s] [UYARI] C1       KURTARMA: 845 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   32.120 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#159) - 9 iş parçacığı kalıcı olarak bloke ***
+[   32.120 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   32.135 s] [UYARI] C2       KURTARMA: 892 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   32.320 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#160) - 9 iş parçacığı kalıcı olarak bloke ***
+[   32.324 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   32.328 s] [UYARI] C1       KURTARMA: 1461 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   32.525 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#161) - 9 iş parçacığı kalıcı olarak bloke ***
+[   32.525 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   32.525 s] [UYARI] C1       KURTARMA: 1139 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   32.726 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#162) - 9 iş parçacığı kalıcı olarak bloke ***
+[   32.726 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   32.741 s] [UYARI] C2       KURTARMA: 260 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   32.927 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#163) - 9 iş parçacığı kalıcı olarak bloke ***
+[   32.927 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   32.936 s] [UYARI] C1       KURTARMA: 1785 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   33.128 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#164) - 9 iş parçacığı kalıcı olarak bloke ***
+[   33.131 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   33.139 s] [UYARI] C1       KURTARMA: 1785 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   33.332 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#165) - 9 iş parçacığı kalıcı olarak bloke ***
+[   33.332 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   33.335 s] [UYARI] C1       KURTARMA: 509 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   33.533 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#166) - 9 iş parçacığı kalıcı olarak bloke ***
+[   33.536 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   33.549 s] [UYARI] C1       KURTARMA: 509 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   33.737 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#167) - 9 iş parçacığı kalıcı olarak bloke ***
+[   33.737 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   33.753 s] [UYARI] C1       KURTARMA: 962 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   33.938 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#168) - 9 iş parçacığı kalıcı olarak bloke ***
+[   33.938 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   33.953 s] [UYARI] C1       KURTARMA: 509 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   34.139 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#169) - 9 iş parçacığı kalıcı olarak bloke ***
+[   34.139 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   34.143 s] [UYARI] C1       KURTARMA: 509 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   34.340 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#170) - 9 iş parçacığı kalıcı olarak bloke ***
+[   34.341 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   34.351 s] [UYARI] C1       KURTARMA: 683 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   34.542 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#171) - 9 iş parçacığı kalıcı olarak bloke ***
+[   34.542 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   34.555 s] [UYARI] C1       KURTARMA: 114 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   34.743 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#172) - 9 iş parçacığı kalıcı olarak bloke ***
+[   34.743 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   34.755 s] [UYARI] C1       KURTARMA: 443 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   34.944 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#173) - 9 iş parçacığı kalıcı olarak bloke ***
+[   34.944 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   34.961 s] [UYARI] C2       KURTARMA: 367 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   35.041 s] [BILGI] ANA      durum t=35s üretilen=346 tüketilen=496 | A:3/5 B:2/5 | kilitlenme=173
+[   35.145 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#174) - 9 iş parçacığı kalıcı olarak bloke ***
+[   35.145 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   35.159 s] [UYARI] C1       KURTARMA: 695 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   35.345 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#175) - 9 iş parçacığı kalıcı olarak bloke ***
+[   35.345 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   35.347 s] [UYARI] C1       KURTARMA: 930 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   35.546 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#176) - 9 iş parçacığı kalıcı olarak bloke ***
+[   35.550 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   35.559 s] [UYARI] C1       KURTARMA: 930 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   35.751 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#177) - 9 iş parçacığı kalıcı olarak bloke ***
+[   35.751 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   35.752 s] [UYARI] C2       KURTARMA: 461 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   35.955 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#178) - 9 iş parçacığı kalıcı olarak bloke ***
+[   35.955 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   35.972 s] [UYARI] C2       KURTARMA: 1893 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   36.156 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#179) - 9 iş parçacığı kalıcı olarak bloke ***
+[   36.156 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   36.167 s] [UYARI] C1       KURTARMA: 930 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   36.357 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#180) - 9 iş parçacığı kalıcı olarak bloke ***
+[   36.361 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   36.363 s] [UYARI] C2       KURTARMA: 1893 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   36.562 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#181) - 9 iş parçacığı kalıcı olarak bloke ***
+[   36.562 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   36.579 s] [UYARI] C1       KURTARMA: 264 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   36.763 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#182) - 9 iş parçacığı kalıcı olarak bloke ***
+[   36.766 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   36.772 s] [UYARI] C1       KURTARMA: 624 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   36.967 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#183) - 9 iş parçacığı kalıcı olarak bloke ***
+[   36.970 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   36.981 s] [UYARI] C1       KURTARMA: 624 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   37.171 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#184) - 9 iş parçacığı kalıcı olarak bloke ***
+[   37.171 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   37.176 s] [UYARI] C2       KURTARMA: 748 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   37.372 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#185) - 9 iş parçacığı kalıcı olarak bloke ***
+[   37.372 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   37.374 s] [UYARI] C1       KURTARMA: 280 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   37.573 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#186) - 9 iş parçacığı kalıcı olarak bloke ***
+[   37.573 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   37.574 s] [UYARI] C1       KURTARMA: 16 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   37.774 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#187) - 9 iş parçacığı kalıcı olarak bloke ***
+[   37.774 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   37.790 s] [UYARI] C2       KURTARMA: 454 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   37.975 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#188) - 9 iş parçacığı kalıcı olarak bloke ***
+[   37.978 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   37.984 s] [UYARI] C1       KURTARMA: 16 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   38.179 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#189) - 9 iş parçacığı kalıcı olarak bloke ***
+[   38.183 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   38.191 s] [UYARI] C2       KURTARMA: 78 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   38.384 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#190) - 9 iş parçacığı kalıcı olarak bloke ***
+[   38.384 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   38.396 s] [UYARI] C2       KURTARMA: 5391 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   38.588 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#191) - 9 iş parçacığı kalıcı olarak bloke ***
+[   38.592 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   38.601 s] [UYARI] C1       KURTARMA: 759 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   38.793 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#192) - 9 iş parçacığı kalıcı olarak bloke ***
+[   38.796 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   38.811 s] [UYARI] C1       KURTARMA: 666 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   38.997 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#193) - 9 iş parçacığı kalıcı olarak bloke ***
+[   38.997 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   39.006 s] [UYARI] C2       KURTARMA: 325 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   39.198 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#194) - 9 iş parçacığı kalıcı olarak bloke ***
+[   39.198 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   39.214 s] [UYARI] C1       KURTARMA: 301 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   39.399 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#195) - 9 iş parçacığı kalıcı olarak bloke ***
+[   39.403 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   39.422 s] [UYARI] C2       KURTARMA: 1779 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   39.604 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#196) - 9 iş parçacığı kalıcı olarak bloke ***
+[   39.604 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   39.610 s] [UYARI] C2       KURTARMA: 1779 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   39.809 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#197) - 9 iş parçacığı kalıcı olarak bloke ***
+[   39.809 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   39.816 s] [UYARI] C1       KURTARMA: 1769 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   40.009 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#198) - 9 iş parçacığı kalıcı olarak bloke ***
+[   40.010 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   40.018 s] [UYARI] C1       KURTARMA: 1769 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   40.062 s] [BILGI] ANA      durum t=40s üretilen=405 tüketilen=586 | A:4/5 B:2/5 | kilitlenme=198
+[   40.210 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#199) - 9 iş parçacığı kalıcı olarak bloke ***
+[   40.210 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   40.217 s] [UYARI] C1       KURTARMA: 745 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   40.411 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#200) - 9 iş parçacığı kalıcı olarak bloke ***
+[   40.411 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   40.419 s] [UYARI] C2       KURTARMA: 198 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   40.611 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#201) - 9 iş parçacığı kalıcı olarak bloke ***
+[   40.612 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   40.620 s] [UYARI] C2       KURTARMA: 198 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   40.813 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#202) - 9 iş parçacığı kalıcı olarak bloke ***
+[   40.815 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   40.830 s] [UYARI] C2       KURTARMA: 1491 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   41.016 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#203) - 9 iş parçacığı kalıcı olarak bloke ***
+[   41.017 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   41.028 s] [UYARI] C2       KURTARMA: 292 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   41.218 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#204) - 9 iş parçacığı kalıcı olarak bloke ***
+[   41.218 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   41.220 s] [UYARI] C2       KURTARMA: 1491 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   41.419 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#205) - 9 iş parçacığı kalıcı olarak bloke ***
+[   41.419 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   41.429 s] [UYARI] C1       KURTARMA: 243 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   41.620 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#206) - 9 iş parçacığı kalıcı olarak bloke ***
+[   41.624 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   41.628 s] [UYARI] C1       KURTARMA: 887 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   41.825 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#207) - 9 iş parçacığı kalıcı olarak bloke ***
+[   41.828 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   41.839 s] [UYARI] C1       KURTARMA: 725 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   42.029 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#208) - 9 iş parçacığı kalıcı olarak bloke ***
+[   42.033 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   42.035 s] [UYARI] C2       KURTARMA: 1805 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   42.234 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#209) - 9 iş parçacığı kalıcı olarak bloke ***
+[   42.234 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   42.252 s] [UYARI] C2       KURTARMA: 718 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   42.435 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#210) - 9 iş parçacığı kalıcı olarak bloke ***
+[   42.435 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   42.435 s] [UYARI] C1       KURTARMA: 995 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   42.636 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#211) - 9 iş parçacığı kalıcı olarak bloke ***
+[   42.636 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   42.648 s] [UYARI] C1       KURTARMA: 1437 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   42.837 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#212) - 9 iş parçacığı kalıcı olarak bloke ***
+[   42.837 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   42.840 s] [UYARI] C1       KURTARMA: 48 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   43.037 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#213) - 9 iş parçacığı kalıcı olarak bloke ***
+[   43.037 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   43.038 s] [UYARI] C2       KURTARMA: 28479 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   43.239 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#214) - 9 iş parçacığı kalıcı olarak bloke ***
+[   43.239 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   43.247 s] [UYARI] C1       KURTARMA: 48 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   43.440 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#215) - 9 iş parçacığı kalıcı olarak bloke ***
+[   43.440 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   43.450 s] [UYARI] C1       KURTARMA: 48 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   43.641 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#216) - 9 iş parçacığı kalıcı olarak bloke ***
+[   43.641 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   43.642 s] [UYARI] C1       KURTARMA: 81 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   43.842 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#217) - 9 iş parçacığı kalıcı olarak bloke ***
+[   43.842 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   43.858 s] [UYARI] C1       KURTARMA: 81 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   44.042 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#218) - 9 iş parçacığı kalıcı olarak bloke ***
+[   44.042 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   44.055 s] [UYARI] C1       KURTARMA: 485 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   44.243 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#219) - 9 iş parçacığı kalıcı olarak bloke ***
+[   44.243 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   44.261 s] [UYARI] C1       KURTARMA: 485 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   44.444 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#220) - 9 iş parçacığı kalıcı olarak bloke ***
+[   44.444 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   44.454 s] [UYARI] C1       KURTARMA: 485 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   44.645 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#221) - 9 iş parçacığı kalıcı olarak bloke ***
+[   44.645 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   44.656 s] [UYARI] C1       KURTARMA: 398 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   44.846 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#222) - 9 iş parçacığı kalıcı olarak bloke ***
+[   44.846 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   44.855 s] [UYARI] C2       KURTARMA: 181 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   45.047 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#223) - 9 iş parçacığı kalıcı olarak bloke ***
+[   45.047 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   45.052 s] [UYARI] C1       KURTARMA: 398 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   45.082 s] [BILGI] ANA      durum t=45s üretilen=466 tüketilen=677 | A:4/5 B:1/5 | kilitlenme=223
+[   45.248 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#224) - 9 iş parçacığı kalıcı olarak bloke ***
+[   45.251 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   45.268 s] [UYARI] C2       KURTARMA: 1647 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   45.452 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#225) - 9 iş parçacığı kalıcı olarak bloke ***
+[   45.456 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   45.458 s] [UYARI] C2       KURTARMA: 3715 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   45.657 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#226) - 9 iş parçacığı kalıcı olarak bloke ***
+[   45.657 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   45.662 s] [UYARI] C2       KURTARMA: 499 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   45.861 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#227) - 9 iş parçacığı kalıcı olarak bloke ***
+[   45.862 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   45.867 s] [UYARI] C2       KURTARMA: 141 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   46.062 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#228) - 9 iş parçacığı kalıcı olarak bloke ***
+[   46.064 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   46.071 s] [UYARI] C2       KURTARMA: 569 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   46.264 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#229) - 9 iş parçacığı kalıcı olarak bloke ***
+[   46.265 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   46.272 s] [UYARI] C2       KURTARMA: 602 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   46.466 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#230) - 9 iş parçacığı kalıcı olarak bloke ***
+[   46.466 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   46.481 s] [UYARI] C2       KURTARMA: 569 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   46.667 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#231) - 9 iş parçacığı kalıcı olarak bloke ***
+[   46.667 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   46.681 s] [UYARI] C2       KURTARMA: 602 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   46.868 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#232) - 9 iş parçacığı kalıcı olarak bloke ***
+[   46.868 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   46.875 s] [UYARI] C2       KURTARMA: 569 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   47.069 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#233) - 9 iş parçacığı kalıcı olarak bloke ***
+[   47.070 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   47.082 s] [UYARI] C1       KURTARMA: 953 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   47.271 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#234) - 9 iş parçacığı kalıcı olarak bloke ***
+[   47.271 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   47.274 s] [UYARI] C1       KURTARMA: 1431 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   47.473 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#235) - 9 iş parçacığı kalıcı olarak bloke ***
+[   47.477 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   47.480 s] [UYARI] C1       KURTARMA: 1431 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   47.678 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#236) - 9 iş parçacığı kalıcı olarak bloke ***
+[   47.682 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   47.696 s] [UYARI] C2       KURTARMA: 191 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   47.882 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#237) - 9 iş parçacığı kalıcı olarak bloke ***
+[   47.882 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   47.897 s] [UYARI] C2       KURTARMA: 681 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   48.083 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#238) - 9 iş parçacığı kalıcı olarak bloke ***
+[   48.083 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   48.089 s] [UYARI] C2       KURTARMA: 681 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   48.284 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#239) - 9 iş parçacığı kalıcı olarak bloke ***
+[   48.284 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   48.304 s] [UYARI] C2       KURTARMA: 2863 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   48.485 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#240) - 9 iş parçacığı kalıcı olarak bloke ***
+[   48.485 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   48.498 s] [UYARI] C2       KURTARMA: 681 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   48.686 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#241) - 9 iş parçacığı kalıcı olarak bloke ***
+[   48.686 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   48.701 s] [UYARI] C2       KURTARMA: 776 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   48.887 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#242) - 9 iş parçacığı kalıcı olarak bloke ***
+[   48.891 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   48.897 s] [UYARI] C1       KURTARMA: 944 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   49.091 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#243) - 9 iş parçacığı kalıcı olarak bloke ***
+[   49.093 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   49.106 s] [UYARI] C1       KURTARMA: 693 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   49.294 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#244) - 9 iş parçacığı kalıcı olarak bloke ***
+[   49.297 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   49.309 s] [UYARI] C1       KURTARMA: 516 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   49.497 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#245) - 9 iş parçacığı kalıcı olarak bloke ***
+[   49.501 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   49.505 s] [UYARI] C1       KURTARMA: 516 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   49.701 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#246) - 9 iş parçacığı kalıcı olarak bloke ***
+[   49.705 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   49.722 s] [UYARI] C1       KURTARMA: 707 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   49.906 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#247) - 9 iş parçacığı kalıcı olarak bloke ***
+[   49.906 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   49.911 s] [UYARI] C1       KURTARMA: 707 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   50.003 s] [BILGI] ANA      durum t=50s üretilen=512 tüketilen=744 | A:4/5 B:0/5 | kilitlenme=247
+[   50.106 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#248) - 9 iş parçacığı kalıcı olarak bloke ***
+[   50.107 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   50.111 s] [UYARI] C1       KURTARMA: 1793 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   50.308 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#249) - 9 iş parçacığı kalıcı olarak bloke ***
+[   50.309 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   50.324 s] [UYARI] C1       KURTARMA: 104 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   50.509 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#250) - 9 iş parçacığı kalıcı olarak bloke ***
+[   50.511 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   50.517 s] [UYARI] C2       KURTARMA: 828 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   50.711 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#251) - 9 iş parçacığı kalıcı olarak bloke ***
+[   50.711 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   50.731 s] [UYARI] C1       KURTARMA: 939 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   50.916 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#252) - 9 iş parçacığı kalıcı olarak bloke ***
+[   50.916 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   50.927 s] [UYARI] C1       KURTARMA: 759 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   51.117 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#253) - 9 iş parçacığı kalıcı olarak bloke ***
+[   51.117 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   51.126 s] [UYARI] C1       KURTARMA: 915 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   51.317 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#254) - 9 iş parçacığı kalıcı olarak bloke ***
+[   51.318 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   51.321 s] [UYARI] C1       KURTARMA: 159 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   51.518 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#255) - 9 iş parçacığı kalıcı olarak bloke ***
+[   51.518 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   51.524 s] [UYARI] C1       KURTARMA: 931 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   51.718 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#256) - 9 iş parçacığı kalıcı olarak bloke ***
+[   51.718 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   51.734 s] [UYARI] C1       KURTARMA: 931 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   51.919 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#257) - 9 iş parçacığı kalıcı olarak bloke ***
+[   51.919 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   51.935 s] [UYARI] C1       KURTARMA: 205 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   52.120 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#258) - 9 iş parçacığı kalıcı olarak bloke ***
+[   52.120 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   52.139 s] [UYARI] C2       KURTARMA: 581 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   52.320 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#259) - 9 iş parçacığı kalıcı olarak bloke ***
+[   52.320 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   52.321 s] [UYARI] C2       KURTARMA: 78 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   52.520 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#260) - 9 iş parçacığı kalıcı olarak bloke ***
+[   52.520 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   52.539 s] [UYARI] C2       KURTARMA: 685 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   52.721 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#261) - 9 iş parçacığı kalıcı olarak bloke ***
+[   52.722 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   52.730 s] [UYARI] C2       KURTARMA: 1203 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   52.923 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#262) - 9 iş parçacığı kalıcı olarak bloke ***
+[   52.924 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   52.935 s] [UYARI] C2       KURTARMA: 677 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   53.124 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#263) - 9 iş parçacığı kalıcı olarak bloke ***
+[   53.124 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   53.137 s] [UYARI] C2       KURTARMA: 1203 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   53.325 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#264) - 9 iş parçacığı kalıcı olarak bloke ***
+[   53.325 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   53.345 s] [UYARI] C1       KURTARMA: 950 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   53.526 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#265) - 9 iş parçacığı kalıcı olarak bloke ***
+[   53.526 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   53.529 s] [UYARI] C2       KURTARMA: 1203 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   53.726 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#266) - 9 iş parçacığı kalıcı olarak bloke ***
+[   53.726 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   53.746 s] [UYARI] C1       KURTARMA: 975 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   53.927 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#267) - 9 iş parçacığı kalıcı olarak bloke ***
+[   53.927 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   53.939 s] [UYARI] C1       KURTARMA: 4839 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   54.128 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#268) - 9 iş parçacığı kalıcı olarak bloke ***
+[   54.128 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   54.129 s] [UYARI] C1       KURTARMA: 461 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   54.329 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#269) - 9 iş parçacığı kalıcı olarak bloke ***
+[   54.329 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   54.334 s] [UYARI] C1       KURTARMA: 51 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   54.530 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#270) - 9 iş parçacığı kalıcı olarak bloke ***
+[   54.530 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   54.533 s] [UYARI] C2       KURTARMA: 250 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   54.731 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#271) - 9 iş parçacığı kalıcı olarak bloke ***
+[   54.731 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   54.742 s] [UYARI] C2       KURTARMA: 751 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   54.932 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#272) - 9 iş parçacığı kalıcı olarak bloke ***
+[   54.932 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   54.936 s] [UYARI] C2       KURTARMA: 1951 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   55.019 s] [BILGI] ANA      durum t=55s üretilen=570 tüketilen=829 | A:0/5 B:4/5 | kilitlenme=272
+[   55.133 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#273) - 9 iş parçacığı kalıcı olarak bloke ***
+[   55.134 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   55.137 s] [UYARI] C2       KURTARMA: 751 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   55.334 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#274) - 9 iş parçacığı kalıcı olarak bloke ***
+[   55.334 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   55.353 s] [UYARI] C2       KURTARMA: 1243 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   55.535 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#275) - 9 iş parçacığı kalıcı olarak bloke ***
+[   55.535 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   55.549 s] [UYARI] C1       KURTARMA: 915 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   55.736 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#276) - 9 iş parçacığı kalıcı olarak bloke ***
+[   55.736 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   55.755 s] [UYARI] C2       KURTARMA: 653 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   55.937 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#277) - 9 iş parçacığı kalıcı olarak bloke ***
+[   55.937 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   55.945 s] [UYARI] C1       KURTARMA: 852 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   56.138 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#278) - 9 iş parçacığı kalıcı olarak bloke ***
+[   56.138 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   56.155 s] [UYARI] C2       KURTARMA: 761 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   56.339 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#279) - 9 iş parçacığı kalıcı olarak bloke ***
+[   56.339 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   56.353 s] [UYARI] C1       KURTARMA: 1823 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   56.539 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#280) - 9 iş parçacığı kalıcı olarak bloke ***
+[   56.539 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   56.540 s] [UYARI] C2       KURTARMA: 360 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   56.740 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#281) - 9 iş parçacığı kalıcı olarak bloke ***
+[   56.741 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   56.752 s] [UYARI] C2       KURTARMA: 360 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   56.941 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#282) - 9 iş parçacığı kalıcı olarak bloke ***
+[   56.945 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   56.959 s] [UYARI] C2       KURTARMA: 411 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   57.146 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#283) - 9 iş parçacığı kalıcı olarak bloke ***
+[   57.146 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   57.164 s] [UYARI] C2       KURTARMA: 914 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   57.347 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#284) - 9 iş parçacığı kalıcı olarak bloke ***
+[   57.348 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   57.358 s] [UYARI] C2       KURTARMA: 420 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   57.549 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#285) - 9 iş parçacığı kalıcı olarak bloke ***
+[   57.549 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   57.565 s] [UYARI] C2       KURTARMA: 914 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   57.750 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#286) - 9 iş parçacığı kalıcı olarak bloke ***
+[   57.750 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   57.767 s] [UYARI] C1       KURTARMA: 440 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   57.951 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#287) - 9 iş parçacığı kalıcı olarak bloke ***
+[   57.951 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   57.972 s] [UYARI] C2       KURTARMA: 914 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   58.152 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#288) - 9 iş parçacığı kalıcı olarak bloke ***
+[   58.152 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   58.169 s] [UYARI] C1       KURTARMA: 978 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   58.352 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#289) - 9 iş parçacığı kalıcı olarak bloke ***
+[   58.353 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   58.357 s] [UYARI] C2       KURTARMA: 559 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   58.553 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#290) - 9 iş parçacığı kalıcı olarak bloke ***
+[   58.553 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   58.565 s] [UYARI] C2       KURTARMA: 559 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   58.753 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#291) - 9 iş parçacığı kalıcı olarak bloke ***
+[   58.753 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   58.758 s] [UYARI] C1       KURTARMA: 391 değerli öğe A tamponuna geri bırakıldı, A kilidi serbest
+[   58.954 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#292) - 9 iş parçacığı kalıcı olarak bloke ***
+[   58.954 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   58.961 s] [UYARI] C2       KURTARMA: 559 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   59.155 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#293) - 9 iş parçacığı kalıcı olarak bloke ***
+[   59.155 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   59.168 s] [UYARI] C2       KURTARMA: 559 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   59.355 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#294) - 9 iş parçacığı kalıcı olarak bloke ***
+[   59.356 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   59.359 s] [UYARI] C2       KURTARMA: 254 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   59.557 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#295) - 9 iş parçacığı kalıcı olarak bloke ***
+[   59.560 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   59.562 s] [UYARI] C2       KURTARMA: 559 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   59.761 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#296) - 9 iş parçacığı kalıcı olarak bloke ***
+[   59.761 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   59.767 s] [UYARI] C2       KURTARMA: 254 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   59.962 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#297) - 9 iş parçacığı kalıcı olarak bloke ***
+[   59.962 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (tuttuğu kilitleri bırakacak, öğeyi kaynak tampona geri koyacak)
+[   59.966 s] [UYARI] C2       KURTARMA: 559 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
+[   60.036 s] [BILGI] ANA      durum t=60s üretilen=622 tüketilen=907 | A:0/5 B:4/5 | kilitlenme=297
+[   60.036 s] [BILGI] ANA      süre doldu, iş parçacıkları durduruluyor
+[   60.040 s] [BILGI] C5       tüketici sonlandı (tüketilen: 190)
+[   60.040 s] [BILGI] P3       üretici sonlandı (üretilen: 142)
+[   60.040 s] [BILGI] P1       üretici sonlandı (üretilen: 178)
+[   60.040 s] [BILGI] C4       tüketici sonlandı (tüketilen: 234)
+[   60.040 s] [BILGI] C3       tüketici sonlandı (tüketilen: 192)
+[   60.046 s] [BILGI] C2       tüketici sonlandı (tüketilen: 160)
+[   60.051 s] [BILGI] C1       tüketici sonlandı (tüketilen: 131)
+[   60.051 s] [BILGI] P4       üretici sonlandı (üretilen: 126)
+[   60.062 s] [BILGI] P2       üretici sonlandı (üretilen: 177)
+[   60.063 s] [BILGI] IZLEYICI kilitlenme izleyicisi sonlandı
+[   60.063 s] [BILGI] ANA      tüm iş parçacıkları sonlandı
+
+==================== PERFORMANS RAPORU ====================
+Yapılandırma         : configs/deney3.txt
+Çalışma süresi       : 60.03 s
+İş parçacığı sayısı  : 9 (4 üretici, 5 tüketici)
+
+--- İş parçacığı bazında ---
+ID    Tür        Üretilen Tüketilen Atılan GeriAl  Dolu/Boş bek.(ms) Kilit bek.(ms) Bloke(%)
+P1    üretici         178         0      0      0            8521.1        49595.8     96.8
+P2    üretici         177         0      0      0            6777.1        51361.8     96.8
+P3    üretici         142         0      0      0           25508.7        33001.2     97.5
+P4    üretici         126         0      0      0           27259.3        31423.2     97.7
+C1    aktarıcı        131       131      0    136           13942.8        41653.4     92.6
+C2    aktarıcı        160       160      0    161            5683.6        49163.3     91.3
+C3    tüketici          0       192      0      0            5424.6        52543.3     96.6
+C4    tüketici          0       234      0      0            3067.5        54465.3     95.8
+C5    tüketici          0       190      0      0            6991.9        51009.2     96.6
+
+--- Tampon bazında ---
+Tampon Kapasite Eklenen Çıkarılan Kalan Ort.bekleme(ms) Kilit alma Çekişme(%)
+A             5     515       513     2         303.537       1165       74.9
+B             5     399       394     5         466.852        957       68.1
+
+--- Sistem metrikleri ---
+Verim (sistemden çıkan öğe)       : 10.26 öğe/s  (616 öğe)
+Verim (tüm tüketim işlemleri)     : 15.11 işlem/s (907 işlem)
+Üretim hızı (üreticiler)          : 10.38 öğe/s  (623 öğe)
+Ortalama öğe bekleme süresi       : 374.481 ms (öğenin tamponda geçirdiği süre)
+Ort. bloke süresi (iş parçacığı)  : 57488.1 ms (süre oranı %95.7)
+   - dolu/boş tampon beklemesi    : 11464.1 ms
+   - kilit beklemesi              : 46024.1 ms
+Kaynak çekişmesi                  : %71.87 (1525 / 2122 kilit isteği meşgul buldu)
+CPU kullanımı                     : %3.8 (tek çekirdeğe göre), %0.2 (16 çekirdeğe göre), CPU süresi 2.27 s
+Öğe dengesi                       : giren 623 = çıkan 616 + tamponda 7 + atılan 0 + elde 0  [TUTARLI, kayıp yok]
+Tespit edilen kilitlenme          : 297
+Başarılı kurtarma                 : 297 (geri alınan öğe: 297, atılan öğe: 0)
+Kilitlenme sıklığı                : 296.83 / dakika
+===========================================================
