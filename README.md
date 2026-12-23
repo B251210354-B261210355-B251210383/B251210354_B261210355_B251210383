@@ -38,6 +38,7 @@ make clean      # derleme çıktılarını siler
 ```bash
 make run                                              # ödevdeki örnek yapılandırma
 ./bin/uretici_tuketici configs/ornek.txt -t 5 -vv     # 5 sn, tüm kilit olaylarıyla
+mkdir -p logs
 ./bin/uretici_tuketici configs/deney3.txt -l logs/d3.log
 make deney3                                           # Deney 3 (60 sn), çıktılar docs/ciktilar/
 make deneyler                                         # 5 deneyin hepsi (~5 dk)
