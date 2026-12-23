@@ -21,7 +21,7 @@ Deney 1, 2 ve 4’ün sonuçları mevcut deney çıktılarından; Deney 3 ve 5�
 
 Deney 3’te C1, A tamponunun kilidini tutarken B tamponunun kilidini ister. C2 ise B kilidini tutarken A kilidini ister. Böylece C1, C2’nin tuttuğu B kilidini; C2 de C1’in tuttuğu A kilidini bekler. Bu karşılıklı bekleme döngüsü sistemi kilitler.
 
-İzleyici bu döngüyü çalışma boyunca 297 kez tespit etti ve 297 kurtarma gerçekleştirdi. Kurtarma sırasında seçilen aktarıcı elindeki öğeyi kaynak tampona geri koyup kilidini bıraktı. Buna rağmen aynı kilitlenme düzeni yeniden oluştu. Verim 10,26 öğe/s düzeyinde kaldı; ortalama bloke süresi 57.488,1 ms, kaynak çekişmesi %71,87 oldu. Kurtarma ilerlemeyi yeniden başlatsa da kilitlenmelerin sık tekrarlanması verimi düşürdü. Öğe dengesi tutarlıydı; kayıp veya atılan öğe olmadı.
+İzleyici bu döngüyü çalışma boyunca 297 kez tespit etti ve 297 kurtarma gerçekleştirdi. Kurtarma sırasında seçilen aktarıcı elindeki öğeyi kaynak tampona geri koyup kilidini bıraktı. Buna rağmen aynı kilitlenme düzeni yeniden oluştu. Verim 10,80 öğe/s düzeyinde kaldı; ortalama bloke süresi 57.501,6 ms, kaynak çekişmesi %60,11 oldu. Kurtarma ilerlemeyi yeniden başlatsa da kilitlenmelerin sık tekrarlanması verimi düşürdü. Öğe dengesi tutarlıydı; kayıp veya atılan öğe olmadı.
 
 ## Deney 5: Kilitlenme oluşmaması
 
@@ -31,7 +31,7 @@ Ayrıca C9 ve C10, A tamponundan öğeleri sistem dışına tüketir. Böylece d
 
 ## Deney 5b: Tamponların dolması ve kurtarma
 
-Deney 5b’de 210 üretim denemesinin 167’si sisteme girdi; 43’ü tampon dolu olduğu için üreticide, sisteme girmeden atıldı. Sisteme giren öğeler dışarı tüketilmedi ve tamponlar arasında dolaşırken birikti. İzleyici kilitlenme kurtarmalarında bu öğeleri attı. Bu nedenle sistemden çıkan öğe verimi 0 oldu. Dolu/boş tampon bekleme süresinin yüksek olması, iş parçacıklarının tamponların dolmasını veya boşalmasını beklediğini gösterir; 43 öğenin tamponlara hiç girmediği bilgisini bu metrik tek başına açıklamaz.
+Deney 5b’de tamponlara 185 öğe girdi. Bunların 167’si kilitlenme kurtarmaları sırasında sistem içinde atıldı. Üreticiler ayrıca tamponlar dolu olduğu için 43 öğeyi sisteme girmeden attı. Deney sonunda 10 öğe tamponlarda, 8 öğe iş parçacıklarının elinde kaldı. C9 ve C10 olmadığı için öğeleri sistem dışına çıkaran tüketici yoktu; öğeler A ve B arasında dolaşıp tamponları doldurdu. Dolu ve boş tampon beklemeleri iş parçacıklarını ilerleyemez duruma getirdi ve sistemden çıkan öğe verimi 0 oldu.
 
 ## Genel değerlendirme
 
