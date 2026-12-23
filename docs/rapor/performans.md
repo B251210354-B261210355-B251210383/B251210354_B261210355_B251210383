@@ -31,7 +31,7 @@ Ayrıca C9 ve C10, A tamponundan öğeleri sistem dışına tüketir. Böylece d
 
 ## Deney 5b: Tamponların dolması ve kurtarma
 
-Deney 5b’de tamponlara 185 öğe girdi. Bunların 167’si kilitlenme kurtarmaları sırasında sistem içinde atıldı. Üreticiler ayrıca tamponlar dolu olduğu için 43 öğeyi sisteme girmeden attı. Deney sonunda 10 öğe tamponlarda, 8 öğe iş parçacıklarının elinde kaldı. C9 ve C10 olmadığı için öğeleri sistem dışına çıkaran tüketici yoktu; öğeler A ve B arasında dolaşıp tamponları doldurdu. Dolu ve boş tampon beklemeleri iş parçacıklarını ilerleyemez duruma getirdi ve sistemden çıkan öğe verimi 0 oldu.
+Deney 5b’de tamponlara 185 öğe girdi. Bunların 167’si kilitlenme kurtarmaları sırasında sistem içinde atıldı. Üreticiler ayrıca tamponlar dolu olduğu için 43 öğeyi sisteme girmeden attı. Deney sonunda 10 öğe tamponlarda, 8 öğe iş parçacıklarının elinde kaldı. C9 ve C10 olmadığı için öğeleri sistem dışına çıkaran tüketici yoktu; öğeler A ve B arasında dolaşıp tamponları doldurdu. Dolu tamponlarda yer bekleyen iş parçacıkları ilerleyemez duruma geldi. Sistemde son tüketici bulunmadığı için sistemden çıkan öğe verimi sıfır oldu.
 
 ## Genel değerlendirme
 
