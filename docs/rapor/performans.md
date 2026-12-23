@@ -6,13 +6,14 @@ Aşağıdaki tabloda beş deneyin sistem metrikleri karşılaştırılmıştır.
 
 | Metrik | Deney 1 | Deney 2 | Deney 3 | Deney 4 | Deney 5 |
 |---|---:|---:|---:|---:|---:|
-| Verim (sistemden çıkan öğe/s) | 170,62 | 879,19 | 10,26 | 77,10 | 19,89 |
-| Ortalama öğe beklemesi (ms) | 31,968 | 0,687 | 374,481 | 0,106 | 0,394 |
-| Ortalama bloke süresi (ms/iş parçacığı) | 509,3 | 2166,7 | 57488,1 | 39070,6 | 45300,6 |
-| Kaynak çekişmesi (%) | 14,49 | 70,67 | 71,87 | 7,48 | 1,18 |
-| CPU kullanımı (%) | 1,7 | 14,7 | 3,8 | 1,8 | 4,3 |
+| Verim (sistemden çıkan öğe/s) | 170,62 | 879,19 | 10,80 | 77,10 | 19,89 |
+| Ortalama öğe beklemesi (ms) | 31,968 | 0,687 | 376,281 | 0,106 | 0,394 |
+| Ortalama bloke süresi (ms/iş parçacığı) | 509,3 | 2166,7 | 57501,6 | 39070,6 | 45300,6 |
+| Kaynak çekişmesi (%) | 14,49 | 70,67 | 60,11 | 7,48 | 1,18 |
+| CPU kullanımı (%) | 1,7 | 14,7 | 2,9 | 1,8 | 4,3 |
 | Kilitlenme sayısı | 0 | 0 | 297 | 0 | 0 |
-| Kilitlenme sıklığı (olay/dakika) | 0,00 | 0,00 | 296,83 | 0,00 | 0,00 |
+| Kilitlenme sıklığı (olay/dakika) | 0,00 | 0,00 | 296,53 | 0,00 | 0,00 |
+| İptal edilen kilit istekleri | - | - | 305 | - | - |
 
 Deney 1, 2 ve 4’ün sonuçları mevcut deney çıktılarından; Deney 3 ve 5’in sonuçları bu çalıştırmalarda oluşan çıktılardan alınmıştır. Çalıştırmalar farklı sistemlerde yapılmış olabileceğinden, özellikle CPU ve mutlak hız değerleri donanıma ve işletim ortamına bağlıdır. Karşılaştırmada yapılandırmalar ve gözlenen eğilimler dikkate alınmalıdır.
 
@@ -30,9 +31,7 @@ Ayrıca C9 ve C10, A tamponundan öğeleri sistem dışına tüketir. Böylece d
 
 ## Deney 5b: Tamponların dolması ve kurtarma
 
-Ek Deney 5b’de C9 ve C10 yoktur; yani A tamponundan öğeleri sistem dışına çıkaran tüketici bulunmaz. Öğeler A ve B arasında dolaşmaya devam eder. Tamponlar dolunca üreticiler veya aktarıcılar dolu hedef tamponda yer beklerken, diğer iş parçacıkları boş kaynak tamponunda veri bekleyebilir. Sistem öğeleri dışarı çıkaramadığı için bu bekleme düzeni kalıcı hâle gelir.
-
-Deney 5b’de izleyici 210 kilitlenme tespit etti ve 210 kurtarma yaptı. Kurtarma sırasında öğeler atıldığı için bazı beklemeler çözüldü; ancak sistemden çıkan öğe verimi 0 oldu. Üretilen 185 öğenin 167’si atıldı, 10’u tamponlarda kaldı ve 8’i iş parçacıklarının elindeydi. Öğe dengesi tutarlıydı. Bu sonuç, mutex kilidi döngüsü bulunmadan da dolu ve boş tampon beklemelerinin sistemi ilerleyemez duruma getirebildiğini gösterir.
+Deney 5b’de 210 üretim denemesinin 167’si sisteme girdi; 43’ü tampon dolu olduğu için üreticide, sisteme girmeden atıldı. Sisteme giren öğeler dışarı tüketilmedi ve tamponlar arasında dolaşırken birikti. İzleyici kilitlenme kurtarmalarında bu öğeleri attı. Bu nedenle sistemden çıkan öğe verimi 0 oldu. Dolu/boş tampon bekleme süresinin yüksek olması, iş parçacıklarının tamponların dolmasını veya boşalmasını beklediğini gösterir; 43 öğenin tamponlara hiç girmediği bilgisini bu metrik tek başına açıklamaz.
 
 ## Genel değerlendirme
 
