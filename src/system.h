@@ -23,6 +23,7 @@ typedef struct {
     long long lockwait_ns;  /* meşgul kilidi bekleme süresi */
     long lock_acquires;     /* aldığı kilit sayısı */
     long lock_contended;    /* kilidi meşgul bulma sayısı */
+    long lock_cancelled;    /* beklerken vazgeçtiği kilit isteği sayısı */
     long in_hand_at_stop;   /* program sonlanırken elinde kalan (tampona konamayan) öğe */
     long long life_ns;      /* iş parçacığının çalıştığı toplam süre (bloke oranı için) */
 } ThreadStats;

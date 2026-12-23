@@ -23,7 +23,7 @@ typedef struct {
     long long life_ns;      /* tüm iş parçacıklarının toplam yaşam süresi */
     long in_hand;           /* sonlanmada elde kalan öğe */
     long in_buffers;        /* sonlanmada tamponlarda kalan öğe */
-    long acquires, contended;
+    long acquires, contended, cancelled;
     long removed;
     long long item_wait_ns;
 } Totals;
@@ -58,6 +58,7 @@ static void compute(Totals *T)
         const Buffer *B = &g_buffers[b];
         T->acquires += B->acquires;
         T->contended += atomic_load(&B->contended);
+        T->cancelled += atomic_load(&B->cancelled);
         T->removed += B->removed;
         T->item_wait_ns += B->wait_ns_total;
         T->in_buffers += B->count;
@@ -71,6 +72,17 @@ static double blocked_pct(long long blocked_ns, long long life_ns)
         return 0.0;
     double p = 100.0 * (double)blocked_ns / (double)life_ns;
     return p > 100.0 ? 100.0 : p;
+}
+
+/*
+ * Kaynak çekişmesi oranı: meşgul bulunan istek / toplam kilit isteği.
+ * Toplam istek = başarıyla alınan + beklerken iptal edilen. Böylece oran
+ * hiçbir zaman %100'ü geçemez (meşgul bulunan her istek ya alınır ya iptal edilir).
+ */
+static double contention_pct(long contended, long acquires, long cancelled)
+{
+    long requests = acquires + cancelled;
+    return requests > 0 ? 100.0 * (double)contended / (double)requests : 0.0;
 }
 
 static long cpu_count(void)
@@ -112,15 +124,16 @@ void stats_report(FILE *o, double elapsed, double cpu_s)
 
     /* --- Tampon bazında --- */
     fprintf(o, "\n--- Tampon bazında ---\n");
-    fprintf(o, "Tampon Kapasite Eklenen Çıkarılan Kalan Ort.bekleme(ms) Kilit alma Çekişme(%%)\n");
+    fprintf(o, "Tampon Kapasite Eklenen Çıkarılan Kalan Ort.bekleme(ms) Kilit isteği  İptal Çekişme(%%)\n");
     for (int b = 0; b < g_cfg.nbuf; b++) {
         const Buffer *B = &g_buffers[b];
         long cont = atomic_load(&B->contended);
+        long canc = atomic_load(&B->cancelled);
         double avg_wait = B->removed > 0 ? (B->wait_ns_total / 1e6) / (double)B->removed : 0.0;
-        double cont_pct = B->acquires > 0 ? 100.0 * (double)cont / (double)B->acquires : 0.0;
-        fprintf(o, "%-6s %8d %7ld %9ld %5d %15.3f %10ld %10.1f\n",
+        double cont_pct = contention_pct(cont, B->acquires, canc);
+        fprintf(o, "%-6s %8d %7ld %9ld %5d %15.3f %12ld %6ld %9.1f\n",
                 B->name, B->capacity, B->inserted, B->removed, B->count,
-                avg_wait, B->acquires, cont_pct);
+                avg_wait, B->acquires + canc, canc, cont_pct);
     }
 
     /* --- Sistem metrikleri --- */
@@ -129,7 +142,7 @@ void stats_report(FILE *o, double elapsed, double cpu_s)
     double avg_lck = g_cfg.nthr > 0 ? (T.lockwait_ns / 1e6) / g_cfg.nthr : 0.0;
     double blk_pct = blocked_pct(T.block_ns + T.lockwait_ns, T.life_ns);
     double cpu_pct = cpu_s / elapsed * 100.0;
-    double cont_pct = T.acquires > 0 ? 100.0 * (double)T.contended / (double)T.acquires : 0.0;
+    double cont_pct = contention_pct(T.contended, T.acquires, T.cancelled);
     int dl = dl_detected_count();
 
     fprintf(o, "\n--- Sistem metrikleri ---\n");
@@ -140,8 +153,8 @@ void stats_report(FILE *o, double elapsed, double cpu_s)
     fprintf(o, "Ort. bloke süresi (iş parçacığı)  : %.1f ms (süre oranı %%%.1f)\n", avg_blk + avg_lck, blk_pct);
     fprintf(o, "   - dolu/boş tampon beklemesi    : %.1f ms\n", avg_blk);
     fprintf(o, "   - kilit beklemesi              : %.1f ms\n", avg_lck);
-    fprintf(o, "Kaynak çekişmesi                  : %%%.2f (%ld / %ld kilit isteği meşgul buldu)\n",
-            cont_pct, T.contended, T.acquires);
+    fprintf(o, "Kaynak çekişmesi                  : %%%.2f (%ld / %ld kilit isteği meşgul buldu; %ld istek iptal edildi)\n",
+            cont_pct, T.contended, T.acquires + T.cancelled, T.cancelled);
     fprintf(o, "CPU kullanımı                     : %%%.1f (tek çekirdeğe göre), %%%.1f (%ld çekirdeğe göre), CPU süresi %.2f s\n",
             cpu_pct, cpu_pct / (double)cpu_count(), cpu_count(), cpu_s);
     /* Öğe dengesi: sisteme giren her öğe ya çıkmış, ya tamponda, ya atılmış, ya elde olmalı */
@@ -175,22 +188,23 @@ int stats_csv(const char *path, double elapsed, double cpu_s)
     if (ftell(f) == 0) {
         fprintf(f, "yapilandirma,sure_s,uretici,tuketici,uretilen,sistemden_cikan,verim_oge_s,"
                    "tuketim_islem_s,ort_oge_bekleme_ms,ort_bloke_ms,bloke_yuzde,ort_kilit_bekleme_ms,"
-                   "cekisme_yuzde,cpu_yuzde,kilitlenme,kurtarma,kilitlenme_dk,atilan,geri_alinan\n");
+                   "cekisme_yuzde,cpu_yuzde,kilitlenme,kurtarma,kilitlenme_dk,atilan,geri_alinan,kilit_istegi,iptal_edilen_istek\n");
     }
 
     double avg_item_wait = T.removed > 0 ? (T.item_wait_ns / 1e6) / (double)T.removed : 0.0;
     double avg_blk = (T.block_ns + T.lockwait_ns) / 1e6 / g_cfg.nthr;
     double blk_pct = blocked_pct(T.block_ns + T.lockwait_ns, T.life_ns);
     double avg_lck = T.lockwait_ns / 1e6 / g_cfg.nthr;
-    double cont_pct = T.acquires > 0 ? 100.0 * (double)T.contended / (double)T.acquires : 0.0;
+    double cont_pct = contention_pct(T.contended, T.acquires, T.cancelled);
     int dl = dl_detected_count();
 
-    fprintf(f, "%s,%.2f,%d,%d,%ld,%ld,%.2f,%.2f,%.3f,%.1f,%.1f,%.1f,%.2f,%.1f,%d,%d,%.2f,%ld,%ld\n",
+    fprintf(f, "%s,%.2f,%d,%d,%ld,%ld,%.2f,%.2f,%.3f,%.1f,%.1f,%.1f,%.2f,%.1f,%d,%d,%.2f,%ld,%ld,%ld,%ld\n",
             g_cfg.path, elapsed, T.nprod, T.ncons, T.src_produced, T.exited,
             T.exited / elapsed, T.consumed_ops / elapsed, avg_item_wait,
             avg_blk, blk_pct, avg_lck,
             cont_pct, cpu_s / elapsed * 100.0, dl, dl_recovered_count(),
-            dl / (elapsed / 60.0), T.dropped, T.rollbacks);
+            dl / (elapsed / 60.0), T.dropped, T.rollbacks,
+            T.acquires + T.cancelled, T.cancelled);
     fclose(f);
     return 0;
 }

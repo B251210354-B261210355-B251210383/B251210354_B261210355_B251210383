@@ -75,6 +75,7 @@ typedef struct {
     long long wait_ns_total;/* öğelerin tamponda toplam bekleme süresi */
     long acquires;          /* kilidin kaç kez alındığı */
     atomic_long contended;  /* kilit istendiğinde meşgul bulunma sayısı (çekişme) */
+    atomic_long cancelled;  /* beklenirken vazgeçilen kilit istekleri (kurban / sonlanma) */
 } Buffer;
 
 int  buffer_init(Buffer *b, int index, const char *name, int capacity);

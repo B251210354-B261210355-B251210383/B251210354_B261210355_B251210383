@@ -32,6 +32,7 @@ int buffer_init(Buffer *b, int index, const char *name, int capacity)
         return -1;
     }
     atomic_init(&b->contended, 0);
+    atomic_init(&b->cancelled, 0);
     return 0;
 }
 
@@ -90,6 +91,12 @@ int buf_lock(ThreadCtx *t, int b)
             /* Zaman aşımı: sonlanma veya kurban isteği var mı? */
             int stop = atomic_load(&g_stop);
             if (stop || dl_victim_requested(t->idx)) {
+                /*
+                 * İstek iptal edildi: kilit alınmadı. Toplam istek sayısı
+                 * (alınan + iptal edilen) çekişme oranının paydasıdır.
+                 */
+                atomic_fetch_add(&B->cancelled, 1);
+                t->st.lock_cancelled++;
                 t->st.lockwait_ns += now_ns() - t0;
                 dl_set_state(t->idx, ST_RUNNING, -1);
                 return stop ? BUF_STOP : BUF_VICTIM;
