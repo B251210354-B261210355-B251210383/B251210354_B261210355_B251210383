@@ -15,762 +15,753 @@ Tamponlar: A[5] B[5]
 
 [    0.000 s] [BILGI] ANA      10 iş parçacığı başlatılıyor, süre 60 sn
 [    0.000 s] [BILGI] P1       üretici başladı: A tamponuna her 100 ms'de bir üretir
-[    0.001 s] [BILGI] P2       üretici başladı: A tamponuna her 100 ms'de bir üretir
-[    0.001 s] [BILGI] C1       aktarıcı başladı: A -> B, işlem süresi 10 ms
-[    0.001 s] [BILGI] C2       aktarıcı başladı: A -> B, işlem süresi 10 ms
-[    0.001 s] [BILGI] C3       aktarıcı başladı: B -> A, işlem süresi 10 ms
-[    0.001 s] [BILGI] C4       aktarıcı başladı: B -> A, işlem süresi 10 ms
-[    0.001 s] [BILGI] C5       aktarıcı başladı: B -> A, işlem süresi 10 ms
-[    0.001 s] [BILGI] C6       aktarıcı başladı: B -> A, işlem süresi 10 ms
-[    0.001 s] [BILGI] C7       aktarıcı başladı: B -> A, işlem süresi 10 ms
-[    0.001 s] [BILGI] C8       aktarıcı başladı: B -> A, işlem süresi 10 ms
-[    0.002 s] [BILGI] IZLEYICI kilitlenme izleyicisi başladı (aralık 100 ms, kurtarma açık)
-[    1.104 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#1) - 10 iş parçacığı kalıcı olarak bloke ***
-[    1.104 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.104 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.104 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B tamponunda yer     tuttuğu kilitler: -
-[    1.104 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: B tamponunda yer     tuttuğu kilitler: -
-[    1.104 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.104 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.104 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.104 s] [UYARI] IZLEYICI   bloke: C6   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.104 s] [UYARI] IZLEYICI   bloke: C7   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.104 s] [UYARI] IZLEYICI   bloke: C8   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.104 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B tamponunda yer)--> C3 --(A tamponunda yer)--> C1
-[    1.104 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    1.115 s] [UYARI] C6       KURTARMA: 15711 değerli öğe atıldı (A yer açılmıyordu)
-[    1.405 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#2) - 10 iş parçacığı kalıcı olarak bloke ***
-[    1.405 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.405 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.405 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B tamponunda yer     tuttuğu kilitler: -
-[    1.405 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: B tamponunda yer     tuttuğu kilitler: -
-[    1.405 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.405 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.405 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.405 s] [UYARI] IZLEYICI   bloke: C6   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.405 s] [UYARI] IZLEYICI   bloke: C7   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.405 s] [UYARI] IZLEYICI   bloke: C8   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.405 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B tamponunda yer)--> C3 --(A tamponunda yer)--> C1
-[    1.405 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    1.411 s] [UYARI] C2       KURTARMA: 60575 değerli öğe atıldı (B yer açılmıyordu)
-[    1.705 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#3) - 10 iş parçacığı kalıcı olarak bloke ***
-[    1.705 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.706 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.706 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B tamponunda yer     tuttuğu kilitler: -
-[    1.706 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: B tamponunda yer     tuttuğu kilitler: -
-[    1.706 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.706 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.706 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.706 s] [UYARI] IZLEYICI   bloke: C6   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.706 s] [UYARI] IZLEYICI   bloke: C7   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.706 s] [UYARI] IZLEYICI   bloke: C8   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    1.706 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B tamponunda yer)--> C3 --(A tamponunda yer)--> C1
-[    1.706 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    1.712 s] [UYARI] C5       KURTARMA: 67455 değerli öğe atıldı (A yer açılmıyordu)
-[    2.006 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#4) - 10 iş parçacığı kalıcı olarak bloke ***
-[    2.006 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.006 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.006 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B tamponunda yer     tuttuğu kilitler: -
-[    2.006 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: B tamponunda yer     tuttuğu kilitler: -
-[    2.006 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.006 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.006 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.006 s] [UYARI] IZLEYICI   bloke: C6   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.006 s] [UYARI] IZLEYICI   bloke: C7   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.006 s] [UYARI] IZLEYICI   bloke: C8   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.006 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B tamponunda yer)--> C3 --(A tamponunda yer)--> C1
-[    2.006 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    2.015 s] [UYARI] P1       KURTARMA: 752 değerli öğe atıldı (A yer açılmıyordu)
-[    2.206 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#5) - 10 iş parçacığı kalıcı olarak bloke ***
-[    2.206 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.206 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.206 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B tamponunda yer     tuttuğu kilitler: -
-[    2.206 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: B tamponunda yer     tuttuğu kilitler: -
-[    2.206 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.206 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.206 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.206 s] [UYARI] IZLEYICI   bloke: C6   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.206 s] [UYARI] IZLEYICI   bloke: C7   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.206 s] [UYARI] IZLEYICI   bloke: C8   bekliyor: A tamponunda yer     tuttuğu kilitler: -
-[    2.206 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B tamponunda yer)--> C3 --(A tamponunda yer)--> C1
-[    2.206 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    2.207 s] [UYARI] C7       KURTARMA: 60863 değerli öğe atıldı (A yer açılmıyordu)
-[    2.507 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#6) - 10 iş parçacığı kalıcı olarak bloke ***
-[    2.507 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    2.519 s] [UYARI] C4       KURTARMA: 60415 değerli öğe atıldı (A yer açılmıyordu)
-[    2.808 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#7) - 10 iş parçacığı kalıcı olarak bloke ***
-[    2.808 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    2.813 s] [UYARI] C6       KURTARMA: 315 değerli öğe atıldı (A yer açılmıyordu)
-[    3.109 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#8) - 10 iş parçacığı kalıcı olarak bloke ***
-[    3.109 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    3.109 s] [UYARI] C3       KURTARMA: 483 değerli öğe atıldı (A yer açılmıyordu)
-[    3.410 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#9) - 10 iş parçacığı kalıcı olarak bloke ***
-[    3.410 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    3.422 s] [UYARI] C8       KURTARMA: 10559 değerli öğe atıldı (A yer açılmıyordu)
-[    3.710 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#10) - 10 iş parçacığı kalıcı olarak bloke ***
-[    3.710 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    3.725 s] [UYARI] C2       KURTARMA: 4903 değerli öğe atıldı (B yer açılmıyordu)
-[    4.011 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#11) - 10 iş parçacığı kalıcı olarak bloke ***
-[    4.011 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    4.028 s] [UYARI] C5       KURTARMA: 42751 değerli öğe atıldı (A yer açılmıyordu)
-[    4.312 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#12) - 10 iş parçacığı kalıcı olarak bloke ***
-[    4.312 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    4.331 s] [UYARI] P2       KURTARMA: 970 değerli öğe atıldı (A yer açılmıyordu)
-[    4.512 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#13) - 10 iş parçacığı kalıcı olarak bloke ***
-[    4.513 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    4.525 s] [UYARI] C6       KURTARMA: 14335 değerli öğe atıldı (A yer açılmıyordu)
-[    4.813 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#14) - 10 iş parçacığı kalıcı olarak bloke ***
-[    4.813 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    4.822 s] [UYARI] C3       KURTARMA: 363 değerli öğe atıldı (A yer açılmıyordu)
-[    5.013 s] [BILGI] ANA      durum t=5s üretilen=30 tüketilen=403 | A:5/5 B:5/5 | kilitlenme=14
-[    5.114 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#15) - 10 iş parçacığı kalıcı olarak bloke ***
-[    5.114 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    5.126 s] [UYARI] C6       KURTARMA: 30079 değerli öğe atıldı (A yer açılmıyordu)
-[    5.414 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#16) - 10 iş parçacığı kalıcı olarak bloke ***
-[    5.414 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    5.429 s] [UYARI] C5       KURTARMA: 21087 değerli öğe atıldı (A yer açılmıyordu)
-[    5.715 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#17) - 10 iş parçacığı kalıcı olarak bloke ***
-[    5.715 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    5.722 s] [UYARI] C7       KURTARMA: 81791 değerli öğe atıldı (A yer açılmıyordu)
-[    6.015 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#18) - 10 iş parçacığı kalıcı olarak bloke ***
-[    6.015 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    6.034 s] [UYARI] C8       KURTARMA: 43327 değerli öğe atıldı (A yer açılmıyordu)
-[    6.316 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#19) - 10 iş parçacığı kalıcı olarak bloke ***
-[    6.316 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    6.328 s] [UYARI] C5       KURTARMA: 30111 değerli öğe atıldı (A yer açılmıyordu)
-[    6.617 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#20) - 10 iş parçacığı kalıcı olarak bloke ***
-[    6.617 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    6.633 s] [UYARI] C7       KURTARMA: 2387 değerli öğe atıldı (A yer açılmıyordu)
-[    6.918 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#21) - 10 iş parçacığı kalıcı olarak bloke ***
-[    6.918 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    6.918 s] [UYARI] C8       KURTARMA: 78911 değerli öğe atıldı (A yer açılmıyordu)
-[    7.219 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#22) - 10 iş parçacığı kalıcı olarak bloke ***
-[    7.219 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    7.225 s] [UYARI] C1       KURTARMA: 25663 değerli öğe atıldı (B yer açılmıyordu)
-[    7.520 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#23) - 10 iş parçacığı kalıcı olarak bloke ***
-[    7.520 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    7.531 s] [UYARI] C5       KURTARMA: 81567 değerli öğe atıldı (A yer açılmıyordu)
-[    7.821 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#24) - 10 iş parçacığı kalıcı olarak bloke ***
-[    7.821 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    7.833 s] [UYARI] P1       KURTARMA: 10 değerli öğe atıldı (A yer açılmıyordu)
-[    8.021 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#25) - 10 iş parçacığı kalıcı olarak bloke ***
-[    8.021 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    8.026 s] [UYARI] C5       KURTARMA: 7583 değerli öğe atıldı (A yer açılmıyordu)
-[    8.322 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#26) - 10 iş parçacığı kalıcı olarak bloke ***
-[    8.322 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    8.341 s] [UYARI] C4       KURTARMA: 72671 değerli öğe atıldı (A yer açılmıyordu)
-[    8.623 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#27) - 10 iş parçacığı kalıcı olarak bloke ***
-[    8.623 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    8.624 s] [UYARI] C5       KURTARMA: 44895 değerli öğe atıldı (A yer açılmıyordu)
-[    8.924 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#28) - 10 iş parçacığı kalıcı olarak bloke ***
-[    8.924 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    8.940 s] [UYARI] C2       KURTARMA: 1875 değerli öğe atıldı (B yer açılmıyordu)
-[    9.225 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#29) - 10 iş parçacığı kalıcı olarak bloke ***
-[    9.225 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    9.226 s] [UYARI] C7       KURTARMA: 3915 değerli öğe atıldı (A yer açılmıyordu)
-[    9.525 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#30) - 10 iş parçacığı kalıcı olarak bloke ***
-[    9.525 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    9.538 s] [UYARI] C6       KURTARMA: 9599 değerli öğe atıldı (A yer açılmıyordu)
-[    9.826 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#31) - 10 iş parçacığı kalıcı olarak bloke ***
-[    9.826 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[    9.832 s] [UYARI] C2       KURTARMA: 1513 değerli öğe atıldı (B yer açılmıyordu)
-[   10.026 s] [BILGI] ANA      durum t=10s üretilen=46 tüketilen=500 | A:5/5 B:5/5 | kilitlenme=31
-[   10.127 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#32) - 10 iş parçacığı kalıcı olarak bloke ***
-[   10.127 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   10.134 s] [UYARI] C3       KURTARMA: 34047 değerli öğe atıldı (A yer açılmıyordu)
-[   10.427 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#33) - 10 iş parçacığı kalıcı olarak bloke ***
-[   10.427 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   10.446 s] [UYARI] C4       KURTARMA: 1475 değerli öğe atıldı (A yer açılmıyordu)
-[   10.728 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#34) - 10 iş parçacığı kalıcı olarak bloke ***
-[   10.728 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   10.739 s] [UYARI] C2       KURTARMA: 36735 değerli öğe atıldı (B yer açılmıyordu)
-[   11.029 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#35) - 10 iş parçacığı kalıcı olarak bloke ***
-[   11.029 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   11.043 s] [UYARI] C1       KURTARMA: 74783 değerli öğe atıldı (B yer açılmıyordu)
-[   11.329 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#36) - 10 iş parçacığı kalıcı olarak bloke ***
-[   11.330 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   11.338 s] [UYARI] P2       KURTARMA: 956 değerli öğe atıldı (A yer açılmıyordu)
-[   11.530 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#37) - 10 iş parçacığı kalıcı olarak bloke ***
-[   11.530 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   11.541 s] [UYARI] P2       KURTARMA: 731 değerli öğe atıldı (A yer açılmıyordu)
-[   11.731 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#38) - 10 iş parçacığı kalıcı olarak bloke ***
-[   11.731 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   11.745 s] [UYARI] C8       KURTARMA: 2247 değerli öğe atıldı (A yer açılmıyordu)
-[   12.032 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#39) - 10 iş parçacığı kalıcı olarak bloke ***
-[   12.032 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   12.039 s] [UYARI] C3       KURTARMA: 411 değerli öğe atıldı (A yer açılmıyordu)
-[   12.333 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#40) - 10 iş parçacığı kalıcı olarak bloke ***
-[   12.333 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   12.353 s] [UYARI] P1       KURTARMA: 371 değerli öğe atıldı (A yer açılmıyordu)
-[   12.533 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#41) - 10 iş parçacığı kalıcı olarak bloke ***
-[   12.533 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   12.538 s] [UYARI] C6       KURTARMA: 2495 değerli öğe atıldı (A yer açılmıyordu)
-[   12.834 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#42) - 10 iş parçacığı kalıcı olarak bloke ***
-[   12.834 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   12.851 s] [UYARI] C2       KURTARMA: 7631 değerli öğe atıldı (B yer açılmıyordu)
-[   13.134 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#43) - 10 iş parçacığı kalıcı olarak bloke ***
-[   13.134 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   13.144 s] [UYARI] C2       KURTARMA: 1663 değerli öğe atıldı (B yer açılmıyordu)
-[   13.435 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#44) - 10 iş parçacığı kalıcı olarak bloke ***
-[   13.435 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   13.447 s] [UYARI] C3       KURTARMA: 38335 değerli öğe atıldı (A yer açılmıyordu)
-[   13.736 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#45) - 10 iş parçacığı kalıcı olarak bloke ***
-[   13.737 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   13.753 s] [UYARI] P2       KURTARMA: 879 değerli öğe atıldı (A yer açılmıyordu)
-[   13.937 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#46) - 10 iş parçacığı kalıcı olarak bloke ***
-[   13.937 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   13.948 s] [UYARI] C3       KURTARMA: 14015 değerli öğe atıldı (A yer açılmıyordu)
-[   14.239 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#47) - 10 iş parçacığı kalıcı olarak bloke ***
-[   14.239 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   14.243 s] [UYARI] C7       KURTARMA: 10751 değerli öğe atıldı (A yer açılmıyordu)
-[   14.540 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#48) - 10 iş parçacığı kalıcı olarak bloke ***
-[   14.540 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   14.559 s] [UYARI] C7       KURTARMA: 25951 değerli öğe atıldı (A yer açılmıyordu)
-[   14.840 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#49) - 10 iş parçacığı kalıcı olarak bloke ***
-[   14.840 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   14.841 s] [UYARI] C6       KURTARMA: 50687 değerli öğe atıldı (A yer açılmıyordu)
-[   15.041 s] [BILGI] ANA      durum t=15s üretilen=60 tüketilen=582 | A:5/5 B:5/5 | kilitlenme=49
-[   15.141 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#50) - 10 iş parçacığı kalıcı olarak bloke ***
-[   15.141 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   15.154 s] [UYARI] P1       KURTARMA: 181 değerli öğe atıldı (A yer açılmıyordu)
-[   15.341 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#51) - 10 iş parçacığı kalıcı olarak bloke ***
-[   15.342 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   15.357 s] [UYARI] C8       KURTARMA: 1127 değerli öğe atıldı (A yer açılmıyordu)
-[   15.643 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#52) - 10 iş parçacığı kalıcı olarak bloke ***
-[   15.643 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   15.653 s] [UYARI] C7       KURTARMA: 3351 değerli öğe atıldı (A yer açılmıyordu)
-[   15.944 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#53) - 10 iş parçacığı kalıcı olarak bloke ***
-[   15.944 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   15.958 s] [UYARI] P2       KURTARMA: 390 değerli öğe atıldı (A yer açılmıyordu)
-[   16.144 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#54) - 10 iş parçacığı kalıcı olarak bloke ***
-[   16.145 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   16.162 s] [UYARI] P2       KURTARMA: 824 değerli öğe atıldı (A yer açılmıyordu)
-[   16.345 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#55) - 10 iş parçacığı kalıcı olarak bloke ***
-[   16.345 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   16.346 s] [UYARI] C6       KURTARMA: 12927 değerli öğe atıldı (A yer açılmıyordu)
-[   16.646 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#56) - 10 iş parçacığı kalıcı olarak bloke ***
-[   16.646 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   16.661 s] [UYARI] C5       KURTARMA: 40319 değerli öğe atıldı (A yer açılmıyordu)
-[   16.947 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#57) - 10 iş parçacığı kalıcı olarak bloke ***
-[   16.947 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   16.955 s] [UYARI] C1       KURTARMA: 22879 değerli öğe atıldı (B yer açılmıyordu)
-[   17.247 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#58) - 10 iş parçacığı kalıcı olarak bloke ***
-[   17.247 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   17.257 s] [UYARI] C5       KURTARMA: 14223 değerli öğe atıldı (A yer açılmıyordu)
-[   17.548 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#59) - 10 iş parçacığı kalıcı olarak bloke ***
-[   17.548 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   17.550 s] [UYARI] C4       KURTARMA: 50815 değerli öğe atıldı (A yer açılmıyordu)
-[   17.849 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#60) - 10 iş parçacığı kalıcı olarak bloke ***
-[   17.849 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   17.856 s] [UYARI] P2       KURTARMA: 666 değerli öğe atıldı (A yer açılmıyordu)
-[   18.050 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#61) - 10 iş parçacığı kalıcı olarak bloke ***
-[   18.050 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   18.070 s] [UYARI] C6       KURTARMA: 38367 değerli öğe atıldı (A yer açılmıyordu)
-[   18.350 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#62) - 10 iş parçacığı kalıcı olarak bloke ***
-[   18.350 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   18.362 s] [UYARI] C8       KURTARMA: 5423 değerli öğe atıldı (A yer açılmıyordu)
-[   18.650 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#63) - 10 iş parçacığı kalıcı olarak bloke ***
-[   18.650 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   18.664 s] [UYARI] P1       KURTARMA: 72 değerli öğe atıldı (A yer açılmıyordu)
-[   18.851 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#64) - 10 iş parçacığı kalıcı olarak bloke ***
-[   18.851 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   18.866 s] [UYARI] P1       KURTARMA: 22 değerli öğe atıldı (A yer açılmıyordu)
-[   19.051 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#65) - 10 iş parçacığı kalıcı olarak bloke ***
-[   19.051 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   19.058 s] [UYARI] C5       KURTARMA: 89855 değerli öğe atıldı (A yer açılmıyordu)
-[   19.352 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#66) - 10 iş parçacığı kalıcı olarak bloke ***
-[   19.353 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   19.354 s] [UYARI] C2       KURTARMA: 49727 değerli öğe atıldı (B yer açılmıyordu)
-[   19.654 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#67) - 10 iş parçacığı kalıcı olarak bloke ***
-[   19.654 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   19.661 s] [UYARI] C8       KURTARMA: 9311 değerli öğe atıldı (A yer açılmıyordu)
-[   19.955 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#68) - 10 iş parçacığı kalıcı olarak bloke ***
-[   19.955 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   19.957 s] [UYARI] C3       KURTARMA: 11007 değerli öğe atıldı (A yer açılmıyordu)
-[   20.055 s] [BILGI] ANA      durum t=20s üretilen=73 tüketilen=666 | A:5/5 B:5/5 | kilitlenme=68
-[   20.256 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#69) - 10 iş parçacığı kalıcı olarak bloke ***
-[   20.256 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   20.260 s] [UYARI] C8       KURTARMA: 2623 değerli öğe atıldı (A yer açılmıyordu)
-[   20.556 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#70) - 10 iş parçacığı kalıcı olarak bloke ***
-[   20.556 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   20.574 s] [UYARI] C6       KURTARMA: 9823 değerli öğe atıldı (A yer açılmıyordu)
-[   20.857 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#71) - 10 iş parçacığı kalıcı olarak bloke ***
-[   20.857 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   20.875 s] [UYARI] C8       KURTARMA: 3911 değerli öğe atıldı (A yer açılmıyordu)
-[   21.158 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#72) - 10 iş parçacığı kalıcı olarak bloke ***
-[   21.158 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   21.169 s] [UYARI] C5       KURTARMA: 1463 değerli öğe atıldı (A yer açılmıyordu)
-[   21.458 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#73) - 10 iş parçacığı kalıcı olarak bloke ***
-[   21.458 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   21.464 s] [UYARI] C6       KURTARMA: 279 değerli öğe atıldı (A yer açılmıyordu)
-[   21.759 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#74) - 10 iş parçacığı kalıcı olarak bloke ***
-[   21.759 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   21.769 s] [UYARI] C7       KURTARMA: 1711 değerli öğe atıldı (A yer açılmıyordu)
-[   22.060 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#75) - 10 iş parçacığı kalıcı olarak bloke ***
-[   22.060 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   22.073 s] [UYARI] C5       KURTARMA: 10543 değerli öğe atıldı (A yer açılmıyordu)
-[   22.361 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#76) - 10 iş parçacığı kalıcı olarak bloke ***
-[   22.361 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   22.367 s] [UYARI] C6       KURTARMA: 2795 değerli öğe atıldı (A yer açılmıyordu)
-[   22.661 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#77) - 10 iş parçacığı kalıcı olarak bloke ***
-[   22.662 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   22.670 s] [UYARI] C5       KURTARMA: 2859 değerli öğe atıldı (A yer açılmıyordu)
-[   22.963 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#78) - 10 iş parçacığı kalıcı olarak bloke ***
-[   22.963 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   22.967 s] [UYARI] C3       KURTARMA: 21503 değerli öğe atıldı (A yer açılmıyordu)
-[   23.265 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#79) - 10 iş parçacığı kalıcı olarak bloke ***
-[   23.265 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   23.274 s] [UYARI] C5       KURTARMA: 479 değerli öğe atıldı (A yer açılmıyordu)
-[   23.566 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#80) - 10 iş parçacığı kalıcı olarak bloke ***
-[   23.566 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   23.571 s] [UYARI] P2       KURTARMA: 553 değerli öğe atıldı (A yer açılmıyordu)
-[   23.767 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#81) - 10 iş parçacığı kalıcı olarak bloke ***
-[   23.767 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   23.786 s] [UYARI] C4       KURTARMA: 6575 değerli öğe atıldı (A yer açılmıyordu)
-[   24.069 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#82) - 10 iş parçacığı kalıcı olarak bloke ***
-[   24.069 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   24.083 s] [UYARI] C4       KURTARMA: 10111 değerli öğe atıldı (A yer açılmıyordu)
-[   24.370 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#83) - 10 iş parçacığı kalıcı olarak bloke ***
-[   24.370 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   24.390 s] [UYARI] C7       KURTARMA: 595 değerli öğe atıldı (A yer açılmıyordu)
-[   24.671 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#84) - 10 iş parçacığı kalıcı olarak bloke ***
-[   24.671 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   24.674 s] [UYARI] C5       KURTARMA: 13695 değerli öğe atıldı (A yer açılmıyordu)
-[   24.972 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#85) - 10 iş parçacığı kalıcı olarak bloke ***
-[   24.972 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   24.979 s] [UYARI] P2       KURTARMA: 192 değerli öğe atıldı (A yer açılmıyordu)
-[   25.072 s] [BILGI] ANA      durum t=25s üretilen=88 tüketilen=740 | A:5/5 B:5/5 | kilitlenme=85
-[   25.172 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#86) - 10 iş parçacığı kalıcı olarak bloke ***
-[   25.173 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   25.183 s] [UYARI] P2       KURTARMA: 126 değerli öğe atıldı (A yer açılmıyordu)
-[   25.373 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#87) - 10 iş parçacığı kalıcı olarak bloke ***
-[   25.373 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   25.388 s] [UYARI] P2       KURTARMA: 160 değerli öğe atıldı (A yer açılmıyordu)
-[   25.574 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#88) - 10 iş parçacığı kalıcı olarak bloke ***
-[   25.574 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   25.585 s] [UYARI] C4       KURTARMA: 2475 değerli öğe atıldı (A yer açılmıyordu)
-[   25.876 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#89) - 10 iş parçacığı kalıcı olarak bloke ***
-[   25.876 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   25.882 s] [UYARI] C2       KURTARMA: 3567 değerli öğe atıldı (B yer açılmıyordu)
-[   26.177 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#90) - 10 iş parçacığı kalıcı olarak bloke ***
-[   26.177 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   26.181 s] [UYARI] C1       KURTARMA: 5455 değerli öğe atıldı (B yer açılmıyordu)
-[   26.478 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#91) - 10 iş parçacığı kalıcı olarak bloke ***
-[   26.478 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   26.486 s] [UYARI] C6       KURTARMA: 33151 değerli öğe atıldı (A yer açılmıyordu)
-[   26.780 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#92) - 10 iş parçacığı kalıcı olarak bloke ***
-[   26.780 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   26.794 s] [UYARI] C1       KURTARMA: 81 değerli öğe atıldı (B yer açılmıyordu)
-[   27.081 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#93) - 10 iş parçacığı kalıcı olarak bloke ***
-[   27.081 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   27.090 s] [UYARI] P1       KURTARMA: 896 değerli öğe atıldı (A yer açılmıyordu)
-[   27.282 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#94) - 10 iş parçacığı kalıcı olarak bloke ***
-[   27.282 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   27.284 s] [UYARI] C4       KURTARMA: 3903 değerli öğe atıldı (A yer açılmıyordu)
-[   27.584 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#95) - 10 iş parçacığı kalıcı olarak bloke ***
-[   27.584 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   27.592 s] [UYARI] C3       KURTARMA: 767 değerli öğe atıldı (A yer açılmıyordu)
-[   27.884 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#96) - 10 iş parçacığı kalıcı olarak bloke ***
-[   27.884 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   27.886 s] [UYARI] P1       KURTARMA: 230 değerli öğe atıldı (A yer açılmıyordu)
-[   28.085 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#97) - 10 iş parçacığı kalıcı olarak bloke ***
-[   28.085 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   28.102 s] [UYARI] C1       KURTARMA: 31423 değerli öğe atıldı (B yer açılmıyordu)
-[   28.386 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#98) - 10 iş parçacığı kalıcı olarak bloke ***
-[   28.386 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   28.399 s] [UYARI] C2       KURTARMA: 21663 değerli öğe atıldı (B yer açılmıyordu)
-[   28.687 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#99) - 10 iş parçacığı kalıcı olarak bloke ***
-[   28.687 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   28.705 s] [UYARI] C8       KURTARMA: 5471 değerli öğe atıldı (A yer açılmıyordu)
-[   28.988 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#100) - 10 iş parçacığı kalıcı olarak bloke ***
-[   28.988 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   28.988 s] [UYARI] C3       KURTARMA: 15871 değerli öğe atıldı (A yer açılmıyordu)
-[   29.289 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#101) - 10 iş parçacığı kalıcı olarak bloke ***
-[   29.289 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   29.301 s] [UYARI] C5       KURTARMA: 3271 değerli öğe atıldı (A yer açılmıyordu)
-[   29.589 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#102) - 10 iş parçacığı kalıcı olarak bloke ***
-[   29.589 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   29.603 s] [UYARI] P2       KURTARMA: 285 değerli öğe atıldı (A yer açılmıyordu)
-[   29.789 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#103) - 10 iş parçacığı kalıcı olarak bloke ***
-[   29.789 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   29.795 s] [UYARI] C8       KURTARMA: 16703 değerli öğe atıldı (A yer açılmıyordu)
-[   30.089 s] [BILGI] ANA      durum t=30s üretilen=101 tüketilen=825 | A:5/5 B:5/5 | kilitlenme=103
-[   30.090 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#104) - 10 iş parçacığı kalıcı olarak bloke ***
-[   30.090 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   30.108 s] [UYARI] C8       KURTARMA: 12367 değerli öğe atıldı (A yer açılmıyordu)
-[   30.390 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#105) - 10 iş parçacığı kalıcı olarak bloke ***
-[   30.390 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   30.391 s] [UYARI] P1       KURTARMA: 877 değerli öğe atıldı (A yer açılmıyordu)
-[   30.591 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#106) - 10 iş parçacığı kalıcı olarak bloke ***
-[   30.591 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   30.605 s] [UYARI] C3       KURTARMA: 29343 değerli öğe atıldı (A yer açılmıyordu)
-[   30.892 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#107) - 10 iş parçacığı kalıcı olarak bloke ***
-[   30.892 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   30.896 s] [UYARI] C5       KURTARMA: 2319 değerli öğe atıldı (A yer açılmıyordu)
-[   31.192 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#108) - 10 iş parçacığı kalıcı olarak bloke ***
-[   31.192 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   31.210 s] [UYARI] C2       KURTARMA: 46463 değerli öğe atıldı (B yer açılmıyordu)
-[   31.493 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#109) - 10 iş parçacığı kalıcı olarak bloke ***
-[   31.493 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   31.503 s] [UYARI] C5       KURTARMA: 7743 değerli öğe atıldı (A yer açılmıyordu)
-[   31.795 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#110) - 10 iş parçacığı kalıcı olarak bloke ***
-[   31.795 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   31.798 s] [UYARI] C6       KURTARMA: 47999 değerli öğe atıldı (A yer açılmıyordu)
-[   32.096 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#111) - 10 iş parçacığı kalıcı olarak bloke ***
-[   32.096 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   32.115 s] [UYARI] C6       KURTARMA: 427 değerli öğe atıldı (A yer açılmıyordu)
-[   32.397 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#112) - 10 iş parçacığı kalıcı olarak bloke ***
-[   32.398 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   32.412 s] [UYARI] C1       KURTARMA: 2991 değerli öğe atıldı (B yer açılmıyordu)
-[   32.698 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#113) - 10 iş parçacığı kalıcı olarak bloke ***
-[   32.698 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   32.718 s] [UYARI] P2       KURTARMA: 932 değerli öğe atıldı (A yer açılmıyordu)
-[   32.899 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#114) - 10 iş parçacığı kalıcı olarak bloke ***
-[   32.899 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   32.903 s] [UYARI] P1       KURTARMA: 358 değerli öğe atıldı (A yer açılmıyordu)
-[   33.100 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#115) - 10 iş parçacığı kalıcı olarak bloke ***
-[   33.100 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   33.117 s] [UYARI] C6       KURTARMA: 77855 değerli öğe atıldı (A yer açılmıyordu)
-[   33.401 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#116) - 10 iş parçacığı kalıcı olarak bloke ***
-[   33.401 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   33.420 s] [UYARI] P2       KURTARMA: 378 değerli öğe atıldı (A yer açılmıyordu)
-[   33.601 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#117) - 10 iş parçacığı kalıcı olarak bloke ***
-[   33.602 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   33.603 s] [UYARI] P2       KURTARMA: 236 değerli öğe atıldı (A yer açılmıyordu)
-[   33.803 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#118) - 10 iş parçacığı kalıcı olarak bloke ***
-[   33.803 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   33.818 s] [UYARI] P1       KURTARMA: 311 değerli öğe atıldı (A yer açılmıyordu)
-[   34.003 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#119) - 10 iş parçacığı kalıcı olarak bloke ***
-[   34.003 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   34.022 s] [UYARI] C4       KURTARMA: 12031 değerli öğe atıldı (A yer açılmıyordu)
-[   34.305 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#120) - 10 iş parçacığı kalıcı olarak bloke ***
-[   34.305 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   34.319 s] [UYARI] P1       KURTARMA: 105 değerli öğe atıldı (A yer açılmıyordu)
-[   34.506 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#121) - 10 iş parçacığı kalıcı olarak bloke ***
-[   34.506 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   34.516 s] [UYARI] C4       KURTARMA: 56031 değerli öğe atıldı (A yer açılmıyordu)
-[   34.807 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#122) - 10 iş parçacığı kalıcı olarak bloke ***
-[   34.807 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   34.813 s] [UYARI] C5       KURTARMA: 35519 değerli öğe atıldı (A yer açılmıyordu)
-[   35.008 s] [BILGI] ANA      durum t=35s üretilen=113 tüketilen=901 | A:5/5 B:5/5 | kilitlenme=122
-[   35.108 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#123) - 10 iş parçacığı kalıcı olarak bloke ***
-[   35.108 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   35.120 s] [UYARI] C2       KURTARMA: 4447 değerli öğe atıldı (B yer açılmıyordu)
-[   35.410 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#124) - 10 iş parçacığı kalıcı olarak bloke ***
-[   35.410 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   35.425 s] [UYARI] P2       KURTARMA: 285 değerli öğe atıldı (A yer açılmıyordu)
-[   35.611 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#125) - 10 iş parçacığı kalıcı olarak bloke ***
-[   35.611 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   35.630 s] [UYARI] C3       KURTARMA: 7583 değerli öğe atıldı (A yer açılmıyordu)
-[   35.912 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#126) - 10 iş parçacığı kalıcı olarak bloke ***
-[   35.912 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   35.916 s] [UYARI] C6       KURTARMA: 6911 değerli öğe atıldı (A yer açılmıyordu)
-[   36.213 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#127) - 10 iş parçacığı kalıcı olarak bloke ***
-[   36.213 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   36.224 s] [UYARI] C3       KURTARMA: 3775 değerli öğe atıldı (A yer açılmıyordu)
-[   36.515 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#128) - 10 iş parçacığı kalıcı olarak bloke ***
-[   36.515 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   36.531 s] [UYARI] P2       KURTARMA: 816 değerli öğe atıldı (A yer açılmıyordu)
-[   36.716 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#129) - 10 iş parçacığı kalıcı olarak bloke ***
-[   36.716 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   36.726 s] [UYARI] P1       KURTARMA: 229 değerli öğe atıldı (A yer açılmıyordu)
-[   36.917 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#130) - 10 iş parçacığı kalıcı olarak bloke ***
-[   36.917 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   36.930 s] [UYARI] C3       KURTARMA: 3235 değerli öğe atıldı (A yer açılmıyordu)
-[   37.218 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#131) - 10 iş parçacığı kalıcı olarak bloke ***
-[   37.218 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   37.237 s] [UYARI] C2       KURTARMA: 1667 değerli öğe atıldı (B yer açılmıyordu)
-[   37.520 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#132) - 10 iş parçacığı kalıcı olarak bloke ***
-[   37.520 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   37.524 s] [UYARI] C1       KURTARMA: 92799 değerli öğe atıldı (B yer açılmıyordu)
-[   37.821 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#133) - 10 iş parçacığı kalıcı olarak bloke ***
-[   37.822 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   37.832 s] [UYARI] C6       KURTARMA: 38335 değerli öğe atıldı (A yer açılmıyordu)
-[   38.122 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#134) - 10 iş parçacığı kalıcı olarak bloke ***
-[   38.122 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   38.130 s] [UYARI] C1       KURTARMA: 14943 değerli öğe atıldı (B yer açılmıyordu)
-[   38.423 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#135) - 10 iş parçacığı kalıcı olarak bloke ***
-[   38.423 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   38.424 s] [UYARI] C2       KURTARMA: 7063 değerli öğe atıldı (B yer açılmıyordu)
-[   38.724 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#136) - 10 iş parçacığı kalıcı olarak bloke ***
-[   38.724 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   38.741 s] [UYARI] C8       KURTARMA: 2447 değerli öğe atıldı (A yer açılmıyordu)
-[   39.026 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#137) - 10 iş parçacığı kalıcı olarak bloke ***
-[   39.026 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   39.038 s] [UYARI] C6       KURTARMA: 66655 değerli öğe atıldı (A yer açılmıyordu)
-[   39.327 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#138) - 10 iş parçacığı kalıcı olarak bloke ***
-[   39.327 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   39.343 s] [UYARI] P1       KURTARMA: 61 değerli öğe atıldı (A yer açılmıyordu)
-[   39.528 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#139) - 10 iş parçacığı kalıcı olarak bloke ***
-[   39.528 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   39.529 s] [UYARI] P2       KURTARMA: 231 değerli öğe atıldı (A yer açılmıyordu)
-[   39.729 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#140) - 10 iş parçacığı kalıcı olarak bloke ***
-[   39.729 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   39.733 s] [UYARI] C7       KURTARMA: 20031 değerli öğe atıldı (A yer açılmıyordu)
-[   40.029 s] [BILGI] ANA      durum t=40s üretilen=126 tüketilen=992 | A:5/5 B:5/5 | kilitlenme=140
-[   40.029 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#141) - 10 iş parçacığı kalıcı olarak bloke ***
-[   40.029 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   40.040 s] [UYARI] C2       KURTARMA: 165 değerli öğe atıldı (B yer açılmıyordu)
-[   40.331 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#142) - 10 iş parçacığı kalıcı olarak bloke ***
-[   40.331 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   40.337 s] [UYARI] C4       KURTARMA: 2551 değerli öğe atıldı (A yer açılmıyordu)
-[   40.632 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#143) - 10 iş parçacığı kalıcı olarak bloke ***
-[   40.632 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   40.632 s] [UYARI] C8       KURTARMA: 80223 değerli öğe atıldı (A yer açılmıyordu)
-[   40.933 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#144) - 10 iş parçacığı kalıcı olarak bloke ***
-[   40.933 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   40.949 s] [UYARI] C5       KURTARMA: 17983 değerli öğe atıldı (A yer açılmıyordu)
-[   41.234 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#145) - 10 iş parçacığı kalıcı olarak bloke ***
-[   41.234 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   41.245 s] [UYARI] C2       KURTARMA: 5975 değerli öğe atıldı (B yer açılmıyordu)
-[   41.535 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#146) - 10 iş parçacığı kalıcı olarak bloke ***
-[   41.536 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   41.542 s] [UYARI] C8       KURTARMA: 96447 değerli öğe atıldı (A yer açılmıyordu)
-[   41.837 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#147) - 10 iş parçacığı kalıcı olarak bloke ***
-[   41.837 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   41.839 s] [UYARI] C2       KURTARMA: 725 değerli öğe atıldı (B yer açılmıyordu)
-[   42.139 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#148) - 10 iş parçacığı kalıcı olarak bloke ***
-[   42.139 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   42.156 s] [UYARI] P1       KURTARMA: 376 değerli öğe atıldı (A yer açılmıyordu)
-[   42.339 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#149) - 10 iş parçacığı kalıcı olarak bloke ***
-[   42.339 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   42.358 s] [UYARI] P1       KURTARMA: 179 değerli öğe atıldı (A yer açılmıyordu)
-[   42.540 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#150) - 10 iş parçacığı kalıcı olarak bloke ***
-[   42.540 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   42.551 s] [UYARI] C7       KURTARMA: 2751 değerli öğe atıldı (A yer açılmıyordu)
-[   42.840 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#151) - 10 iş parçacığı kalıcı olarak bloke ***
-[   42.840 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   42.855 s] [UYARI] C8       KURTARMA: 703 değerli öğe atıldı (A yer açılmıyordu)
-[   43.141 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#152) - 10 iş parçacığı kalıcı olarak bloke ***
-[   43.142 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   43.161 s] [UYARI] C5       KURTARMA: 88575 değerli öğe atıldı (A yer açılmıyordu)
-[   43.443 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#153) - 10 iş parçacığı kalıcı olarak bloke ***
-[   43.443 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   43.449 s] [UYARI] C2       KURTARMA: 461 değerli öğe atıldı (B yer açılmıyordu)
-[   43.745 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#154) - 10 iş parçacığı kalıcı olarak bloke ***
-[   43.745 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   43.747 s] [UYARI] C1       KURTARMA: 87423 değerli öğe atıldı (B yer açılmıyordu)
-[   44.046 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#155) - 10 iş parçacığı kalıcı olarak bloke ***
-[   44.046 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   44.054 s] [UYARI] C6       KURTARMA: 1279 değerli öğe atıldı (A yer açılmıyordu)
-[   44.348 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#156) - 10 iş parçacığı kalıcı olarak bloke ***
-[   44.348 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   44.350 s] [UYARI] C6       KURTARMA: 10239 değerli öğe atıldı (A yer açılmıyordu)
-[   44.649 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#157) - 10 iş parçacığı kalıcı olarak bloke ***
-[   44.649 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   44.658 s] [UYARI] C2       KURTARMA: 20351 değerli öğe atıldı (B yer açılmıyordu)
-[   44.950 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#158) - 10 iş parçacığı kalıcı olarak bloke ***
-[   44.950 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   44.965 s] [UYARI] C7       KURTARMA: 7231 değerli öğe atıldı (A yer açılmıyordu)
-[   45.049 s] [BILGI] ANA      durum t=45s üretilen=142 tüketilen=1064 | A:5/5 B:5/5 | kilitlenme=158
-[   45.251 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#159) - 10 iş parçacığı kalıcı olarak bloke ***
-[   45.251 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   45.259 s] [UYARI] C8       KURTARMA: 495 değerli öğe atıldı (A yer açılmıyordu)
-[   45.553 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#160) - 10 iş parçacığı kalıcı olarak bloke ***
-[   45.553 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   45.556 s] [UYARI] C3       KURTARMA: 575 değerli öğe atıldı (A yer açılmıyordu)
-[   45.854 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#161) - 10 iş parçacığı kalıcı olarak bloke ***
-[   45.854 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   45.872 s] [UYARI] C6       KURTARMA: 14703 değerli öğe atıldı (A yer açılmıyordu)
-[   46.155 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#162) - 10 iş parçacığı kalıcı olarak bloke ***
-[   46.155 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   46.158 s] [UYARI] C1       KURTARMA: 1357 değerli öğe atıldı (B yer açılmıyordu)
-[   46.456 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#163) - 10 iş parçacığı kalıcı olarak bloke ***
-[   46.456 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   46.474 s] [UYARI] C7       KURTARMA: 851 değerli öğe atıldı (A yer açılmıyordu)
-[   46.758 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#164) - 10 iş parçacığı kalıcı olarak bloke ***
-[   46.758 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   46.771 s] [UYARI] C3       KURTARMA: 47871 değerli öğe atıldı (A yer açılmıyordu)
-[   47.059 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#165) - 10 iş parçacığı kalıcı olarak bloke ***
-[   47.059 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   47.059 s] [UYARI] C7       KURTARMA: 3923 değerli öğe atıldı (A yer açılmıyordu)
-[   47.360 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#166) - 10 iş parçacığı kalıcı olarak bloke ***
-[   47.360 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   47.371 s] [UYARI] P2       KURTARMA: 439 değerli öğe atıldı (A yer açılmıyordu)
-[   47.560 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#167) - 10 iş parçacığı kalıcı olarak bloke ***
-[   47.560 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   47.577 s] [UYARI] C2       KURTARMA: 1433 değerli öğe atıldı (B yer açılmıyordu)
-[   47.861 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#168) - 10 iş parçacığı kalıcı olarak bloke ***
-[   47.861 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   47.878 s] [UYARI] C6       KURTARMA: 26303 değerli öğe atıldı (A yer açılmıyordu)
-[   48.161 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#169) - 10 iş parçacığı kalıcı olarak bloke ***
-[   48.161 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   48.180 s] [UYARI] C3       KURTARMA: 27391 değerli öğe atıldı (A yer açılmıyordu)
-[   48.462 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#170) - 10 iş parçacığı kalıcı olarak bloke ***
-[   48.462 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   48.464 s] [UYARI] P1       KURTARMA: 328 değerli öğe atıldı (A yer açılmıyordu)
-[   48.663 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#171) - 10 iş parçacığı kalıcı olarak bloke ***
-[   48.663 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   48.681 s] [UYARI] C6       KURTARMA: 28799 değerli öğe atıldı (A yer açılmıyordu)
-[   48.964 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#172) - 10 iş parçacığı kalıcı olarak bloke ***
-[   48.964 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   48.965 s] [UYARI] P1       KURTARMA: 454 değerli öğe atıldı (A yer açılmıyordu)
-[   49.165 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#173) - 10 iş parçacığı kalıcı olarak bloke ***
-[   49.165 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   49.165 s] [UYARI] C5       KURTARMA: 11151 değerli öğe atıldı (A yer açılmıyordu)
-[   49.465 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#174) - 10 iş parçacığı kalıcı olarak bloke ***
-[   49.466 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   49.467 s] [UYARI] C7       KURTARMA: 103 değerli öğe atıldı (A yer açılmıyordu)
-[   49.767 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#175) - 10 iş parçacığı kalıcı olarak bloke ***
-[   49.767 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   49.785 s] [UYARI] C7       KURTARMA: 2463 değerli öğe atıldı (A yer açılmıyordu)
-[   50.069 s] [BILGI] ANA      durum t=50s üretilen=156 tüketilen=1114 | A:5/5 B:5/5 | kilitlenme=175
-[   50.069 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#176) - 10 iş parçacığı kalıcı olarak bloke ***
-[   50.069 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   50.080 s] [UYARI] C6       KURTARMA: 1567 değerli öğe atıldı (A yer açılmıyordu)
-[   50.370 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#177) - 10 iş parçacığı kalıcı olarak bloke ***
-[   50.370 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   50.378 s] [UYARI] C4       KURTARMA: 1363 değerli öğe atıldı (A yer açılmıyordu)
-[   50.672 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#178) - 10 iş parçacığı kalıcı olarak bloke ***
-[   50.672 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   50.683 s] [UYARI] C1       KURTARMA: 1459 değerli öğe atıldı (B yer açılmıyordu)
-[   50.973 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#179) - 10 iş parçacığı kalıcı olarak bloke ***
-[   50.973 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   50.990 s] [UYARI] C8       KURTARMA: 71615 değerli öğe atıldı (A yer açılmıyordu)
-[   51.274 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#180) - 10 iş parçacığı kalıcı olarak bloke ***
-[   51.274 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   51.293 s] [UYARI] P1       KURTARMA: 478 değerli öğe atıldı (A yer açılmıyordu)
-[   51.474 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#181) - 10 iş parçacığı kalıcı olarak bloke ***
-[   51.474 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   51.486 s] [UYARI] C5       KURTARMA: 2815 değerli öğe atıldı (A yer açılmıyordu)
-[   51.775 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#182) - 10 iş parçacığı kalıcı olarak bloke ***
-[   51.775 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   51.779 s] [UYARI] C6       KURTARMA: 1771 değerli öğe atıldı (A yer açılmıyordu)
-[   52.076 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#183) - 10 iş parçacığı kalıcı olarak bloke ***
-[   52.076 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   52.076 s] [UYARI] C6       KURTARMA: 2795 değerli öğe atıldı (A yer açılmıyordu)
-[   52.378 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#184) - 10 iş parçacığı kalıcı olarak bloke ***
-[   52.378 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   52.392 s] [UYARI] P1       KURTARMA: 273 değerli öğe atıldı (A yer açılmıyordu)
-[   52.579 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#185) - 10 iş parçacığı kalıcı olarak bloke ***
-[   52.579 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   52.588 s] [UYARI] C4       KURTARMA: 2355 değerli öğe atıldı (A yer açılmıyordu)
-[   52.880 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#186) - 10 iş parçacığı kalıcı olarak bloke ***
-[   52.880 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   52.885 s] [UYARI] C5       KURTARMA: 51551 değerli öğe atıldı (A yer açılmıyordu)
-[   53.181 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#187) - 10 iş parçacığı kalıcı olarak bloke ***
-[   53.181 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   53.190 s] [UYARI] C3       KURTARMA: 29055 değerli öğe atıldı (A yer açılmıyordu)
-[   53.482 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#188) - 10 iş parçacığı kalıcı olarak bloke ***
-[   53.482 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   53.497 s] [UYARI] P1       KURTARMA: 646 değerli öğe atıldı (A yer açılmıyordu)
-[   53.683 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#189) - 10 iş parçacığı kalıcı olarak bloke ***
-[   53.683 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   53.694 s] [UYARI] C4       KURTARMA: 1135 değerli öğe atıldı (A yer açılmıyordu)
-[   53.985 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#190) - 10 iş parçacığı kalıcı olarak bloke ***
-[   53.985 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   54.002 s] [UYARI] C6       KURTARMA: 539 değerli öğe atıldı (A yer açılmıyordu)
-[   54.286 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#191) - 10 iş parçacığı kalıcı olarak bloke ***
-[   54.286 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   54.306 s] [UYARI] C5       KURTARMA: 15727 değerli öğe atıldı (A yer açılmıyordu)
-[   54.587 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#192) - 10 iş parçacığı kalıcı olarak bloke ***
-[   54.587 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   54.591 s] [UYARI] P1       KURTARMA: 976 değerli öğe atıldı (A yer açılmıyordu)
-[   54.788 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#193) - 10 iş parçacığı kalıcı olarak bloke ***
-[   54.788 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   54.807 s] [UYARI] C4       KURTARMA: 41023 değerli öğe atıldı (A yer açılmıyordu)
-[   55.089 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#194) - 10 iş parçacığı kalıcı olarak bloke ***
-[   55.089 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   55.090 s] [BILGI] ANA      durum t=55s üretilen=170 tüketilen=1171 | A:5/5 B:5/5 | kilitlenme=194
-[   55.092 s] [UYARI] P1       KURTARMA: 863 değerli öğe atıldı (A yer açılmıyordu)
-[   55.290 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#195) - 10 iş parçacığı kalıcı olarak bloke ***
-[   55.290 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   55.297 s] [UYARI] C5       KURTARMA: 1991 değerli öğe atıldı (A yer açılmıyordu)
-[   55.592 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#196) - 10 iş parçacığı kalıcı olarak bloke ***
-[   55.592 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   55.595 s] [UYARI] C4       KURTARMA: 25983 değerli öğe atıldı (A yer açılmıyordu)
-[   55.893 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#197) - 10 iş parçacığı kalıcı olarak bloke ***
-[   55.893 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   55.901 s] [UYARI] C6       KURTARMA: 1359 değerli öğe atıldı (A yer açılmıyordu)
-[   56.195 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#198) - 10 iş parçacığı kalıcı olarak bloke ***
-[   56.195 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   56.209 s] [UYARI] C1       KURTARMA: 1561 değerli öğe atıldı (B yer açılmıyordu)
-[   56.496 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#199) - 10 iş parçacığı kalıcı olarak bloke ***
-[   56.496 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   56.497 s] [UYARI] C1       KURTARMA: 85503 değerli öğe atıldı (B yer açılmıyordu)
-[   56.797 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#200) - 10 iş parçacığı kalıcı olarak bloke ***
-[   56.797 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   56.802 s] [UYARI] C7       KURTARMA: 2667 değerli öğe atıldı (A yer açılmıyordu)
-[   57.098 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#201) - 10 iş parçacığı kalıcı olarak bloke ***
-[   57.098 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   57.109 s] [UYARI] C4       KURTARMA: 49919 değerli öğe atıldı (A yer açılmıyordu)
-[   57.400 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#202) - 10 iş parçacığı kalıcı olarak bloke ***
-[   57.400 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   57.405 s] [UYARI] P1       KURTARMA: 505 değerli öğe atıldı (A yer açılmıyordu)
-[   57.601 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#203) - 10 iş parçacığı kalıcı olarak bloke ***
-[   57.601 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   57.611 s] [UYARI] C6       KURTARMA: 56415 değerli öğe atıldı (A yer açılmıyordu)
-[   57.902 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#204) - 10 iş parçacığı kalıcı olarak bloke ***
-[   57.902 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   57.918 s] [UYARI] C3       KURTARMA: 11775 değerli öğe atıldı (A yer açılmıyordu)
-[   58.204 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#205) - 10 iş parçacığı kalıcı olarak bloke ***
-[   58.204 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   58.224 s] [UYARI] C7       KURTARMA: 14431 değerli öğe atıldı (A yer açılmıyordu)
-[   58.505 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#206) - 10 iş parçacığı kalıcı olarak bloke ***
-[   58.505 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   58.509 s] [UYARI] C5       KURTARMA: 47 değerli öğe atıldı (A yer açılmıyordu)
-[   58.806 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#207) - 10 iş parçacığı kalıcı olarak bloke ***
-[   58.806 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   58.808 s] [UYARI] C1       KURTARMA: 13823 değerli öğe atıldı (B yer açılmıyordu)
-[   59.107 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#208) - 10 iş parçacığı kalıcı olarak bloke ***
-[   59.107 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   59.112 s] [UYARI] C5       KURTARMA: 2367 değerli öğe atıldı (A yer açılmıyordu)
-[   59.408 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#209) - 10 iş parçacığı kalıcı olarak bloke ***
-[   59.408 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   59.428 s] [UYARI] C7       KURTARMA: 95 değerli öğe atıldı (A yer açılmıyordu)
-[   59.708 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#210) - 10 iş parçacığı kalıcı olarak bloke ***
-[   59.708 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
-[   59.710 s] [UYARI] C5       KURTARMA: 14127 değerli öğe atıldı (A yer açılmıyordu)
-[   60.009 s] [BILGI] ANA      durum t=60s üretilen=185 tüketilen=1306 | A:5/5 B:5/5 | kilitlenme=210
-[   60.009 s] [BILGI] ANA      süre doldu, iş parçacıkları durduruluyor
-[   60.009 s] [BILGI] IZLEYICI kilitlenme izleyicisi sonlandı
-[   60.009 s] [BILGI] P2       üretici sonlandı (üretilen: 84)
-[   60.009 s] [BILGI] C5       tüketici sonlandı (tüketilen: 111)
-[   60.009 s] [BILGI] P1       üretici sonlandı (üretilen: 101)
-[   60.009 s] [BILGI] C3       tüketici sonlandı (tüketilen: 120)
-[   60.009 s] [BILGI] C4       tüketici sonlandı (tüketilen: 103)
-[   60.009 s] [BILGI] C6       tüketici sonlandı (tüketilen: 109)
-[   60.009 s] [BILGI] C1       tüketici sonlandı (tüketilen: 335)
-[   60.010 s] [BILGI] C2       tüketici sonlandı (tüketilen: 339)
-[   60.010 s] [BILGI] C8       tüketici sonlandı (tüketilen: 95)
-[   60.009 s] [BILGI] C7       tüketici sonlandı (tüketilen: 94)
-[   60.010 s] [BILGI] ANA      tüm iş parçacıkları sonlandı
+[    0.000 s] [BILGI] P2       üretici başladı: A tamponuna her 100 ms'de bir üretir
+[    0.000 s] [BILGI] C1       aktarıcı başladı: A -> B, işlem süresi 10 ms
+[    0.000 s] [BILGI] C2       aktarıcı başladı: A -> B, işlem süresi 10 ms
+[    0.000 s] [BILGI] C3       aktarıcı başladı: B -> A, işlem süresi 10 ms
+[    0.000 s] [BILGI] C4       aktarıcı başladı: B -> A, işlem süresi 10 ms
+[    0.000 s] [BILGI] C5       aktarıcı başladı: B -> A, işlem süresi 10 ms
+[    0.000 s] [BILGI] C6       aktarıcı başladı: B -> A, işlem süresi 10 ms
+[    0.000 s] [BILGI] C7       aktarıcı başladı: B -> A, işlem süresi 10 ms
+[    0.000 s] [BILGI] C8       aktarıcı başladı: B -> A, işlem süresi 10 ms
+[    0.000 s] [BILGI] IZLEYICI kilitlenme izleyicisi başladı (aralık 100 ms, kurtarma açık)
+[    1.224 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#1) - 10 iş parçacığı kalıcı olarak bloke ***
+[    1.224 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.224 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.224 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B tamponunda yer     tuttuğu kilitler: -
+[    1.224 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: B tamponunda yer     tuttuğu kilitler: -
+[    1.224 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.224 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.225 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.225 s] [UYARI] IZLEYICI   bloke: C6   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.225 s] [UYARI] IZLEYICI   bloke: C7   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.225 s] [UYARI] IZLEYICI   bloke: C8   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.225 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B tamponunda yer)--> C3 --(A tamponunda yer)--> C1
+[    1.225 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    1.226 s] [UYARI] C7       KURTARMA: 7807 değerli öğe atıldı (A yer açılmıyordu)
+[    1.527 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#2) - 10 iş parçacığı kalıcı olarak bloke ***
+[    1.527 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.527 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.527 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B tamponunda yer     tuttuğu kilitler: -
+[    1.527 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: B tamponunda yer     tuttuğu kilitler: -
+[    1.527 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.527 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.527 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.527 s] [UYARI] IZLEYICI   bloke: C6   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.527 s] [UYARI] IZLEYICI   bloke: C7   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.527 s] [UYARI] IZLEYICI   bloke: C8   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.527 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B tamponunda yer)--> C3 --(A tamponunda yer)--> C1
+[    1.527 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    1.547 s] [UYARI] C1       KURTARMA: 99647 değerli öğe atıldı (B yer açılmıyordu)
+[    1.829 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#3) - 10 iş parçacığı kalıcı olarak bloke ***
+[    1.829 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.829 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.829 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B tamponunda yer     tuttuğu kilitler: -
+[    1.829 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: B tamponunda yer     tuttuğu kilitler: -
+[    1.829 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.829 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.829 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.829 s] [UYARI] IZLEYICI   bloke: C6   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.829 s] [UYARI] IZLEYICI   bloke: C7   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.829 s] [UYARI] IZLEYICI   bloke: C8   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    1.829 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B tamponunda yer)--> C3 --(A tamponunda yer)--> C1
+[    1.829 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    1.837 s] [UYARI] C4       KURTARMA: 91423 değerli öğe atıldı (A yer açılmıyordu)
+[    2.137 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#4) - 10 iş parçacığı kalıcı olarak bloke ***
+[    2.137 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.137 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.137 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B tamponunda yer     tuttuğu kilitler: -
+[    2.137 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: B tamponunda yer     tuttuğu kilitler: -
+[    2.137 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.137 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.137 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.137 s] [UYARI] IZLEYICI   bloke: C6   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.137 s] [UYARI] IZLEYICI   bloke: C7   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.137 s] [UYARI] IZLEYICI   bloke: C8   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.137 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B tamponunda yer)--> C3 --(A tamponunda yer)--> C1
+[    2.137 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    2.144 s] [UYARI] C5       KURTARMA: 47999 değerli öğe atıldı (A yer açılmıyordu)
+[    2.441 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#5) - 10 iş parçacığı kalıcı olarak bloke ***
+[    2.441 s] [UYARI] IZLEYICI   bloke: P1   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.441 s] [UYARI] IZLEYICI   bloke: P2   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.441 s] [UYARI] IZLEYICI   bloke: C1   bekliyor: B tamponunda yer     tuttuğu kilitler: -
+[    2.441 s] [UYARI] IZLEYICI   bloke: C2   bekliyor: B tamponunda yer     tuttuğu kilitler: -
+[    2.441 s] [UYARI] IZLEYICI   bloke: C3   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.441 s] [UYARI] IZLEYICI   bloke: C4   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.441 s] [UYARI] IZLEYICI   bloke: C5   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.441 s] [UYARI] IZLEYICI   bloke: C6   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.441 s] [UYARI] IZLEYICI   bloke: C7   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.441 s] [UYARI] IZLEYICI   bloke: C8   bekliyor: A tamponunda yer     tuttuğu kilitler: -
+[    2.441 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B tamponunda yer)--> C3 --(A tamponunda yer)--> C1
+[    2.441 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    2.452 s] [UYARI] C1       KURTARMA: 1401 değerli öğe atıldı (B yer açılmıyordu)
+[    2.743 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#6) - 10 iş parçacığı kalıcı olarak bloke ***
+[    2.744 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    2.767 s] [UYARI] C6       KURTARMA: 57791 değerli öğe atıldı (A yer açılmıyordu)
+[    3.047 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#7) - 10 iş parçacığı kalıcı olarak bloke ***
+[    3.047 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    3.067 s] [UYARI] P1       KURTARMA: 995 değerli öğe atıldı (A yer açılmıyordu)
+[    3.247 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#8) - 10 iş parçacığı kalıcı olarak bloke ***
+[    3.247 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    3.249 s] [UYARI] C3       KURTARMA: 66207 değerli öğe atıldı (A yer açılmıyordu)
+[    3.551 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#9) - 10 iş parçacığı kalıcı olarak bloke ***
+[    3.551 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    3.569 s] [UYARI] C7       KURTARMA: 13439 değerli öğe atıldı (A yer açılmıyordu)
+[    3.857 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#10) - 10 iş parçacığı kalıcı olarak bloke ***
+[    3.857 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    3.875 s] [UYARI] C2       KURTARMA: 5439 değerli öğe atıldı (B yer açılmıyordu)
+[    4.162 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#11) - 10 iş parçacığı kalıcı olarak bloke ***
+[    4.162 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    4.179 s] [UYARI] C1       KURTARMA: 417 değerli öğe atıldı (B yer açılmıyordu)
+[    4.468 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#12) - 10 iş parçacığı kalıcı olarak bloke ***
+[    4.468 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    4.486 s] [UYARI] C5       KURTARMA: 80575 değerli öğe atıldı (A yer açılmıyordu)
+[    4.771 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#13) - 10 iş parçacığı kalıcı olarak bloke ***
+[    4.771 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    4.777 s] [UYARI] C7       KURTARMA: 75071 değerli öğe atıldı (A yer açılmıyordu)
+[    5.069 s] [BILGI] ANA      durum t=5s üretilen=30 tüketilen=381 | A:5/5 B:5/5 | kilitlenme=13
+[    5.072 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#14) - 10 iş parçacığı kalıcı olarak bloke ***
+[    5.072 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    5.089 s] [UYARI] C8       KURTARMA: 2523 değerli öğe atıldı (A yer açılmıyordu)
+[    5.376 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#15) - 10 iş parçacığı kalıcı olarak bloke ***
+[    5.376 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    5.393 s] [UYARI] P1       KURTARMA: 848 değerli öğe atıldı (A yer açılmıyordu)
+[    5.578 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#16) - 10 iş parçacığı kalıcı olarak bloke ***
+[    5.578 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    5.589 s] [UYARI] C5       KURTARMA: 91007 değerli öğe atıldı (A yer açılmıyordu)
+[    5.882 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#17) - 10 iş parçacığı kalıcı olarak bloke ***
+[    5.882 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    5.899 s] [UYARI] C2       KURTARMA: 3039 değerli öğe atıldı (B yer açılmıyordu)
+[    6.186 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#18) - 10 iş parçacığı kalıcı olarak bloke ***
+[    6.186 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    6.205 s] [UYARI] P2       KURTARMA: 554 değerli öğe atıldı (A yer açılmıyordu)
+[    6.390 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#19) - 10 iş parçacığı kalıcı olarak bloke ***
+[    6.390 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    6.402 s] [UYARI] C7       KURTARMA: 66975 değerli öğe atıldı (A yer açılmıyordu)
+[    6.695 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#20) - 10 iş parçacığı kalıcı olarak bloke ***
+[    6.695 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    6.696 s] [UYARI] C4       KURTARMA: 68287 değerli öğe atıldı (A yer açılmıyordu)
+[    6.997 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#21) - 10 iş parçacığı kalıcı olarak bloke ***
+[    6.998 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    7.005 s] [UYARI] C4       KURTARMA: 3399 değerli öğe atıldı (A yer açılmıyordu)
+[    7.304 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#22) - 10 iş parçacığı kalıcı olarak bloke ***
+[    7.304 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    7.318 s] [UYARI] C5       KURTARMA: 2011 değerli öğe atıldı (A yer açılmıyordu)
+[    7.609 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#23) - 10 iş parçacığı kalıcı olarak bloke ***
+[    7.609 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    7.622 s] [UYARI] C1       KURTARMA: 2775 değerli öğe atıldı (B yer açılmıyordu)
+[    7.913 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#24) - 10 iş parçacığı kalıcı olarak bloke ***
+[    7.913 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    7.925 s] [UYARI] C7       KURTARMA: 8511 değerli öğe atıldı (A yer açılmıyordu)
+[    8.218 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#25) - 10 iş parçacığı kalıcı olarak bloke ***
+[    8.218 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    8.226 s] [UYARI] P2       KURTARMA: 413 değerli öğe atıldı (A yer açılmıyordu)
+[    8.420 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#26) - 10 iş parçacığı kalıcı olarak bloke ***
+[    8.420 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    8.445 s] [UYARI] C5       KURTARMA: 22719 değerli öğe atıldı (A yer açılmıyordu)
+[    8.725 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#27) - 10 iş parçacığı kalıcı olarak bloke ***
+[    8.725 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    8.747 s] [UYARI] C1       KURTARMA: 2695 değerli öğe atıldı (B yer açılmıyordu)
+[    9.032 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#28) - 10 iş parçacığı kalıcı olarak bloke ***
+[    9.032 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    9.037 s] [UYARI] C3       KURTARMA: 17023 değerli öğe atıldı (A yer açılmıyordu)
+[    9.333 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#29) - 10 iş parçacığı kalıcı olarak bloke ***
+[    9.333 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    9.347 s] [UYARI] C8       KURTARMA: 60991 değerli öğe atıldı (A yer açılmıyordu)
+[    9.636 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#30) - 10 iş parçacığı kalıcı olarak bloke ***
+[    9.636 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    9.638 s] [UYARI] C3       KURTARMA: 6511 değerli öğe atıldı (A yer açılmıyordu)
+[    9.939 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#31) - 10 iş parçacığı kalıcı olarak bloke ***
+[    9.939 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[    9.941 s] [UYARI] C1       KURTARMA: 61 değerli öğe atıldı (B yer açılmıyordu)
+[   10.082 s] [BILGI] ANA      durum t=10s üretilen=45 tüketilen=459 | A:5/5 B:5/5 | kilitlenme=31
+[   10.243 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#32) - 10 iş parçacığı kalıcı olarak bloke ***
+[   10.243 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   10.267 s] [UYARI] C8       KURTARMA: 11647 değerli öğe atıldı (A yer açılmıyordu)
+[   10.547 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#33) - 10 iş parçacığı kalıcı olarak bloke ***
+[   10.547 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   10.560 s] [UYARI] P2       KURTARMA: 969 değerli öğe atıldı (A yer açılmıyordu)
+[   10.750 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#34) - 10 iş parçacığı kalıcı olarak bloke ***
+[   10.750 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   10.765 s] [UYARI] P2       KURTARMA: 922 değerli öğe atıldı (A yer açılmıyordu)
+[   10.953 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#35) - 10 iş parçacığı kalıcı olarak bloke ***
+[   10.953 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   10.956 s] [UYARI] C4       KURTARMA: 11167 değerli öğe atıldı (A yer açılmıyordu)
+[   11.255 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#36) - 10 iş parçacığı kalıcı olarak bloke ***
+[   11.255 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   11.276 s] [UYARI] C2       KURTARMA: 8575 değerli öğe atıldı (B yer açılmıyordu)
+[   11.558 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#37) - 10 iş parçacığı kalıcı olarak bloke ***
+[   11.558 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   11.574 s] [UYARI] C8       KURTARMA: 27103 değerli öğe atıldı (A yer açılmıyordu)
+[   11.863 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#38) - 10 iş parçacığı kalıcı olarak bloke ***
+[   11.863 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   11.885 s] [UYARI] P1       KURTARMA: 678 değerli öğe atıldı (A yer açılmıyordu)
+[   12.067 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#39) - 10 iş parçacığı kalıcı olarak bloke ***
+[   12.067 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   12.081 s] [UYARI] P2       KURTARMA: 596 değerli öğe atıldı (A yer açılmıyordu)
+[   12.271 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#40) - 10 iş parçacığı kalıcı olarak bloke ***
+[   12.271 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   12.279 s] [UYARI] P2       KURTARMA: 398 değerli öğe atıldı (A yer açılmıyordu)
+[   12.475 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#41) - 10 iş parçacığı kalıcı olarak bloke ***
+[   12.475 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   12.485 s] [UYARI] C7       KURTARMA: 20415 değerli öğe atıldı (A yer açılmıyordu)
+[   12.778 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#42) - 10 iş parçacığı kalıcı olarak bloke ***
+[   12.778 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   12.780 s] [UYARI] C5       KURTARMA: 98815 değerli öğe atıldı (A yer açılmıyordu)
+[   13.085 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#43) - 10 iş parçacığı kalıcı olarak bloke ***
+[   13.085 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   13.100 s] [UYARI] C3       KURTARMA: 2351 değerli öğe atıldı (A yer açılmıyordu)
+[   13.390 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#44) - 10 iş parçacığı kalıcı olarak bloke ***
+[   13.390 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   13.408 s] [UYARI] C5       KURTARMA: 1339 değerli öğe atıldı (A yer açılmıyordu)
+[   13.698 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#45) - 10 iş parçacığı kalıcı olarak bloke ***
+[   13.698 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   13.698 s] [UYARI] C7       KURTARMA: 12047 değerli öğe atıldı (A yer açılmıyordu)
+[   14.003 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#46) - 10 iş parçacığı kalıcı olarak bloke ***
+[   14.003 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   14.026 s] [UYARI] P1       KURTARMA: 695 değerli öğe atıldı (A yer açılmıyordu)
+[   14.205 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#47) - 10 iş parçacığı kalıcı olarak bloke ***
+[   14.205 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   14.221 s] [UYARI] P1       KURTARMA: 941 değerli öğe atıldı (A yer açılmıyordu)
+[   14.411 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#48) - 10 iş parçacığı kalıcı olarak bloke ***
+[   14.411 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   14.426 s] [UYARI] P1       KURTARMA: 39 değerli öğe atıldı (A yer açılmıyordu)
+[   14.615 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#49) - 10 iş parçacığı kalıcı olarak bloke ***
+[   14.615 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   14.630 s] [UYARI] C3       KURTARMA: 61183 değerli öğe atıldı (A yer açılmıyordu)
+[   14.922 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#50) - 10 iş parçacığı kalıcı olarak bloke ***
+[   14.922 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   14.927 s] [UYARI] C3       KURTARMA: 12879 değerli öğe atıldı (A yer açılmıyordu)
+[   15.090 s] [BILGI] ANA      durum t=15s üretilen=56 tüketilen=542 | A:5/5 B:5/5 | kilitlenme=50
+[   15.224 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#51) - 10 iş parçacığı kalıcı olarak bloke ***
+[   15.224 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   15.227 s] [UYARI] C2       KURTARMA: 83519 değerli öğe atıldı (B yer açılmıyordu)
+[   15.529 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#52) - 10 iş parçacığı kalıcı olarak bloke ***
+[   15.529 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   15.550 s] [UYARI] C5       KURTARMA: 35455 değerli öğe atıldı (A yer açılmıyordu)
+[   15.834 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#53) - 10 iş parçacığı kalıcı olarak bloke ***
+[   15.834 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   15.846 s] [UYARI] C7       KURTARMA: 8735 değerli öğe atıldı (A yer açılmıyordu)
+[   16.138 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#54) - 10 iş parçacığı kalıcı olarak bloke ***
+[   16.138 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   16.142 s] [UYARI] C3       KURTARMA: 40191 değerli öğe atıldı (A yer açılmıyordu)
+[   16.440 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#55) - 10 iş parçacığı kalıcı olarak bloke ***
+[   16.440 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   16.453 s] [UYARI] C4       KURTARMA: 3263 değerli öğe atıldı (A yer açılmıyordu)
+[   16.744 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#56) - 10 iş parçacığı kalıcı olarak bloke ***
+[   16.744 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   16.753 s] [UYARI] C2       KURTARMA: 1895 değerli öğe atıldı (B yer açılmıyordu)
+[   17.050 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#57) - 10 iş parçacığı kalıcı olarak bloke ***
+[   17.050 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   17.054 s] [UYARI] C8       KURTARMA: 73567 değerli öğe atıldı (A yer açılmıyordu)
+[   17.352 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#58) - 10 iş parçacığı kalıcı olarak bloke ***
+[   17.352 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   17.360 s] [UYARI] C1       KURTARMA: 32447 değerli öğe atıldı (B yer açılmıyordu)
+[   17.655 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#59) - 10 iş parçacığı kalıcı olarak bloke ***
+[   17.655 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   17.655 s] [UYARI] C5       KURTARMA: 7039 değerli öğe atıldı (A yer açılmıyordu)
+[   17.956 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#60) - 10 iş parçacığı kalıcı olarak bloke ***
+[   17.956 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   17.967 s] [UYARI] C1       KURTARMA: 20671 değerli öğe atıldı (B yer açılmıyordu)
+[   18.262 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#61) - 10 iş parçacığı kalıcı olarak bloke ***
+[   18.262 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   18.267 s] [UYARI] C8       KURTARMA: 12815 değerli öğe atıldı (A yer açılmıyordu)
+[   18.566 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#62) - 10 iş parçacığı kalıcı olarak bloke ***
+[   18.566 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   18.574 s] [UYARI] C7       KURTARMA: 86399 değerli öğe atıldı (A yer açılmıyordu)
+[   18.871 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#63) - 10 iş parçacığı kalıcı olarak bloke ***
+[   18.872 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   18.873 s] [UYARI] C8       KURTARMA: 41727 değerli öğe atıldı (A yer açılmıyordu)
+[   19.180 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#64) - 10 iş parçacığı kalıcı olarak bloke ***
+[   19.180 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   19.181 s] [UYARI] P1       KURTARMA: 153 değerli öğe atıldı (A yer açılmıyordu)
+[   19.384 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#65) - 10 iş parçacığı kalıcı olarak bloke ***
+[   19.384 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   19.390 s] [UYARI] C6       KURTARMA: 8511 değerli öğe atıldı (A yer açılmıyordu)
+[   19.687 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#66) - 10 iş parçacığı kalıcı olarak bloke ***
+[   19.687 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   19.704 s] [UYARI] C4       KURTARMA: 54783 değerli öğe atıldı (A yer açılmıyordu)
+[   19.989 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#67) - 10 iş parçacığı kalıcı olarak bloke ***
+[   19.989 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   20.003 s] [UYARI] P2       KURTARMA: 864 değerli öğe atıldı (A yer açılmıyordu)
+[   20.077 s] [BILGI] ANA      durum t=20s üretilen=71 tüketilen=658 | A:5/5 B:5/5 | kilitlenme=67
+[   20.193 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#68) - 10 iş parçacığı kalıcı olarak bloke ***
+[   20.193 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   20.212 s] [UYARI] C6       KURTARMA: 3327 değerli öğe atıldı (A yer açılmıyordu)
+[   20.494 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#69) - 10 iş parçacığı kalıcı olarak bloke ***
+[   20.495 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   20.512 s] [UYARI] C8       KURTARMA: 14655 değerli öğe atıldı (A yer açılmıyordu)
+[   20.800 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#70) - 10 iş parçacığı kalıcı olarak bloke ***
+[   20.800 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   20.813 s] [UYARI] P1       KURTARMA: 494 değerli öğe atıldı (A yer açılmıyordu)
+[   21.005 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#71) - 10 iş parçacığı kalıcı olarak bloke ***
+[   21.005 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   21.011 s] [UYARI] C7       KURTARMA: 91487 değerli öğe atıldı (A yer açılmıyordu)
+[   21.306 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#72) - 10 iş parçacığı kalıcı olarak bloke ***
+[   21.306 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   21.308 s] [UYARI] C2       KURTARMA: 483 değerli öğe atıldı (B yer açılmıyordu)
+[   21.611 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#73) - 10 iş parçacığı kalıcı olarak bloke ***
+[   21.611 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   21.629 s] [UYARI] C3       KURTARMA: 1499 değerli öğe atıldı (A yer açılmıyordu)
+[   21.915 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#74) - 10 iş parçacığı kalıcı olarak bloke ***
+[   21.915 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   21.933 s] [UYARI] C6       KURTARMA: 3935 değerli öğe atıldı (A yer açılmıyordu)
+[   22.221 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#75) - 10 iş parçacığı kalıcı olarak bloke ***
+[   22.221 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   22.246 s] [UYARI] P1       KURTARMA: 619 değerli öğe atıldı (A yer açılmıyordu)
+[   22.422 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#76) - 10 iş parçacığı kalıcı olarak bloke ***
+[   22.422 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   22.434 s] [UYARI] C3       KURTARMA: 3443 değerli öğe atıldı (A yer açılmıyordu)
+[   22.727 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#77) - 10 iş parçacığı kalıcı olarak bloke ***
+[   22.727 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   22.735 s] [UYARI] C1       KURTARMA: 14047 değerli öğe atıldı (B yer açılmıyordu)
+[   23.031 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#78) - 10 iş parçacığı kalıcı olarak bloke ***
+[   23.031 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   23.042 s] [UYARI] C3       KURTARMA: 2107 değerli öğe atıldı (A yer açılmıyordu)
+[   23.333 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#79) - 10 iş parçacığı kalıcı olarak bloke ***
+[   23.334 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   23.343 s] [UYARI] C4       KURTARMA: 48607 değerli öğe atıldı (A yer açılmıyordu)
+[   23.635 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#80) - 10 iş parçacığı kalıcı olarak bloke ***
+[   23.635 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   23.647 s] [UYARI] C3       KURTARMA: 48383 değerli öğe atıldı (A yer açılmıyordu)
+[   23.940 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#81) - 10 iş parçacığı kalıcı olarak bloke ***
+[   23.940 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   23.944 s] [UYARI] C7       KURTARMA: 34367 değerli öğe atıldı (A yer açılmıyordu)
+[   24.241 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#82) - 10 iş parçacığı kalıcı olarak bloke ***
+[   24.241 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   24.243 s] [UYARI] P2       KURTARMA: 162 değerli öğe atıldı (A yer açılmıyordu)
+[   24.445 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#83) - 10 iş parçacığı kalıcı olarak bloke ***
+[   24.445 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   24.460 s] [UYARI] C8       KURTARMA: 1023 değerli öğe atıldı (A yer açılmıyordu)
+[   24.747 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#84) - 10 iş parçacığı kalıcı olarak bloke ***
+[   24.748 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   24.756 s] [UYARI] C6       KURTARMA: 2987 değerli öğe atıldı (A yer açılmıyordu)
+[   25.052 s] [BILGI] ANA      durum t=25s üretilen=85 tüketilen=742 | A:5/5 B:5/5 | kilitlenme=84
+[   25.056 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#85) - 10 iş parçacığı kalıcı olarak bloke ***
+[   25.056 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   25.059 s] [UYARI] C3       KURTARMA: 32159 değerli öğe atıldı (A yer açılmıyordu)
+[   25.363 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#86) - 10 iş parçacığı kalıcı olarak bloke ***
+[   25.363 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   25.374 s] [UYARI] C1       KURTARMA: 7903 değerli öğe atıldı (B yer açılmıyordu)
+[   25.665 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#87) - 10 iş parçacığı kalıcı olarak bloke ***
+[   25.665 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   25.668 s] [UYARI] C4       KURTARMA: 831 değerli öğe atıldı (A yer açılmıyordu)
+[   25.969 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#88) - 10 iş parçacığı kalıcı olarak bloke ***
+[   25.969 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   25.992 s] [UYARI] P2       KURTARMA: 680 değerli öğe atıldı (A yer açılmıyordu)
+[   26.177 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#89) - 10 iş parçacığı kalıcı olarak bloke ***
+[   26.177 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   26.179 s] [UYARI] C3       KURTARMA: 53535 değerli öğe atıldı (A yer açılmıyordu)
+[   26.479 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#90) - 10 iş parçacığı kalıcı olarak bloke ***
+[   26.479 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   26.489 s] [UYARI] C7       KURTARMA: 3503 değerli öğe atıldı (A yer açılmıyordu)
+[   26.786 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#91) - 10 iş parçacığı kalıcı olarak bloke ***
+[   26.786 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   26.801 s] [UYARI] C4       KURTARMA: 1263 değerli öğe atıldı (A yer açılmıyordu)
+[   27.091 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#92) - 10 iş parçacığı kalıcı olarak bloke ***
+[   27.092 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   27.095 s] [UYARI] C3       KURTARMA: 12223 değerli öğe atıldı (A yer açılmıyordu)
+[   27.403 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#93) - 10 iş parçacığı kalıcı olarak bloke ***
+[   27.403 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   27.409 s] [UYARI] C5       KURTARMA: 3775 değerli öğe atıldı (A yer açılmıyordu)
+[   27.705 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#94) - 10 iş parçacığı kalıcı olarak bloke ***
+[   27.705 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   27.706 s] [UYARI] C5       KURTARMA: 4703 değerli öğe atıldı (A yer açılmıyordu)
+[   28.008 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#95) - 10 iş parçacığı kalıcı olarak bloke ***
+[   28.008 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   28.026 s] [UYARI] P2       KURTARMA: 574 değerli öğe atıldı (A yer açılmıyordu)
+[   28.212 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#96) - 10 iş parçacığı kalıcı olarak bloke ***
+[   28.212 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   28.234 s] [UYARI] C4       KURTARMA: 10815 değerli öğe atıldı (A yer açılmıyordu)
+[   28.520 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#97) - 10 iş parçacığı kalıcı olarak bloke ***
+[   28.521 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   28.527 s] [UYARI] C7       KURTARMA: 2187 değerli öğe atıldı (A yer açılmıyordu)
+[   28.825 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#98) - 10 iş parçacığı kalıcı olarak bloke ***
+[   28.825 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   28.842 s] [UYARI] C6       KURTARMA: 22527 değerli öğe atıldı (A yer açılmıyordu)
+[   29.129 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#99) - 10 iş parçacığı kalıcı olarak bloke ***
+[   29.129 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   29.146 s] [UYARI] C8       KURTARMA: 24927 değerli öğe atıldı (A yer açılmıyordu)
+[   29.433 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#100) - 10 iş parçacığı kalıcı olarak bloke ***
+[   29.434 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   29.446 s] [UYARI] C6       KURTARMA: 1795 değerli öğe atıldı (A yer açılmıyordu)
+[   29.740 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#101) - 10 iş parçacığı kalıcı olarak bloke ***
+[   29.740 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   29.742 s] [UYARI] C2       KURTARMA: 5791 değerli öğe atıldı (B yer açılmıyordu)
+[   30.026 s] [BILGI] ANA      durum t=30s üretilen=100 tüketilen=822 | A:5/5 B:5/5 | kilitlenme=101
+[   30.047 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#102) - 10 iş parçacığı kalıcı olarak bloke ***
+[   30.047 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   30.071 s] [UYARI] C5       KURTARMA: 12751 değerli öğe atıldı (A yer açılmıyordu)
+[   30.350 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#103) - 10 iş parçacığı kalıcı olarak bloke ***
+[   30.350 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   30.357 s] [UYARI] C7       KURTARMA: 3719 değerli öğe atıldı (A yer açılmıyordu)
+[   30.655 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#104) - 10 iş parçacığı kalıcı olarak bloke ***
+[   30.655 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   30.661 s] [UYARI] C5       KURTARMA: 35903 değerli öğe atıldı (A yer açılmıyordu)
+[   30.963 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#105) - 10 iş parçacığı kalıcı olarak bloke ***
+[   30.963 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   30.967 s] [UYARI] C2       KURTARMA: 7711 değerli öğe atıldı (B yer açılmıyordu)
+[   31.269 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#106) - 10 iş parçacığı kalıcı olarak bloke ***
+[   31.270 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   31.289 s] [UYARI] C5       KURTARMA: 43199 değerli öğe atıldı (A yer açılmıyordu)
+[   31.576 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#107) - 10 iş parçacığı kalıcı olarak bloke ***
+[   31.576 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   31.590 s] [UYARI] C5       KURTARMA: 4479 değerli öğe atıldı (A yer açılmıyordu)
+[   31.881 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#108) - 10 iş parçacığı kalıcı olarak bloke ***
+[   31.881 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   31.888 s] [UYARI] P1       KURTARMA: 66 değerli öğe atıldı (A yer açılmıyordu)
+[   32.085 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#109) - 10 iş parçacığı kalıcı olarak bloke ***
+[   32.085 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   32.095 s] [UYARI] C6       KURTARMA: 215 değerli öğe atıldı (A yer açılmıyordu)
+[   32.392 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#110) - 10 iş parçacığı kalıcı olarak bloke ***
+[   32.392 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   32.404 s] [UYARI] C8       KURTARMA: 54335 değerli öğe atıldı (A yer açılmıyordu)
+[   32.697 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#111) - 10 iş parçacığı kalıcı olarak bloke ***
+[   32.697 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   32.700 s] [UYARI] P2       KURTARMA: 436 değerli öğe atıldı (A yer açılmıyordu)
+[   32.898 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#112) - 10 iş parçacığı kalıcı olarak bloke ***
+[   32.898 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   32.904 s] [UYARI] C7       KURTARMA: 2859 değerli öğe atıldı (A yer açılmıyordu)
+[   33.204 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#113) - 10 iş parçacığı kalıcı olarak bloke ***
+[   33.204 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   33.223 s] [UYARI] P2       KURTARMA: 448 değerli öğe atıldı (A yer açılmıyordu)
+[   33.404 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#114) - 10 iş parçacığı kalıcı olarak bloke ***
+[   33.404 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   33.407 s] [UYARI] P2       KURTARMA: 527 değerli öğe atıldı (A yer açılmıyordu)
+[   33.607 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#115) - 10 iş parçacığı kalıcı olarak bloke ***
+[   33.608 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   33.626 s] [UYARI] C4       KURTARMA: 3055 değerli öğe atıldı (A yer açılmıyordu)
+[   33.908 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#116) - 10 iş parçacığı kalıcı olarak bloke ***
+[   33.908 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   33.926 s] [UYARI] C5       KURTARMA: 43615 değerli öğe atıldı (A yer açılmıyordu)
+[   34.210 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#117) - 10 iş parçacığı kalıcı olarak bloke ***
+[   34.210 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   34.223 s] [UYARI] C1       KURTARMA: 803 değerli öğe atıldı (B yer açılmıyordu)
+[   34.515 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#118) - 10 iş parçacığı kalıcı olarak bloke ***
+[   34.515 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   34.525 s] [UYARI] C8       KURTARMA: 471 değerli öğe atıldı (A yer açılmıyordu)
+[   34.817 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#119) - 10 iş parçacığı kalıcı olarak bloke ***
+[   34.818 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   34.827 s] [UYARI] C4       KURTARMA: 4191 değerli öğe atıldı (A yer açılmıyordu)
+[   35.022 s] [BILGI] ANA      durum t=35s üretilen=114 tüketilen=896 | A:5/5 B:5/5 | kilitlenme=119
+[   35.123 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#120) - 10 iş parçacığı kalıcı olarak bloke ***
+[   35.123 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   35.146 s] [UYARI] P1       KURTARMA: 614 değerli öğe atıldı (A yer açılmıyordu)
+[   35.326 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#121) - 10 iş parçacığı kalıcı olarak bloke ***
+[   35.326 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   35.342 s] [UYARI] C3       KURTARMA: 78495 değerli öğe atıldı (A yer açılmıyordu)
+[   35.632 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#122) - 10 iş parçacığı kalıcı olarak bloke ***
+[   35.632 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   35.646 s] [UYARI] C5       KURTARMA: 34751 değerli öğe atıldı (A yer açılmıyordu)
+[   35.933 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#123) - 10 iş parçacığı kalıcı olarak bloke ***
+[   35.933 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   35.942 s] [UYARI] C1       KURTARMA: 1703 değerli öğe atıldı (B yer açılmıyordu)
+[   36.238 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#124) - 10 iş parçacığı kalıcı olarak bloke ***
+[   36.238 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   36.245 s] [UYARI] P2       KURTARMA: 475 değerli öğe atıldı (A yer açılmıyordu)
+[   36.439 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#125) - 10 iş parçacığı kalıcı olarak bloke ***
+[   36.439 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   36.442 s] [UYARI] C1       KURTARMA: 14399 değerli öğe atıldı (B yer açılmıyordu)
+[   36.740 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#126) - 10 iş parçacığı kalıcı olarak bloke ***
+[   36.740 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   36.758 s] [UYARI] P2       KURTARMA: 862 değerli öğe atıldı (A yer açılmıyordu)
+[   36.944 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#127) - 10 iş parçacığı kalıcı olarak bloke ***
+[   36.944 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   36.959 s] [UYARI] C6       KURTARMA: 955 değerli öğe atıldı (A yer açılmıyordu)
+[   37.251 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#128) - 10 iş parçacığı kalıcı olarak bloke ***
+[   37.251 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   37.263 s] [UYARI] P2       KURTARMA: 876 değerli öğe atıldı (A yer açılmıyordu)
+[   37.458 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#129) - 10 iş parçacığı kalıcı olarak bloke ***
+[   37.458 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   37.468 s] [UYARI] C2       KURTARMA: 31455 değerli öğe atıldı (B yer açılmıyordu)
+[   37.762 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#130) - 10 iş parçacığı kalıcı olarak bloke ***
+[   37.762 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   37.786 s] [UYARI] C3       KURTARMA: 18623 değerli öğe atıldı (A yer açılmıyordu)
+[   38.068 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#131) - 10 iş parçacığı kalıcı olarak bloke ***
+[   38.068 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   38.083 s] [UYARI] C1       KURTARMA: 1083 değerli öğe atıldı (B yer açılmıyordu)
+[   38.377 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#132) - 10 iş parçacığı kalıcı olarak bloke ***
+[   38.377 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   38.396 s] [UYARI] C2       KURTARMA: 2911 değerli öğe atıldı (B yer açılmıyordu)
+[   38.679 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#133) - 10 iş parçacığı kalıcı olarak bloke ***
+[   38.679 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   38.687 s] [UYARI] C1       KURTARMA: 1591 değerli öğe atıldı (B yer açılmıyordu)
+[   38.981 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#134) - 10 iş parçacığı kalıcı olarak bloke ***
+[   38.981 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   38.993 s] [UYARI] C7       KURTARMA: 43519 değerli öğe atıldı (A yer açılmıyordu)
+[   39.285 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#135) - 10 iş parçacığı kalıcı olarak bloke ***
+[   39.285 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   39.301 s] [UYARI] C8       KURTARMA: 3679 değerli öğe atıldı (A yer açılmıyordu)
+[   39.593 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#136) - 10 iş parçacığı kalıcı olarak bloke ***
+[   39.593 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   39.608 s] [UYARI] C3       KURTARMA: 50623 değerli öğe atıldı (A yer açılmıyordu)
+[   39.900 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#137) - 10 iş parçacığı kalıcı olarak bloke ***
+[   39.900 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   39.917 s] [UYARI] P1       KURTARMA: 817 değerli öğe atıldı (A yer açılmıyordu)
+[   40.092 s] [BILGI] ANA      durum t=40s üretilen=127 tüketilen=976 | A:5/5 B:5/5 | kilitlenme=137
+[   40.101 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#138) - 10 iş parçacığı kalıcı olarak bloke ***
+[   40.101 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   40.104 s] [UYARI] C7       KURTARMA: 22719 değerli öğe atıldı (A yer açılmıyordu)
+[   40.406 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#139) - 10 iş parçacığı kalıcı olarak bloke ***
+[   40.406 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   40.407 s] [UYARI] C6       KURTARMA: 4303 değerli öğe atıldı (A yer açılmıyordu)
+[   40.709 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#140) - 10 iş parçacığı kalıcı olarak bloke ***
+[   40.709 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   40.734 s] [UYARI] C3       KURTARMA: 639 değerli öğe atıldı (A yer açılmıyordu)
+[   41.011 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#141) - 10 iş parçacığı kalıcı olarak bloke ***
+[   41.011 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   41.021 s] [UYARI] C2       KURTARMA: 1517 değerli öğe atıldı (B yer açılmıyordu)
+[   41.317 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#142) - 10 iş parçacığı kalıcı olarak bloke ***
+[   41.317 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   41.341 s] [UYARI] C2       KURTARMA: 1851 değerli öğe atıldı (B yer açılmıyordu)
+[   41.629 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#143) - 10 iş parçacığı kalıcı olarak bloke ***
+[   41.629 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   41.648 s] [UYARI] C3       KURTARMA: 13231 değerli öğe atıldı (A yer açılmıyordu)
+[   41.941 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#144) - 10 iş parçacığı kalıcı olarak bloke ***
+[   41.941 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   41.951 s] [UYARI] C7       KURTARMA: 55007 değerli öğe atıldı (A yer açılmıyordu)
+[   42.249 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#145) - 10 iş parçacığı kalıcı olarak bloke ***
+[   42.249 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   42.262 s] [UYARI] C6       KURTARMA: 40383 değerli öğe atıldı (A yer açılmıyordu)
+[   42.558 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#146) - 10 iş parçacığı kalıcı olarak bloke ***
+[   42.558 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   42.582 s] [UYARI] C4       KURTARMA: 2731 değerli öğe atıldı (A yer açılmıyordu)
+[   42.865 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#147) - 10 iş parçacığı kalıcı olarak bloke ***
+[   42.865 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   42.885 s] [UYARI] C4       KURTARMA: 6175 değerli öğe atıldı (A yer açılmıyordu)
+[   43.171 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#148) - 10 iş parçacığı kalıcı olarak bloke ***
+[   43.171 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   43.177 s] [UYARI] C2       KURTARMA: 8607 değerli öğe atıldı (B yer açılmıyordu)
+[   43.476 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#149) - 10 iş parçacığı kalıcı olarak bloke ***
+[   43.476 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   43.477 s] [UYARI] C2       KURTARMA: 71039 değerli öğe atıldı (B yer açılmıyordu)
+[   43.781 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#150) - 10 iş parçacığı kalıcı olarak bloke ***
+[   43.781 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   43.785 s] [UYARI] C6       KURTARMA: 16063 değerli öğe atıldı (A yer açılmıyordu)
+[   44.089 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#151) - 10 iş parçacığı kalıcı olarak bloke ***
+[   44.089 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   44.098 s] [UYARI] C7       KURTARMA: 48511 değerli öğe atıldı (A yer açılmıyordu)
+[   44.397 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#152) - 10 iş parçacığı kalıcı olarak bloke ***
+[   44.397 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   44.417 s] [UYARI] C7       KURTARMA: 1807 değerli öğe atıldı (A yer açılmıyordu)
+[   44.700 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#153) - 10 iş parçacığı kalıcı olarak bloke ***
+[   44.700 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   44.704 s] [UYARI] C3       KURTARMA: 34175 değerli öğe atıldı (A yer açılmıyordu)
+[   45.005 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#154) - 10 iş parçacığı kalıcı olarak bloke ***
+[   45.005 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   45.022 s] [UYARI] P1       KURTARMA: 822 değerli öğe atıldı (A yer açılmıyordu)
+[   45.063 s] [BILGI] ANA      durum t=45s üretilen=143 tüketilen=1076 | A:5/5 B:5/5 | kilitlenme=154
+[   45.214 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#155) - 10 iş parçacığı kalıcı olarak bloke ***
+[   45.215 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   45.230 s] [UYARI] C7       KURTARMA: 73023 değerli öğe atıldı (A yer açılmıyordu)
+[   45.519 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#156) - 10 iş parçacığı kalıcı olarak bloke ***
+[   45.519 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   45.524 s] [UYARI] C7       KURTARMA: 2295 değerli öğe atıldı (A yer açılmıyordu)
+[   45.825 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#157) - 10 iş parçacığı kalıcı olarak bloke ***
+[   45.825 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   45.838 s] [UYARI] P2       KURTARMA: 767 değerli öğe atıldı (A yer açılmıyordu)
+[   46.026 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#158) - 10 iş parçacığı kalıcı olarak bloke ***
+[   46.026 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   46.033 s] [UYARI] C6       KURTARMA: 5023 değerli öğe atıldı (A yer açılmıyordu)
+[   46.328 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#159) - 10 iş parçacığı kalıcı olarak bloke ***
+[   46.328 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   46.346 s] [UYARI] C3       KURTARMA: 2431 değerli öğe atıldı (A yer açılmıyordu)
+[   46.631 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#160) - 10 iş parçacığı kalıcı olarak bloke ***
+[   46.631 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   46.633 s] [UYARI] C8       KURTARMA: 32191 değerli öğe atıldı (A yer açılmıyordu)
+[   46.937 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#161) - 10 iş parçacığı kalıcı olarak bloke ***
+[   46.938 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   46.939 s] [UYARI] C1       KURTARMA: 4319 değerli öğe atıldı (B yer açılmıyordu)
+[   47.240 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#162) - 10 iş parçacığı kalıcı olarak bloke ***
+[   47.240 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   47.249 s] [UYARI] C3       KURTARMA: 29791 değerli öğe atıldı (A yer açılmıyordu)
+[   47.548 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#163) - 10 iş parçacığı kalıcı olarak bloke ***
+[   47.548 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   47.556 s] [UYARI] C2       KURTARMA: 2911 değerli öğe atıldı (B yer açılmıyordu)
+[   47.852 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#164) - 10 iş parçacığı kalıcı olarak bloke ***
+[   47.852 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   47.856 s] [UYARI] C2       KURTARMA: 16351 değerli öğe atıldı (B yer açılmıyordu)
+[   48.159 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#165) - 10 iş parçacığı kalıcı olarak bloke ***
+[   48.159 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   48.167 s] [UYARI] C4       KURTARMA: 2167 değerli öğe atıldı (A yer açılmıyordu)
+[   48.462 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#166) - 10 iş parçacığı kalıcı olarak bloke ***
+[   48.462 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   48.484 s] [UYARI] C3       KURTARMA: 14175 değerli öğe atıldı (A yer açılmıyordu)
+[   48.767 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#167) - 10 iş parçacığı kalıcı olarak bloke ***
+[   48.767 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   48.788 s] [UYARI] C8       KURTARMA: 1219 değerli öğe atıldı (A yer açılmıyordu)
+[   49.071 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#168) - 10 iş parçacığı kalıcı olarak bloke ***
+[   49.071 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   49.073 s] [UYARI] C7       KURTARMA: 2683 değerli öğe atıldı (A yer açılmıyordu)
+[   49.375 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#169) - 10 iş parçacığı kalıcı olarak bloke ***
+[   49.375 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   49.377 s] [UYARI] C2       KURTARMA: 197 değerli öğe atıldı (B yer açılmıyordu)
+[   49.678 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#170) - 10 iş parçacığı kalıcı olarak bloke ***
+[   49.678 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   49.698 s] [UYARI] C6       KURTARMA: 23807 değerli öğe atıldı (A yer açılmıyordu)
+[   49.980 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#171) - 10 iş parçacığı kalıcı olarak bloke ***
+[   49.980 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   49.996 s] [UYARI] C5       KURTARMA: 25183 değerli öğe atıldı (A yer açılmıyordu)
+[   50.043 s] [BILGI] ANA      durum t=50s üretilen=159 tüketilen=1174 | A:5/5 B:5/5 | kilitlenme=171
+[   50.283 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#172) - 10 iş parçacığı kalıcı olarak bloke ***
+[   50.283 s] [UYARI] IZLEYICI   KURTARMA: kurban C6 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   50.303 s] [UYARI] C6       KURTARMA: 19551 değerli öğe atıldı (A yer açılmıyordu)
+[   50.585 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#173) - 10 iş parçacığı kalıcı olarak bloke ***
+[   50.585 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   50.603 s] [UYARI] C1       KURTARMA: 4255 değerli öğe atıldı (B yer açılmıyordu)
+[   50.889 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#174) - 10 iş parçacığı kalıcı olarak bloke ***
+[   50.889 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   50.891 s] [UYARI] C2       KURTARMA: 5847 değerli öğe atıldı (B yer açılmıyordu)
+[   51.192 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#175) - 10 iş parçacığı kalıcı olarak bloke ***
+[   51.192 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   51.204 s] [UYARI] P1       KURTARMA: 959 değerli öğe atıldı (A yer açılmıyordu)
+[   51.393 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#176) - 10 iş parçacığı kalıcı olarak bloke ***
+[   51.393 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   51.400 s] [UYARI] C2       KURTARMA: 857 değerli öğe atıldı (B yer açılmıyordu)
+[   51.698 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#177) - 10 iş parçacığı kalıcı olarak bloke ***
+[   51.698 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   51.721 s] [UYARI] C1       KURTARMA: 91871 değerli öğe atıldı (B yer açılmıyordu)
+[   52.007 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#178) - 10 iş parçacığı kalıcı olarak bloke ***
+[   52.007 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   52.017 s] [UYARI] C1       KURTARMA: 24191 değerli öğe atıldı (B yer açılmıyordu)
+[   52.310 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#179) - 10 iş parçacığı kalıcı olarak bloke ***
+[   52.311 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   52.323 s] [UYARI] C3       KURTARMA: 1215 değerli öğe atıldı (A yer açılmıyordu)
+[   52.613 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#180) - 10 iş parçacığı kalıcı olarak bloke ***
+[   52.613 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   52.614 s] [UYARI] P2       KURTARMA: 167 değerli öğe atıldı (A yer açılmıyordu)
+[   52.816 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#181) - 10 iş parçacığı kalıcı olarak bloke ***
+[   52.816 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   52.827 s] [UYARI] C2       KURTARMA: 6047 değerli öğe atıldı (B yer açılmıyordu)
+[   53.120 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#182) - 10 iş parçacığı kalıcı olarak bloke ***
+[   53.120 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   53.142 s] [UYARI] C2       KURTARMA: 86367 değerli öğe atıldı (B yer açılmıyordu)
+[   53.423 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#183) - 10 iş parçacığı kalıcı olarak bloke ***
+[   53.423 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   53.434 s] [UYARI] C4       KURTARMA: 53055 değerli öğe atıldı (A yer açılmıyordu)
+[   53.733 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#184) - 10 iş parçacığı kalıcı olarak bloke ***
+[   53.733 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   53.737 s] [UYARI] C4       KURTARMA: 31167 değerli öğe atıldı (A yer açılmıyordu)
+[   54.035 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#185) - 10 iş parçacığı kalıcı olarak bloke ***
+[   54.035 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   54.049 s] [UYARI] C1       KURTARMA: 25919 değerli öğe atıldı (B yer açılmıyordu)
+[   54.338 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#186) - 10 iş parçacığı kalıcı olarak bloke ***
+[   54.338 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   54.359 s] [UYARI] P1       KURTARMA: 742 değerli öğe atıldı (A yer açılmıyordu)
+[   54.541 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#187) - 10 iş parçacığı kalıcı olarak bloke ***
+[   54.541 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   54.542 s] [UYARI] C5       KURTARMA: 12655 değerli öğe atıldı (A yer açılmıyordu)
+[   54.842 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#188) - 10 iş parçacığı kalıcı olarak bloke ***
+[   54.842 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   54.861 s] [UYARI] C4       KURTARMA: 1727 değerli öğe atıldı (A yer açılmıyordu)
+[   55.034 s] [BILGI] ANA      durum t=55s üretilen=173 tüketilen=1272 | A:5/5 B:5/5 | kilitlenme=188
+[   55.144 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#189) - 10 iş parçacığı kalıcı olarak bloke ***
+[   55.145 s] [UYARI] IZLEYICI   KURTARMA: kurban C8 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   55.158 s] [UYARI] C8       KURTARMA: 33215 değerli öğe atıldı (A yer açılmıyordu)
+[   55.452 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#190) - 10 iş parçacığı kalıcı olarak bloke ***
+[   55.452 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   55.469 s] [UYARI] C4       KURTARMA: 3539 değerli öğe atıldı (A yer açılmıyordu)
+[   55.756 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#191) - 10 iş parçacığı kalıcı olarak bloke ***
+[   55.756 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   55.779 s] [UYARI] C1       KURTARMA: 1175 değerli öğe atıldı (B yer açılmıyordu)
+[   56.060 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#192) - 10 iş parçacığı kalıcı olarak bloke ***
+[   56.060 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   56.073 s] [UYARI] C4       KURTARMA: 45759 değerli öğe atıldı (A yer açılmıyordu)
+[   56.367 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#193) - 10 iş parçacığı kalıcı olarak bloke ***
+[   56.367 s] [UYARI] IZLEYICI   KURTARMA: kurban C7 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   56.376 s] [UYARI] C7       KURTARMA: 1647 değerli öğe atıldı (A yer açılmıyordu)
+[   56.675 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#194) - 10 iş parçacığı kalıcı olarak bloke ***
+[   56.675 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   56.695 s] [UYARI] C2       KURTARMA: 57 değerli öğe atıldı (B yer açılmıyordu)
+[   56.983 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#195) - 10 iş parçacığı kalıcı olarak bloke ***
+[   56.983 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   56.998 s] [UYARI] P2       KURTARMA: 584 değerli öğe atıldı (A yer açılmıyordu)
+[   57.183 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#196) - 10 iş parçacığı kalıcı olarak bloke ***
+[   57.183 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   57.187 s] [UYARI] C2       KURTARMA: 59135 değerli öğe atıldı (B yer açılmıyordu)
+[   57.487 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#197) - 10 iş parçacığı kalıcı olarak bloke ***
+[   57.487 s] [UYARI] IZLEYICI   KURTARMA: kurban C3 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   57.499 s] [UYARI] C3       KURTARMA: 14431 değerli öğe atıldı (A yer açılmıyordu)
+[   57.797 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#198) - 10 iş parçacığı kalıcı olarak bloke ***
+[   57.797 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   57.814 s] [UYARI] P1       KURTARMA: 568 değerli öğe atıldı (A yer açılmıyordu)
+[   57.999 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#199) - 10 iş parçacığı kalıcı olarak bloke ***
+[   57.999 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   58.020 s] [UYARI] P1       KURTARMA: 87 değerli öğe atıldı (A yer açılmıyordu)
+[   58.201 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#200) - 10 iş parçacığı kalıcı olarak bloke ***
+[   58.201 s] [UYARI] IZLEYICI   KURTARMA: kurban P2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   58.202 s] [UYARI] P2       KURTARMA: 270 değerli öğe atıldı (A yer açılmıyordu)
+[   58.402 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#201) - 10 iş parçacığı kalıcı olarak bloke ***
+[   58.402 s] [UYARI] IZLEYICI   KURTARMA: kurban C1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   58.421 s] [UYARI] C1       KURTARMA: 5631 değerli öğe atıldı (B yer açılmıyordu)
+[   58.704 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#202) - 10 iş parçacığı kalıcı olarak bloke ***
+[   58.704 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   58.716 s] [UYARI] C4       KURTARMA: 4927 değerli öğe atıldı (A yer açılmıyordu)
+[   59.010 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#203) - 10 iş parçacığı kalıcı olarak bloke ***
+[   59.010 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   59.022 s] [UYARI] C2       KURTARMA: 1335 değerli öğe atıldı (B yer açılmıyordu)
+[   59.313 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#204) - 10 iş parçacığı kalıcı olarak bloke ***
+[   59.313 s] [UYARI] IZLEYICI   KURTARMA: kurban C4 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   59.334 s] [UYARI] C4       KURTARMA: 38335 değerli öğe atıldı (A yer açılmıyordu)
+[   59.616 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#205) - 10 iş parçacığı kalıcı olarak bloke ***
+[   59.616 s] [UYARI] IZLEYICI   KURTARMA: kurban C5 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   59.616 s] [UYARI] C5       KURTARMA: 2695 değerli öğe atıldı (A yer açılmıyordu)
+[   59.820 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#206) - 10 iş parçacığı kalıcı olarak bloke ***
+[   59.821 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   59.829 s] [UYARI] P1       KURTARMA: 57 değerli öğe atıldı (A yer açılmıyordu)
+[   60.025 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#207) - 10 iş parçacığı kalıcı olarak bloke ***
+[   60.025 s] [UYARI] IZLEYICI   KURTARMA: kurban P1 seçildi (elindeki öğeyi atarak döngüyü kıracak)
+[   60.027 s] [UYARI] P1       KURTARMA: 629 değerli öğe atıldı (A yer açılmıyordu)
+[   60.050 s] [BILGI] ANA      durum t=60s üretilen=186 tüketilen=1337 | A:5/5 B:5/5 | kilitlenme=207
+[   60.050 s] [BILGI] ANA      süre doldu, iş parçacıkları durduruluyor
+[   60.050 s] [BILGI] P1       üretici sonlandı (üretilen: 85)
+[   60.050 s] [BILGI] C6       tüketici sonlandı (tüketilen: 110)
+[   60.050 s] [BILGI] C1       tüketici sonlandı (tüketilen: 348)
+[   60.050 s] [BILGI] C2       tüketici sonlandı (tüketilen: 347)
+[   60.050 s] [BILGI] C5       tüketici sonlandı (tüketilen: 109)
+[   60.050 s] [BILGI] P2       üretici sonlandı (üretilen: 101)
+[   60.050 s] [BILGI] C7       tüketici sonlandı (tüketilen: 113)
+[   60.050 s] [BILGI] C8       tüketici sonlandı (tüketilen: 105)
+[   60.050 s] [BILGI] C3       tüketici sonlandı (tüketilen: 102)
+[   60.050 s] [BILGI] C4       tüketici sonlandı (tüketilen: 103)
+[   60.130 s] [BILGI] IZLEYICI kilitlenme izleyicisi sonlandı
+[   60.131 s] [BILGI] ANA      tüm iş parçacıkları sonlandı
 
 ==================== PERFORMANS RAPORU ====================
 Yapılandırma         : configs/deney5b_ek.txt
-Çalışma süresi       : 60.01 s
+Çalışma süresi       : 60.05 s
 İş parçacığı sayısı  : 10 (2 üretici, 8 tüketici)
 
 --- İş parçacığı bazında ---
 ID    Tür        Üretilen Tüketilen Atılan GeriAl  Dolu/Boş bek.(ms) Kilit bek.(ms) Bloke(%)
-P1    üretici         101         0     24      0           49877.2            0.0     83.1
-P2    üretici          84         0     19      0           51576.5            0.0     85.9
-C1    aktarıcı        319       335     15      0           56534.4            0.9     94.2
-C2    aktarıcı        318       339     20      0           56492.8            0.3     94.1
-C3    aktarıcı        100       120     19      0           58771.4            2.3     97.9
-C4    aktarıcı         85       103     17      0           58943.8            3.2     98.2
-C5    aktarıcı         81       111     29      0           58860.3            2.4     98.1
-C6    aktarıcı         78       109     30      0           58882.6            2.1     98.1
-C7    aktarıcı         74        94     19      0           59036.7            2.1     98.4
-C8    aktarıcı         76        95     18      0           59029.7            1.7     98.4
+P1    üretici          85         0     19      0           51357.4            0.1     85.5
+P2    üretici         101         0     20      0           49715.0            0.0     82.8
+C1    aktarıcı        325       348     22      0           55963.0            1.5     93.2
+C2    aktarıcı        322       347     24      0           55993.4            1.7     93.2
+C3    aktarıcı         76       102     25      0           58867.3            0.5     98.0
+C4    aktarıcı         80       103     22      0           58851.4            0.4     98.0
+C5    aktarıcı         88       109     20      0           58781.3            0.5     97.9
+C6    aktarıcı         94       110     15      0           58784.1            0.7     97.9
+C7    aktarıcı         88       113     24      0           58722.7            0.8     97.8
+C8    aktarıcı         88       105     16      0           58839.9            0.6     98.0
 
 --- Tampon bazında ---
-Tampon Kapasite Eklenen Çıkarılan Kalan Ort.bekleme(ms) Kilit alma Çekişme(%)
-A             5     679       674     5         441.034       1536        7.2
-B             5     637       632     5         464.293       1306        3.6
+Tampon Kapasite Eklenen Çıkarılan Kalan Ort.bekleme(ms) Kilit isteği  İptal Çekişme(%)
+A             5     700       695     5         424.727         1564      0       7.5
+B             5     647       642     5         453.097         1337      0       3.6
 
 --- Sistem metrikleri ---
 Verim (sistemden çıkan öğe)       : 0.00 öğe/s  (0 öğe)
-Verim (tüm tüketim işlemleri)     : 21.76 işlem/s (1306 işlem)
-Üretim hızı (üreticiler)          : 3.08 öğe/s  (185 öğe)
-Ortalama öğe bekleme süresi       : 452.289 ms (öğenin tamponda geçirdiği süre)
-Ort. bloke süresi (iş parçacığı)  : 56802.0 ms (süre oranı %94.7)
-   - dolu/boş tampon beklemesi    : 56800.5 ms
-   - kilit beklemesi              : 1.5 ms
-Kaynak çekişmesi                  : %5.56 (158 / 2842 kilit isteği meşgul buldu)
-CPU kullanımı                     : %3.7 (tek çekirdeğe göre), %0.2 (16 çekirdeğe göre), CPU süresi 2.21 s
-Öğe dengesi                       : giren 185 = çıkan 0 + tamponda 10 + atılan 167 + elde 8  [TUTARLI, kayıp yok]
-Tespit edilen kilitlenme          : 210
-Başarılı kurtarma                 : 210 (geri alınan öğe: 0, atılan öğe: 210)
-Kilitlenme sıklığı                : 209.97 / dakika
+Verim (tüm tüketim işlemleri)     : 22.26 işlem/s (1337 işlem)
+Üretim hızı (üreticiler)          : 3.10 öğe/s  (186 öğe)
+Ortalama öğe bekleme süresi       : 438.350 ms (öğenin tamponda geçirdiği süre)
+Ort. bloke süresi (iş parçacığı)  : 56588.3 ms (süre oranı %94.2)
+   - dolu/boş tampon beklemesi    : 56587.6 ms
+   - kilit beklemesi              : 0.7 ms
+Kaynak çekişmesi                  : %5.69 (165 / 2901 kilit isteği meşgul buldu; 0 istek iptal edildi)
+CPU kullanımı                     : %1.1 (tek çekirdeğe göre), %0.1 (10 çekirdeğe göre), CPU süresi 0.67 s
+Öğe dengesi                       : giren 186 = çıkan 0 + tamponda 10 + atılan 168 + elde 8  [TUTARLI, kayıp yok]
+Tespit edilen kilitlenme          : 207
+Başarılı kurtarma                 : 207 (geri alınan öğe: 0, atılan öğe: 207)
+Kilitlenme sıklığı                : 206.83 / dakika
 ===========================================================

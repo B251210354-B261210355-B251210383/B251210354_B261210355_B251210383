@@ -11,55 +11,55 @@ Tamponlar: A[6]
 [    0.000 s] [BILGI] P1       üretici başladı: A tamponuna her 10 ms'de bir üretir
 [    0.000 s] [BILGI] P2       üretici başladı: A tamponuna her 10 ms'de bir üretir
 [    0.000 s] [BILGI] C1       tüketici başladı: A tamponundan tüketir, işlem süresi 10 ms
-[    0.000 s] [BILGI] IZLEYICI kilitlenme izleyicisi başladı (aralık 100 ms, kurtarma açık)
 [    0.000 s] [BILGI] C2       tüketici başladı: A tamponundan tüketir, işlem süresi 10 ms
-[    5.036 s] [BILGI] ANA      durum t=5s üretilen=876 tüketilen=870 | A:6/6 | kilitlenme=0
-[   10.092 s] [BILGI] ANA      durum t=10s üretilen=1733 tüketilen=1728 | A:5/6 | kilitlenme=0
-[   15.032 s] [BILGI] ANA      durum t=15s üretilen=2575 tüketilen=2570 | A:5/6 | kilitlenme=0
-[   20.063 s] [BILGI] ANA      durum t=20s üretilen=3428 tüketilen=3423 | A:5/6 | kilitlenme=0
-[   25.098 s] [BILGI] ANA      durum t=25s üretilen=4283 tüketilen=4278 | A:5/6 | kilitlenme=0
-[   30.038 s] [BILGI] ANA      durum t=30s üretilen=5125 tüketilen=5121 | A:4/6 | kilitlenme=0
-[   35.070 s] [BILGI] ANA      durum t=35s üretilen=5986 tüketilen=5980 | A:6/6 | kilitlenme=0
-[   40.095 s] [BILGI] ANA      durum t=40s üretilen=6836 tüketilen=6830 | A:6/6 | kilitlenme=0
-[   45.062 s] [BILGI] ANA      durum t=45s üretilen=7700 tüketilen=7694 | A:6/6 | kilitlenme=0
-[   50.104 s] [BILGI] ANA      durum t=50s üretilen=8556 tüketilen=8550 | A:6/6 | kilitlenme=0
-[   55.016 s] [BILGI] ANA      durum t=55s üretilen=9395 tüketilen=9390 | A:5/6 | kilitlenme=0
-[   60.076 s] [BILGI] ANA      durum t=60s üretilen=10255 tüketilen=10250 | A:5/6 | kilitlenme=0
-[   60.076 s] [BILGI] ANA      süre doldu, iş parçacıkları durduruluyor
-[   60.087 s] [BILGI] C2       tüketici sonlandı (tüketilen: 5122)
-[   60.087 s] [BILGI] P2       üretici sonlandı (üretilen: 5182)
-[   60.087 s] [BILGI] P1       üretici sonlandı (üretilen: 5074)
-[   60.087 s] [BILGI] C1       tüketici sonlandı (tüketilen: 5128)
-[   60.095 s] [BILGI] IZLEYICI kilitlenme izleyicisi sonlandı
-[   60.095 s] [BILGI] ANA      tüm iş parçacıkları sonlandı
+[    0.000 s] [BILGI] IZLEYICI kilitlenme izleyicisi başladı (aralık 100 ms, kurtarma açık)
+[    5.093 s] [BILGI] ANA      durum t=5s üretilen=871 tüketilen=871 | A:0/6 | kilitlenme=0
+[   10.024 s] [BILGI] ANA      durum t=10s üretilen=1712 tüketilen=1712 | A:0/6 | kilitlenme=0
+[   15.061 s] [BILGI] ANA      durum t=15s üretilen=2572 tüketilen=2571 | A:1/6 | kilitlenme=0
+[   20.000 s] [BILGI] ANA      durum t=20s üretilen=3412 tüketilen=3411 | A:1/6 | kilitlenme=0
+[   25.064 s] [BILGI] ANA      durum t=25s üretilen=4278 tüketilen=4278 | A:0/6 | kilitlenme=0
+[   30.095 s] [BILGI] ANA      durum t=30s üretilen=5136 tüketilen=5136 | A:0/6 | kilitlenme=0
+[   35.090 s] [BILGI] ANA      durum t=35s üretilen=6008 tüketilen=6007 | A:1/6 | kilitlenme=0
+[   40.036 s] [BILGI] ANA      durum t=40s üretilen=6853 tüketilen=6853 | A:0/6 | kilitlenme=0
+[   45.052 s] [BILGI] ANA      durum t=45s üretilen=7708 tüketilen=7706 | A:2/6 | kilitlenme=0
+[   50.091 s] [BILGI] ANA      durum t=50s üretilen=8574 tüketilen=8572 | A:2/6 | kilitlenme=0
+[   55.044 s] [BILGI] ANA      durum t=55s üretilen=9418 tüketilen=9417 | A:1/6 | kilitlenme=0
+[   60.050 s] [BILGI] ANA      durum t=60s üretilen=10274 tüketilen=10274 | A:0/6 | kilitlenme=0
+[   60.050 s] [BILGI] ANA      süre doldu, iş parçacıkları durduruluyor
+[   60.057 s] [BILGI] C2       tüketici sonlandı (tüketilen: 5174)
+[   60.057 s] [BILGI] P1       üretici sonlandı (üretilen: 5140)
+[   60.057 s] [BILGI] P2       üretici sonlandı (üretilen: 5134)
+[   60.058 s] [BILGI] C1       tüketici sonlandı (tüketilen: 5100)
+[   60.074 s] [BILGI] IZLEYICI kilitlenme izleyicisi sonlandı
+[   60.074 s] [BILGI] ANA      tüm iş parçacıkları sonlandı
 
 ==================== PERFORMANS RAPORU ====================
 Yapılandırma         : configs/deney1.txt
-Çalışma süresi       : 60.08 s
+Çalışma süresi       : 60.05 s
 İş parçacığı sayısı  : 4 (2 üretici, 2 tüketici)
 
 --- İş parçacığı bazında ---
 ID    Tür        Üretilen Tüketilen Atılan GeriAl  Dolu/Boş bek.(ms) Kilit bek.(ms) Bloke(%)
-P1    üretici        5074         0      0      0             654.1           34.5      1.1
-P2    üretici        5182         0      0      0            1234.1           44.3      2.1
-C1    tüketici          0      5128      0      0               7.8           31.9      0.1
-C2    tüketici          0      5122      0      0               1.1           29.6      0.1
+P1    üretici        5140         0      0      0               0.0           16.1      0.0
+P2    üretici        5134         0      0      0               0.6           15.8      0.0
+C1    tüketici          0      5100      0      0             479.4           14.4      0.8
+C2    tüketici          0      5174      0      0             558.0           14.1      1.0
 
 --- Tampon bazında ---
-Tampon Kapasite Eklenen Çıkarılan Kalan Ort.bekleme(ms) Kilit alma Çekişme(%)
-A             6   10256     10250     6          31.968      20506       14.5
+Tampon Kapasite Eklenen Çıkarılan Kalan Ort.bekleme(ms) Kilit isteği  İptal Çekişme(%)
+A             6   10274     10274     0           5.739        20548      0       8.4
 
 --- Sistem metrikleri ---
-Verim (sistemden çıkan öğe)       : 170.62 öğe/s  (10250 öğe)
-Verim (tüm tüketim işlemleri)     : 170.62 işlem/s (10250 işlem)
-Üretim hızı (üreticiler)          : 170.72 öğe/s  (10256 öğe)
-Ortalama öğe bekleme süresi       : 31.968 ms (öğenin tamponda geçirdiği süre)
-Ort. bloke süresi (iş parçacığı)  : 509.3 ms (süre oranı %0.8)
-   - dolu/boş tampon beklemesi    : 474.3 ms
-   - kilit beklemesi              : 35.0 ms
-Kaynak çekişmesi                  : %14.49 (2972 / 20506 kilit isteği meşgul buldu)
-CPU kullanımı                     : %1.7 (tek çekirdeğe göre), %0.2 (10 çekirdeğe göre), CPU süresi 1.00 s
-Öğe dengesi                       : giren 10256 = çıkan 10250 + tamponda 6 + atılan 0 + elde 0  [TUTARLI, kayıp yok]
+Verim (sistemden çıkan öğe)       : 171.09 öğe/s  (10274 öğe)
+Verim (tüm tüketim işlemleri)     : 171.09 işlem/s (10274 işlem)
+Üretim hızı (üreticiler)          : 171.09 öğe/s  (10274 öğe)
+Ortalama öğe bekleme süresi       : 5.739 ms (öğenin tamponda geçirdiği süre)
+Ort. bloke süresi (iş parçacığı)  : 274.6 ms (süre oranı %0.5)
+   - dolu/boş tampon beklemesi    : 259.5 ms
+   - kilit beklemesi              : 15.1 ms
+Kaynak çekişmesi                  : %8.36 (1718 / 20548 kilit isteği meşgul buldu; 0 istek iptal edildi)
+CPU kullanımı                     : %1.2 (tek çekirdeğe göre), %0.1 (10 çekirdeğe göre), CPU süresi 0.74 s
+Öğe dengesi                       : giren 10274 = çıkan 10274 + tamponda 0 + atılan 0 + elde 0  [TUTARLI, kayıp yok]
 Tespit edilen kilitlenme          : 0
 Başarılı kurtarma                 : 0 (geri alınan öğe: 0, atılan öğe: 0)
 Kilitlenme sıklığı                : 0.00 / dakika

@@ -1,2 +1,2 @@
-yapilandirma,sure_s,uretici,tuketici,uretilen,sistemden_cikan,verim_oge_s,tuketim_islem_s,ort_oge_bekleme_ms,ort_bloke_ms,bloke_yuzde,ort_kilit_bekleme_ms,cekisme_yuzde,cpu_yuzde,kilitlenme,kurtarma,kilitlenme_dk,atilan,geri_alinan
-configs/deney5b_ek.txt,60.01,2,8,185,0,0.00,21.76,452.289,56802.0,94.7,1.5,5.56,3.7,210,210,209.97,210,0
+yapilandirma,sure_s,uretici,tuketici,uretilen,sistemden_cikan,verim_oge_s,tuketim_islem_s,ort_oge_bekleme_ms,ort_bloke_ms,bloke_yuzde,ort_kilit_bekleme_ms,cekisme_yuzde,cpu_yuzde,kilitlenme,kurtarma,kilitlenme_dk,atilan,geri_alinan,kilit_istegi,iptal_edilen_istek
+configs/deney5b_ek.txt,60.05,2,8,186,0,0.00,22.26,438.350,56588.3,94.2,0.7,5.69,1.1,207,207,206.83,207,0,2901,0

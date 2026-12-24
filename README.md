@@ -2,6 +2,8 @@
 
 Sakarya Üniversitesi, Bilgisayar Mühendisliği, 2026–2027 Güz, İşletim Sistemleri Dönem Projesi
 
+[Teknik rapor (PDF)](docs/REPORT.pdf) · [Deneyler](docs/rapor/deneyler.md) · [Performans değerlendirmesi](docs/rapor/performans.md)
+
 **Grup:** B251210354_B261210355_B251210383
 **Üyeler:**
 - Kerem OKAN (B251210354)
@@ -12,7 +14,7 @@ Proje C ve POSIX thread (pthread) ile yazıldı. Üretici ve tüketici iş parç
 
 ## Derleme
 
-Linux veya WSL üzerinde `gcc` ve `make` gerekir.
+Linux veya WSL üzerinde `gcc` ve `make` gerekir. Deney betiği Bash kullanır.
 
 ```bash
 make            # bin/uretici_tuketici oluşturur
@@ -43,6 +45,9 @@ mkdir -p logs
 make deney3                                           # Deney 3 (60 sn), çıktılar docs/ciktilar/
 make deneyler                                         # 5 deneyin hepsi (~5 dk)
 ./scripts/deneyleri_calistir.sh 1 2 4                 # seçilen deneyler
+# Ek deney 5b, ayrıntılı kayıtla
+mkdir -p logs docs/ciktilar
+./bin/uretici_tuketici configs/deney5b_ek.txt -l logs/deney5b.log -c docs/ciktilar/deney5b.csv | tee docs/ciktilar/deney5b.txt
 ```
 
 Ctrl+C ile program erken sonlandırılabilir; o durumda da performans raporu yazılır.
@@ -99,17 +104,9 @@ Yanlış alarmı önlemek için bir kilitlenme, ancak art arda iki kontrolde de�
 
 **Kurtarma.** Kurban önce "kilit tutarken kilit bekleyen" iş parçacıkları arasından seçilir. Kurban elindeki öğeyi kaynak tampona geri koyar (rollback), kilidini bırakır ve rastgele bir süre geri çekilir. Böyle bir aday yoksa, elinde öğeyle yer bekleyen bir iş parçacığı öğeyi atar.
 
-## Log çıktısı
+## Olay kayıtları
 
-```
-[    0.200 s] [UYARI] IZLEYICI *** KİLİTLENME TESPİT EDİLDİ (#1) - 9 iş parçacığı kalıcı olarak bloke ***
-[    0.201 s] [UYARI] IZLEYICI   döngüsel bekleme: C1 --(B kilidi)--> C2 --(A kilidi)--> C1
-[    0.201 s] [UYARI] IZLEYICI   KURTARMA: kurban C2 seçildi (...)
-[    0.212 s] [UYARI] C2       KURTARMA: 401 değerli öğe B tamponuna geri bırakıldı, B kilidi serbest
-[    1.415 s] [KILIT] C1       B kilidini aldı
-[    1.415 s] [OLAY ] C4       869 tüketti <- B (doluluk 4/5)
-[    1.415 s] [KILIT] C4       B kilidini bıraktı
-```
+[Gerçek olay kayıtlarından kesitler](docs/ciktilar/olay_ornekleri.txt) ilk üç veri işlemini ve Deney 3’teki ilk kilitlenme ile kapanışı gösterir. Betik çalışırken ayrıntılı kayıtlar `logs/` dizinine yazılır. Terminal çıktısında durum özetleri ve uyarılar bulunur.
 
 Seviyeler: `KILIT` (kilit olayları), `OLAY` (üretim, tüketim, bekleme), `BILGI` (durum), `UYARI` (kilitlenme ve kurtarma).
 
@@ -124,7 +121,9 @@ Seviyeler: `KILIT` (kilit olayları), `OLAY` (üretim, tüketim, bekleme), `BILG
 | `configs/deney5.txt` | Döngüsel bağımlılık: 2 üretici (100 ms), 10 tüketici, A[5] B[5] |
 | `configs/deney5b_ek.txt` | Ek: Deney 5'in, öğeleri sistemden çıkaran tüketiciler olmadan hali |
 
-Her deney 60 saniye sürer. Terminal çıktıları ve özet metrikler `docs/ciktilar/` altındadır.
+Altı yapılandırmayı 2217198 sürümünden derlenen aynı programla, sırayla birer kez çalıştırdık. Docker içinde Alpine Linux 3.24.1 (ARM64), GCC 15.2.0 ve 10 mantıksal işlemci kullandık. Hedef süre her deney için 60 saniyeydi. Ayrıntılı kayıt ve otomatik kurtarma açıktı. İzleyici 100 ms aralıklarla çalıştı. Ana döngü de süreyi 100 ms aralıklarla denetlediği için hedef süre küçük ölçüde aşılabilir. Tablolar kapanıştan sonraki nihai sayaçları gösterir.
+
+Terminal çıktıları ve 21 sütunlu CSV dosyaları [docs/ciktilar](docs/ciktilar/) altındadır. Deney betiği seçilen deneylerin TXT, CSV ve ayrıntılı kayıt dosyalarını yeniden oluşturur. Ek deney örneğinde `-c` mevcut CSV dosyasına satır ekler. Karşılaştırma için son satırı kullanın. İş parçacıklarının sırası değişebileceğinden sonraki çalıştırmalarda ölçümler farklı olabilir.
 
 Ölçülen metrikler: verim, ortalama öğe bekleme süresi, iş parçacığı bloke süreleri (kilit beklemesi ve dolu/boş beklemesi ayrı), kaynak çekişmesi, CPU kullanımı, kilitlenme sayısı ve sıklığı.
 
@@ -139,5 +138,6 @@ Her deney 60 saniye sürer. Terminal çıktıları ve özet metrikler `docs/cikt
 │   └── common/         yardımcı fonksiyonlar
 └── docs/
     ├── REPORT.pdf      teknik rapor
+    ├── rapor/          deney ve performans bölümleri
     └── ciktilar/       deneylerin terminal çıktıları ve CSV'ler
 ```

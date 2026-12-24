@@ -22,36 +22,40 @@ Beş deneyde üretici ve tüketici sayılarının, işlem sürelerinin ve tampon
 
 **5. Döngüsel bağımlılık.** İki üretici A’yı besler. İki tüketici A’dan B’ye, altı tüketici B’den A’ya veri aktarır. İki tüketici de öğeleri A’dan alıp sistemden çıkarır. Aktarıcılar ikinci kilidi istemeden önce ilk kilidi bırakır. Böylece döngüsel veri akışı ile üçüncü deneydeki döngüsel kilit beklemesi karşılaştırılabilir.
 
+**Ek deney 5b.** Deney 5’teki iki son tüketiciyi kaldırıp aynı aktarım yollarını koruduk. Böylece sistemden çıkamayan öğelerin tampon doluluğu ve ilerleme üzerindeki etkisini inceledik.
+
 ### Ölçüm yöntemi ve sonuçlar
 
-Deney 1, 2 ve 4, 5ae3322 sürümünde sırayla birer kez çalıştırıldı. Docker üzerinde Alpine Linux 3.24.1 (ARM64) ve GCC 15.2.0 kullanıldı. Ayrıntılı kayıt açıktı. Verim, sistemden çıkan öğe sayısının ölçülen süreye bölümüdür. Süre 100 ms aralıklarla kontrol edildiğinden 60 saniyeyi az miktarda aşabilir.
+Altı yapılandırmayı 2217198 sürümünden derlenen aynı programla, sırayla birer kez çalıştırdık. Docker içinde Alpine Linux 3.24.1 (ARM64), GCC 15.2.0 ve 10 mantıksal işlemci kullandık. Hedef süre her deney için 60 saniyeydi. Ayrıntılı kayıt ve otomatik kurtarma açıktı. İzleyici 100 ms aralıklarla çalıştı. Ana döngü de süreyi 100 ms aralıklarla denetlediği için hedef süre küçük ölçüde aşılabilir. Tablolar kapanıştan sonraki nihai sayaçları gösterir.
 
 | Ölçüm | Deney 1 | Deney 2 | Deney 4 |
-|---|---:|---:|---:|
-| Süre (s) | 60,08 | 60,08 | 60,00 |
-| Üretilen öğe | 10256 | 52822 | 4626 |
-| Tüketilen öğe | 10250 | 52821 | 4626 |
-| Tamponda kalan öğe | 6 | 1 | 0 |
-| Verim (öğe/s) | 170,62 | 879,19 | 77,10 |
-| Ortalama öğe beklemesi (ms) | 31,968 | 0,687 | 0,106 |
-| Ortalama bloke süresi (ms) | 509,3 | 2166,7 | 39070,6 |
-| Dolu veya boş tampon beklemesi (ms) | 474,3 | 374,5 | 39068,1 |
-| Kilit beklemesi (ms) | 35,0 | 1792,2 | 2,5 |
-| Bloke süresinin payı (%) | 0,8 | 3,6 | 65,1 |
-| Kilit çekişmesi (%) | 14,49 | 70,67 | 7,48 |
-| CPU kullanımı, tek çekirdek (%) | 1,7 | 14,7 | 1,8 |
+| --- | ---: | ---: | ---: |
+| Çalışma süresi (s) | 60,05 | 60,07 | 60,09 |
+| Sisteme giren öğe | 10.274 | 53.056 | 4.638 |
+| Sistemden çıkan öğe | 10.274 | 53.056 | 4.638 |
+| Tamponlarda kalan öğe | 0 | 0 | 0 |
+| Toplam tüketim işlemi | 10.274 | 53.056 | 4.638 |
+| Verim (öğe/s) | 171,09 | 883,27 | 77,18 |
+| Öğe beklemesi (ms) | 5,739 | 1,266 | 0,061 |
+| Dolu/boş tampon beklemesi (ms) | 259,5 | 145,0 | 39.137,9 |
+| Kilit beklemesi (ms) | 15,1 | 995,7 | 1,7 |
+| Bloke süresi (ms) | 274,6 | 1.140,8 | 39.139,6 |
+| Bloke süresinin payı (%) | 0,5 | 1,9 | 65,1 |
+| Kilit çekişmesi (%) | 8,36 | 67,68 | 6,79 |
+| CPU kullanımı (%) | 1,2 | 11,6 | 1,7 |
 | Kilitlenme sayısı | 0 | 0 | 0 |
 | Kilitlenme sıklığı (olay/dk) | 0,00 | 0,00 | 0,00 |
-| Öğe dengesi | Tutarlı | Tutarlı | Tutarlı |
+| Kurtarma sayısı | 0 | 0 | 0 |
+| Kilit isteği | 20.548 | 106.112 | 9.284 |
+| İlk denemede meşgul | 1.718 | 71.817 | 630 |
+| İptal edilen kilit isteği | 0 | 0 | 0 |
 
-Öğe beklemesi, öğenin tamponda kaldığı süredir. Bloke süresi, tampon ve kilit beklemelerinin iş parçacığı başına ortalamasıdır. Her iş parçacığının bloke oranı kendi çalışma süresine göre hesaplandı. Tablodaki genel oran, toplam bloke süresinin iş parçacıklarının toplam çalışma süresine bölünmesiyle bulundu.
+Verim, son tüketicilerin sistemden çıkardığı öğelerin sayısının ölçülen süreye bölümüdür. Öğe beklemesi, her tamamlanmış çıkarma için o tampondaki kalış süresidir. Bloke süresi, kilit ve tampon beklemelerinin iş parçacığı başına ortalamasıdır. Genel bloke oranı, toplam bloke süresinin toplam çalışan yaşam süresine oranıdır. Kilit çekişmesinde ilk denemede meşgul bulunan istekleri, iptaller dahil tüm isteklere böldük. Oranlar yuvarlamadan önce hesaplandığı için tabloda gösterilen değerler küçük yuvarlama farkları içerebilir.
 
 ### Gözlemler
 
-**Düşük yük.** Üretilen 10.256 öğenin 10.250’si tüketildi. Kalan 6 öğe A tamponunu doldurdu. Dolu tampon nedeniyle üreticiler yer açılmasını bekledi. Öğeler tamponda ortalama 31,968 ms kaldı.
+Deney 1’de üretilen 10.274 öğenin tamamı tüketildi. Deney 2’de verim 5,16 katına çıktı. Kilit çekişmesi %8,36 düzeyinden %67,68 düzeyine yükseldi. Tampon kapasitesi de arttığından verim farkının tamamını iş parçacığı sayısına bağlayamayız.
 
-**Yüksek yük.** Verim düşük yüktekinin 5,15 katına çıktı. Kilidi paylaşan iş parçacığı sayısı 4’ten 20’ye çıkınca kilidi meşgul bulan isteklerin oranı %14,49’dan %70,67’ye yükseldi. Deney sonunda A’da 1 öğe kaldı.
+Deney 4’te dört üreticinin toplam nominal hızı 80 öğe/s, on tüketicinin teorik kapasitesi 1.000 öğe/s idi. Çıkış hızı 77,18 öğe/s ile üretim sınırına yaklaştı. Tüketicilerin ortalama bloke oranı %91,2 iken üreticiler de hesaba katıldığında genel oran %65,1 oldu.
 
-**Darboğaz.** Saniyede 77,10 öğe tüketildi. Bu hız, üreticilerin saniyede 80 öğelik nominal kapasitesine yakındı. Yalnızca tüketicilerin bloke oranlarının ortalaması %91,2 idi. Tüketiciler çoğunlukla boş tamponda veri bekledi.
-
-Üç deneyde de üretilen öğe sayısı, tüketilen ve tamponda kalan öğelerin toplamına eşitti. Atılan veya aktarımda kalan öğe olmadı. Olay kayıtlarında tüketim sırası ve kapasite sınırları doğrulandı.
+Bu üç deneyin olay kayıtlarında her çıkarılan öğeyi o anda sıranın başında bulunan değerle karşılaştırdık. Tampon kapasitesi aşılmadı. Üretilen öğe sayısı, tüketilen ve tamponda kalan öğelerin toplamına eşitti.
